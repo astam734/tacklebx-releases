@@ -89,7 +89,7 @@ figure figcaption { font: 400 0.92rem/1.5 var(--body); color: var(--muted); marg
 main.prose blockquote { border-left: 3px solid var(--accent); background: var(--fold); margin: 1.5rem 0; padding: 0.9rem 1.1rem; }
 main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block; overflow-x: auto; margin: 1.2rem 0; } main.prose th, main.prose td { border-bottom: 1px solid var(--rule); padding: 0.35rem 0.6rem; text-align: left; vertical-align: top; }
 .getit { font: 500 0.95rem/1.5 var(--display); margin: 0.4rem 0 0; } .getit a { color: var(--accent); }
-@media print { figure, tr { break-inside: avoid; } nav.site-back, nav.toc, .getit { display: none; } body { background: #fff; } }
+@media print { figure, tr { break-inside: avoid; } nav.site-back, nav.toc, .getit { display: none; } body { background: #fff; } details.fold { break-inside: avoid; } }
 
 .xl-back { position: sticky; bottom: 0; z-index: 5; text-align: center; padding: 0.55rem 1rem; background: var(--fold); border-top: 1px solid var(--rule); font: 500 0.95rem/1.4 var(--display); }
 .xl-back a { color: var(--accent); } .xl-backlinks li { margin: 0.35rem 0; }
@@ -702,8 +702,7 @@ certify the choices, a second calculation starts beyond the date by
 which best play is proved to settle everywhere and checks the choices
 against explicit bounds on error from the cut-off and from
 arithmetic.</p>
-<blockquote>
-<p><strong>So how were the printed numbers produced?</strong> I do not
+<details class="fold"><summary><span class="q">So how were the printed numbers produced?</span></summary><div class="fold-body"><p>I do not
 establish it. One computation reproduces them. It makes two departures
 from the text’s definitions. It measures B’s expected length of war from
 the starting state, 5, in every cell, rather than from that cell’s own
@@ -720,7 +719,7 @@ expected length of war quoted by Bennett, Smith and Stam (2003), where
 the text’s definitions give 0.600 and 16.27. None of this shows how the
 article’s own figures were computed, and this computation carries no
 certificate. My extension follows the definitions in the text.</p>
-</blockquote>
+</div></details>
 </section>
 </section>
 <section
@@ -1519,9 +1518,7 @@ fixed date;</li>
 battle;</li>
 <li>that the formal requirement on best play rules out no plan.</li>
 </ul>
-<blockquote>
-<p><strong>What does “best play” require in the formal proofs?</strong>
-In the formal proofs, best play is a plan whose expected payoffs exist
+<details class="fold"><summary><span class="q">What does “best play” require in the formal proofs?</span></summary><div class="fold-body"><p>In the formal proofs, best play is a plan whose expected payoffs exist
 and which no change with existing expected payoffs improves on. That
 clause is a technical requirement of the formal setting. It excludes no
 plan, because a random walk along a finite line of forts reaches an end
@@ -1532,7 +1529,7 @@ fight stays bounded across all battle odds, so averaging over either
 side’s beliefs still gives finite expected payoffs. That this
 requirement excludes no plan is proved on paper, not checked by the
 program.</p>
-</blockquote>
+</div></details>
 </section>
 <section
 id="three-patterns-held-in-every-computed-baseline-case-and-still-failed"
@@ -1708,7 +1705,7 @@ technical paper.</p>
 <hr />
 <p><strong>The technical paper:</strong> Allan C. Stam, “Fighting for
 Free,” posted at
-https://updates.tacklebx.com/read/fighting-for-free-technical.pdf. It
+<a href="https://updates.tacklebx.com/read/fighting-for-free-technical.pdf">https://updates.tacklebx.com/read/fighting-for-free-technical.pdf</a>. It
 holds the models, proofs and sources behind this guide, and its
 Declarations name the source checks still open.</p>
 <p><strong>Proof status:</strong> A Lean build reports no unfinished
@@ -1731,19 +1728,33 @@ guarantees of accuracy or independence. I am responsible for the
 content.</p>
 </section>
 
-<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one.</p><ul><li><em>Introduction</em>: <a href="series-introduction.html#xl-9">Part 5. With a power-seeking machine, the war baseline is bleak</a> (on <a href="#part-4.-the-2004-rule-for-answering-an-offer-is-not-a-best-choice-and-the-printed-tables-do-not-follow-from-the-text">Part 4. The 2004 rule for answering an offer is not a best choice, and the printed tables do not follow from the text</a>); <a href="series-introduction.html#xl-23">Part 8. What none of this claims, and what survives</a>; <a href="series-introduction.html#xl-37">Where to read more</a></li>
+<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one, or the book at the chapter that draws on this paper.</p><ul><li><em>Superintelligent Desires</em> (the book): <a href="https://updates.tacklebx.com/read/superintelligent-desires.html#xl-9003">Chapter 3</a></li>
+<li><em>Introduction</em>: <a href="series-introduction.html#xl-9">Part 5. With a power-seeking machine, the war baseline is bleak</a> (on <a href="#part-4.-the-2004-rule-for-answering-an-offer-is-not-a-best-choice-and-the-printed-tables-do-not-follow-from-the-text">Part 4. The 2004 rule for answering an offer is not a best choice, and the printed tables do not follow from the text</a>); <a href="series-introduction.html#xl-23">Part 8. What none of this claims, and what survives</a>; <a href="series-introduction.html#xl-37">Where to read more</a></li>
 <li><em>The War Baseline</em>: <a href="the-war-baseline.html#xl-7">Part 4. The machine's arrival can make promises hard to believe</a>; <a href="the-war-baseline.html#xl-14">Part 6. In Smith's and my lump-sum models, deals paid in stakes that build power do not hold, while Fearon's thin slices can dispossess</a> (on <a href="#part-5.-in-my-model-a-machine-that-fights-for-free-still-faces-a-deadline">Part 5. In my model, a machine that fights for free still faces a deadline</a>); <a href="the-war-baseline.html#xl-21">Part 10. What I do not claim, and what would change the answer</a> (on <a href="#part-5.-in-my-model-a-machine-that-fights-for-free-still-faces-a-deadline">Part 5. In my model, a machine that fights for free still faces a deadline</a>); <a href="the-war-baseline.html#xl-26">Where to read more</a></li>
 <li><em>Disagreement Without Hidden Information</em>: <a href="disagreement-without-hidden-information.html#xl-2">Part 1. Sides can fight over secrets, or over what both can see</a>; <a href="disagreement-without-hidden-information.html#xl-5">Part 7. Mechanism by mechanism, the traditions part before dominance, not at the end</a>; <a href="disagreement-without-hidden-information.html#xl-15">Where to read more</a></li>
 <li><em>Changing the Ends</em>: <a href="changing-the-ends.html#xl-7">Part 2. What does the series already establish about the baseline machine?</a>; <a href="changing-the-ends.html#xl-37">Where to read more</a></li>
-<li><em>Limits, and an Answer</em>: <a href="limits-and-an-answer.html#xl-20">Part 3. What the rest of the series finds, and where each paper says it stops</a> (on <a href="#part-4.-the-2004-rule-for-answering-an-offer-is-not-a-best-choice-and-the-printed-tables-do-not-follow-from-the-text">Part 4. The 2004 rule for answering an offer is not a best choice, and the printed tables do not follow from the text</a>); <a href="limits-and-an-answer.html#xl-50">Part 12. Where the argument is thin, and what would change it</a> (on <a href="#none-of-the-earlier-learning-models-i-draw-on-has-a-strong-side-that-fights-for-free">None of the earlier learning models I draw on has a strong side that fights for free</a>); <a href="limits-and-an-answer.html#xl-67">Where to read more</a></li></ul></section>
+<li><em>Limits, and an Answer</em>: <a href="limits-and-an-answer.html#xl-20">Part 3. What the rest of the series finds, and where each paper says it stops</a> (on <a href="#part-4.-the-2004-rule-for-answering-an-offer-is-not-a-best-choice-and-the-printed-tables-do-not-follow-from-the-text">Part 4. The 2004 rule for answering an offer is not a best choice, and the printed tables do not follow from the text</a>); <a href="limits-and-an-answer.html#xl-50">Part 12. Where the argument is thin, and what would change it</a> (on <a href="#none-of-the-earlier-learning-models-i-draw-on-has-a-strong-side-that-fights-for-free">None of the earlier learning models I draw on has a strong side that fights for free</a>); <a href="limits-and-an-answer.html#xl-67">Where to read more</a></li>
+<li><em>Reading Your Own Defeats</em>: <a href="reading-your-own-defeats.html#xl-1">Part 1. The odds in a war model belong to someone</a>; <a href="reading-your-own-defeats.html#xl-4">Part 2. The model is a war along a line of forts, and only the humans' reading changes</a>; <a href="reading-your-own-defeats.html#xl-6">Part 3. In the model, misreading brings a chance of outright defeat and a longer war</a>; <a href="reading-your-own-defeats.html#xl-7">Where to read more</a></li></ul></section>
 </div></main>
 <div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
 <script>
 (function () {
-  var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
+  var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer", "reading-your-own-defeats": "Reading Your Own Defeats", "superintelligent-desires": "Superintelligent Desires"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
   if (!f || !a || !Object.prototype.hasOwnProperty.call(T, f) || !/^xl-[0-9]+$/.test(a)) return;
   var d = document.getElementById('xl-back'), l = d.querySelector('a');
   l.href = f + '.html#' + a; l.textContent = '\u2190 Back to ' + T[f]; d.hidden = false;
+})();
+</script>
+<div id="xl-inpage" class="xl-back" hidden><a href="#">&#8617; Back to where you were</a></div>
+<script>
+(function () {
+  var bar = document.getElementById('xl-inpage'), link = bar.querySelector('a'), y = null;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || a === link || a.closest('nav.toc')) return;
+    y = window.scrollY; bar.hidden = false;
+  });
+  link.addEventListener('click', function (e) { e.preventDefault(); if (y !== null) window.scrollTo(0, y); bar.hidden = true; y = null; });
 })();
 </script>
 <nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>
