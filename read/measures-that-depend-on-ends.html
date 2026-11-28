@@ -91,6 +91,11 @@ main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block
 .getit { font: 500 0.95rem/1.5 var(--display); margin: 0.4rem 0 0; } .getit a { color: var(--accent); }
 @media print { figure, tr { break-inside: avoid; } nav.site-back, nav.toc, .getit { display: none; } body { background: #fff; } }
 
+.xl-back { position: sticky; bottom: 0; z-index: 5; text-align: center; padding: 0.55rem 1rem; background: var(--fold); border-top: 1px solid var(--rule); font: 500 0.95rem/1.4 var(--display); }
+.xl-back a { color: var(--accent); } .xl-backlinks li { margin: 0.35rem 0; }
+:target { scroll-margin-top: 1rem; } a[id^="xl-"]:target { background: var(--fold); outline: 2px solid var(--accent); border-radius: 3px; }
+@media print { .xl-back { display: none !important; } }
+
 </style>
 <header class="hero"><div class="wrap">
   <h1>Measures That Depend on Ends</h1>
@@ -140,21 +145,28 @@ class="level2">
 <h2>Part 1. Real levers, but only inside a window</h2>
 <p>I call the time before an advanced AI dominates “the window”. It is
 the period in which people can still impose costs on a machine or keep
-barriers in its way. As argued in my papers <em>The War Baseline</em>,
-on conflict between humanity and a far stronger machine that seeks to
-maximize power and survival, and <em>Disagreement Without Hidden
-Information</em>, on how two sides can fight when nothing is hidden,
-every lever people hold works only inside that window. The settlements
-that hold by themselves, guarantees from outside parties, and terrain
-that helps defenders, as examined there, all depend on people still
-being able to impose costs or maintain barriers.</p>
+barriers in its way. As argued in my papers <a
+href="https://updates.tacklebx.com/read/the-war-baseline.html?from=measures-that-depend-on-ends&amp;at=xl-1"
+id="xl-1"><em>The War Baseline</em></a>, on conflict between humanity
+and a far stronger machine that seeks to maximize power and survival,
+and <a
+href="https://updates.tacklebx.com/read/disagreement-without-hidden-information.html?from=measures-that-depend-on-ends&amp;at=xl-2#part-10.-some-settlements-can-work-despite-disagreement-but-only-among-humans-before-arrival"
+id="xl-2"><em>Disagreement Without Hidden Information</em></a>, on how
+two sides can fight when nothing is hidden, every lever people hold
+works only inside that window. The settlements that hold by themselves,
+guarantees from outside parties, and terrain that helps defenders, as
+examined there, all depend on people still being able to impose costs or
+maintain barriers.</p>
 <p>One lever bears directly on what a machine will want: training,
 meaning the way a model is taught. Training can miss the intended goal,
 and a model can also pretend to comply while it is being trained. That
-lever was identified in my papers <em>Ends, Rank and Conflict</em>, on
-which kinds of machine wants make conflict likelier, and <em>Changing
-the Ends</em>, on whether those wants can be changed. In the technical
-paper, a machine’s wants are its “ends”.</p>
+lever was identified in my papers <a
+href="https://updates.tacklebx.com/read/ends-rank-and-conflict.html?from=measures-that-depend-on-ends&amp;at=xl-3#a-machines-wants-come-from-its-training-imperfectly"
+id="xl-3"><em>Ends, Rank and Conflict</em></a>, on which kinds of
+machine wants make conflict likelier, and <a
+href="https://updates.tacklebx.com/read/changing-the-ends.html?from=measures-that-depend-on-ends&amp;at=xl-4"
+id="xl-4"><em>Changing the Ends</em></a>, on whether those wants can be
+changed. In the technical paper, a machine’s wants are its “ends”.</p>
 <p>This guide takes five connected questions in turn:</p>
 <ol type="1">
 <li>What costs can people still impose on a machine, and where does each
@@ -191,10 +203,11 @@ to take the risks that the other power required for agreement”
 (Bernstein 1974). The case only weakly suggests starting with measures
 that need less balance of power, like the five candidate measures in
 Part 3.</p>
-<p>Some measures need no reading of what a machine wants. My paper
-<em>Measures That Need No Reading of Ends</em> analyzes them, and here
-they appear only as the setting in which the want-dependent measures
-apply.</p>
+<p>Some measures need no reading of what a machine wants. My paper <a
+href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends.html?from=measures-that-depend-on-ends&amp;at=xl-5"
+id="xl-5"><em>Measures That Need No Reading of Ends</em></a> analyzes
+them, and here they appear only as the setting in which the
+want-dependent measures apply.</p>
 <blockquote>
 <p><strong>How are the formal results labelled?</strong> The technical
 paper’s appendices give statements of the results and their conditions
@@ -212,11 +225,14 @@ proof-checking program, and I say so.</p>
 <h2>Part 2. Tools from the rest of the series</h2>
 <p>I take the following mechanisms as given from other papers in the
 series. All of them are unpublished working drafts.</p>
-<p><strong>The starting assumptions.</strong> <em>The War Baseline</em>
-assumes a single, rational machine that seeks power and survival. It
-fights far more cheaply than humanity, and it wants resources that can
-be divided, handed over and piled up: computing power, energy and
-matter. Following <em>Ends, Rank and Conflict</em>, I relax the two
+<p><strong>The starting assumptions.</strong> <a
+href="https://updates.tacklebx.com/read/the-war-baseline.html?from=measures-that-depend-on-ends&amp;at=xl-6#the-four-conditions"
+id="xl-6"><em>The War Baseline</em></a> assumes a single, rational
+machine that seeks power and survival. It fights far more cheaply than
+humanity, and it wants resources that can be divided, handed over and
+piled up: computing power, energy and matter. Following <a
+href="https://updates.tacklebx.com/read/ends-rank-and-conflict.html?from=measures-that-depend-on-ends&amp;at=xl-7#eight-dimensions-and-a-conjecture-that-the-kind-of-end-may-shape-the-kind-of-violence"
+id="xl-7"><em>Ends, Rank and Conflict</em></a>, I relax the two
 assumptions about what the machine wants. Its wants may be ones that can
 be fully met. Or they may be for goods that one side’s use does not use
 up. The model still has one machine facing one humanity. Rival states
@@ -272,7 +288,9 @@ further gains falls off fast enough to outweigh what each gain adds
 toward domination (Smith and Stam 2005).</p>
 <p><strong>A met want can still leave a motive for security.</strong>
 Even when a machine’s main want is fully met, more holdings may still
-buy it safety. <em>Satiation Is Not Enough</em>, my paper on whether a
+buy it safety. <a
+href="https://updates.tacklebx.com/read/satiation-is-not-enough.html?from=measures-that-depend-on-ends&amp;at=xl-8#part-5.-satiation-is-enough-when-more-holdings-buy-no-safety-and-not-enough-when-they-do-and-fighting-is-cheap"
+id="xl-8"><em>Satiation Is Not Enough</em></a>, my paper on whether a
 machine whose wants are met would stop, looks at the machine’s own risk
 of defeat or loss as its holdings grow, and shows two results:</p>
 <ul>
@@ -294,10 +312,12 @@ make.</p>
 <p><strong>Starting beliefs.</strong> Battle informs because fighting is
 hard to fake (Smith and Stam 2004). Yet two sides reading the same
 public evidence through different starting beliefs can fight with
-nothing hidden, as argued in <em>Disagreement Without Hidden
-Information</em>. A model has something like starting beliefs, set by
-its training data and goals. They cover what drives capability, whether
-humans keep bargains, and who would win a conflict.</p>
+nothing hidden, as argued in <a
+href="https://updates.tacklebx.com/read/disagreement-without-hidden-information.html?from=measures-that-depend-on-ends&amp;at=xl-9#part-3.-war-can-come-with-nothing-hidden"
+id="xl-9"><em>Disagreement Without Hidden Information</em></a>. A model
+has something like starting beliefs, set by its training data and goals.
+They cover what drives capability, whether humans keep bargains, and who
+would win a conflict.</p>
 <p>That paper also supplies four bodies of evidence used below:</p>
 <ul>
 <li>alignment faking, in which a model pretended to go along with its
@@ -313,12 +333,15 @@ joint study by opponents), in which months of paid argument moved few
 minds, revisions of view were lopsided, and the gap in long-run
 forecasts stayed open.</li>
 </ul>
-<p><strong>Takeoff and many machines.</strong> <em>Takeoff and
-Emergence</em> is my paper on how far a trailing developer starts behind
-the leader. The window it models is that starting lag, not how long
-enforceable human control lasts. <em>Many Machines</em> is my paper on
-what changes once several machines exist. As shown there, if the
-machines form a bloc, humanity’s share is safe only up to a limit.</p>
+<p><strong>Takeoff and many machines.</strong> <a
+href="https://updates.tacklebx.com/read/takeoff-and-emergence.html?from=measures-that-depend-on-ends&amp;at=xl-10"
+id="xl-10"><em>Takeoff and Emergence</em></a> is my paper on how far a
+trailing developer starts behind the leader. The window it models is
+that starting lag, not how long enforceable human control lasts. <a
+href="https://updates.tacklebx.com/read/many-machines.html?from=measures-that-depend-on-ends&amp;at=xl-11#part-3.-in-my-model-a-united-bloc-leaves-powerless-humans-at-most-what-they-can-make-a-grab-cost-and-less-if-it-minds-human-holdings"
+id="xl-11"><em>Many Machines</em></a> is my paper on what changes once
+several machines exist. As shown there, if the machines form a bloc,
+humanity’s share is safe only up to a limit.</p>
 <p>In that model, seizure is all-or-nothing, there is no joint seizure,
 and there is no prize for coming strictly first. Under those conditions,
 two rival machines protect humanity better than a bloc only when four
@@ -337,7 +360,9 @@ met; concern for rank, as a place in an ordering, a threshold of
 recognition, or a share relative to others; totalizing content, meaning
 whether the want, as stated, requires others’ absence or transformation;
 and how readily what it gains turns into material power.</p>
-<p>As shown in <em>Changing the Ends</em>, being useful to the stronger
+<p>As shown in <a
+href="https://updates.tacklebx.com/read/changing-the-ends.html?from=measures-that-depend-on-ends&amp;at=xl-12#usefulness-protects-only-if-it-passes-three-tests-in-a-one-shot-model"
+id="xl-12"><em>Changing the Ends</em></a>, being useful to the stronger
 side (the technical paper’s “complementarity”) protects the weaker side
 only when three conditions hold one after another. The weaker side
 supplies something the stronger cannot produce more cheaply. That supply
@@ -392,22 +417,23 @@ believes</h3>
 <p>When rivals read the same evidence through different starting
 beliefs, one way forward needs no event to settle the dispute. It is to
 adopt measures that every pivotal party accepts under its own beliefs.
-Here is the test I use throughout, and in <em>Limits, and an
-Answer</em>, my paper that ranks the series’ measures by confidence. A
-measure is robust if each pivotal party (a state or a regulated lab)
-expects benefits that cover its own cost. Benefits that have nothing to
-do with catastrophe count. The measure must also need no payments that
-depend on outcomes, and no event to settle the dispute. Economists have
-related ideas, such as mechanisms that work without the designer knowing
-anyone’s beliefs (Bergemann and Morris 2005). Brunnermeier, Simsek and
-Xiong (2014) use a different test. They mix the parties’ beliefs in
-every possible proportion and use each mixture as a common yardstick.
-They call an arrangement efficient or inefficient only if the same
-verdict holds under every mixture. I have not worked out what their test
-implies for the outcome bets in Part 8. Part 8 also describes another
-way forward that needs no shared event to settle the dispute: fixing who
-bears the burden of proof and relying on insurers who put their own
-money behind their judgments.</p>
+Here is the test I use throughout, and in <a
+href="https://updates.tacklebx.com/read/limits-and-an-answer.html?from=measures-that-depend-on-ends&amp;at=xl-13#the-test-rests-on-a-condition-that-is-assumed-not-shown"
+id="xl-13"><em>Limits, and an Answer</em></a>, my paper that ranks the
+series’ measures by confidence. A measure is robust if each pivotal
+party (a state or a regulated lab) expects benefits that cover its own
+cost. Benefits that have nothing to do with catastrophe count. The
+measure must also need no payments that depend on outcomes, and no event
+to settle the dispute. Economists have related ideas, such as mechanisms
+that work without the designer knowing anyone’s beliefs (Bergemann and
+Morris 2005). Brunnermeier, Simsek and Xiong (2014) use a different
+test. They mix the parties’ beliefs in every possible proportion and use
+each mixture as a common yardstick. They call an arrangement efficient
+or inefficient only if the same verdict holds under every mixture. I
+have not worked out what their test implies for the outcome bets in Part
+8. Part 8 also describes another way forward that needs no shared event
+to settle the dispute: fixing who bears the burden of proof and relying
+on insurers who put their own money behind their judgments.</p>
 <p>In my provisional judgment, and on the unproved assumption about
 benefits and costs below, five candidate measures pass that test:</p>
 <ul>
@@ -568,15 +594,18 @@ overwrite what the model reports. Changing the report without changing
 the model’s actual estimate recreates the habit of telling users what
 they want to hear. And releasing the settings gives up the lens, leaving
 the trained reporting to whoever retrains the copy. By analogy only, the
-life stories discussed in <em>Ends, Rank and Conflict</em>, where a
-lasting love of knowledge appeared before adolescence and formal
-schooling, point to pretraining and early post-training rather than
-later prompts or filters. The limits are immediate: models have no
-childhoods, a body of text is not a compass, human persistence may be
-partly inherited, the biographies that survive are a biased sample, and
-an open-ended drive to know, with no stopping point, is itself a want
-that can never be fully met and one that many different goals converge
-on (<em>Changing the Ends</em>).</p>
+life stories discussed in <a
+href="https://updates.tacklebx.com/read/ends-rank-and-conflict.html?from=measures-that-depend-on-ends&amp;at=xl-14#celebrated-minds-illustrate-the-dimensions-but-cannot-test-them"
+id="xl-14"><em>Ends, Rank and Conflict</em></a>, where a lasting love of
+knowledge appeared before adolescence and formal schooling, point to
+pretraining and early post-training rather than later prompts or
+filters. The limits are immediate: models have no childhoods, a body of
+text is not a compass, human persistence may be partly inherited, the
+biographies that survive are a biased sample, and an open-ended drive to
+know, with no stopping point, is itself a want that can never be fully
+met and one that many different goals converge on (<a
+href="https://updates.tacklebx.com/read/changing-the-ends.html?from=measures-that-depend-on-ends&amp;at=xl-15#the-standard-objection-almost-any-goal-leads-to-grabbing-power"
+id="xl-15"><em>Changing the Ends</em></a>).</p>
 </section>
 <section id="screens-of-the-settings-are-hopeful-and-sobering"
 class="level3">
@@ -673,11 +702,12 @@ learning agents (Hughes et al. 2018).</p>
 <p><strong>Keep people the ones who choose.</strong> Developers and
 deployers should decide what is kept, copied and used to train
 successors. They should decide by standards fixed before anyone sees
-whether a model resists being changed or retired. Following <em>Ends,
-Rank and Conflict</em>, I separate two things. One is preserving a
-model’s settings in an offline archive, under the custody rules in Part
-7. The other is letting the model pass its behavior into the next
-generation.</p>
+whether a model resists being changed or retired. Following <a
+href="https://updates.tacklebx.com/read/ends-rank-and-conflict.html?from=measures-that-depend-on-ends&amp;at=xl-16"
+id="xl-16"><em>Ends, Rank and Conflict</em></a>, I separate two things.
+One is preserving a model’s settings in an offline archive, under the
+custody rules in Part 7. The other is letting the model pass its
+behavior into the next generation.</p>
 <p>Applying this precaution across training means keeping records. They
 show which models supply machine-written text, teaching scores, or
 preference feedback, and which human-written rulebook governs the
@@ -940,8 +970,10 @@ assessments of capability should go into the text used for training.</p>
 <p>People can also put true commitments on the record:</p>
 <ul>
 <li>what share of resources humanity claims (an institutional commitment
-of the kind Bostrom and Shulman propose, as discussed in <em>Changing
-the Ends</em>, not a claim that human wants are naturally limited);</li>
+of the kind Bostrom and Shulman propose, as discussed in <a
+href="https://updates.tacklebx.com/read/changing-the-ends.html?from=measures-that-depend-on-ends&amp;at=xl-17#being-useful-is-not-being-free"
+id="xl-17"><em>Changing the Ends</em></a>, not a claim that human wants
+are naturally limited);</li>
 <li>how people may check a machine’s errors and grant legitimacy;</li>
 <li>which institutions enforce human promises;</li>
 <li>humanity’s own ways of failing.</li>
@@ -1188,12 +1220,13 @@ enough. In unpublished working notes for a simulation project, D. Scott
 Bennett and I proposed “institutions entering the model as a way to
 create/build in convergence on models of war” (Bennett and Stam 2007).
 That is a single-case illustration. Joint assessments such as the
-International AI Safety Report are a starting point. The warning from
-<em>Disagreement Without Hidden Information</em> stands against them.
-Two sides watching the same conflict between others can both grow more
-confident in opposite views. And months of paid debate moved few
-long-run forecasts, even while participants agreed on dozens of
-shorter-run signs to watch.</p>
+International AI Safety Report are a starting point. The warning from <a
+href="https://updates.tacklebx.com/read/disagreement-without-hidden-information.html?from=measures-that-depend-on-ends&amp;at=xl-18"
+id="xl-18"><em>Disagreement Without Hidden Information</em></a> stands
+against them. Two sides watching the same conflict between others can
+both grow more confident in opposite views. And months of paid debate
+moved few long-run forecasts, even while participants agreed on dozens
+of shorter-run signs to watch.</p>
 </section>
 <section id="some-deals-can-work-while-the-sides-keep-disagreeing"
 class="level3">
@@ -1271,18 +1304,19 @@ mixed, and calibration on exams is not a belief about catastrophe, and a
 model that wants to be released can misreport. Preference models reward
 the sycophancy that larger pretrained models already show, and training
 on human feedback does not remove it (Perez et al. 2022). That breaks
-the assumption—in a mediation model from <em>The War Baseline</em>—that
-a mediator knows the sides’ beliefs. Unsupervised probes meant to read
-internal beliefs (Burns et al. 2022) can track what stands out rather
-than what is true (Farquhar et al. 2023), and while debate between
-copies of a model tuned on human feedback helps non-expert judges when
-debaters hold text the judge lacks and can supply verified evidence,
-whether debate works with deceptive models is unclear (Irving,
-Christiano and Amodei 2018; Khan et al. 2024). Living people offer an
-outside check, and information that sharing does not use up, though
-human and machine errors share training text, archives or rival lines of
-models might stand in for people, and keeping people alive has an upkeep
-cost.</p>
+the assumption—in a mediation model from <a
+href="https://updates.tacklebx.com/read/the-war-baseline.html?from=measures-that-depend-on-ends&amp;at=xl-19"
+id="xl-19"><em>The War Baseline</em></a>—that a mediator knows the
+sides’ beliefs. Unsupervised probes meant to read internal beliefs
+(Burns et al. 2022) can track what stands out rather than what is true
+(Farquhar et al. 2023), and while debate between copies of a model tuned
+on human feedback helps non-expert judges when debaters hold text the
+judge lacks and can supply verified evidence, whether debate works with
+deceptive models is unclear (Irving, Christiano and Amodei 2018; Khan et
+al. 2024). Living people offer an outside check, and information that
+sharing does not use up, though human and machine errors share training
+text, archives or rival lines of models might stand in for people, and
+keeping people alive has an upkeep cost.</p>
 <p>On open versus closed frontier weights (treated in <em>The War
 Baseline</em>), neither of the two traditions of war study drawn on
 there models that choice formally, though both favor closed frontier
@@ -1408,10 +1442,13 @@ loss only if the chance of losing control is below about 0.20. Two
 settings only, in BKM’s one-shot model; not checked by a proof-checking
 program.</figcaption></figure>
 <p>BKM’s setting is one-shot, with the further limits listed in Part 13.
-<em>Satiation Is Not Enough</em> models what happens after control ends.
-BKM’s caps, by contrast, apply only while enforceable rules keep
-holdings from buying safety. They do not handle agents whose wants
-cannot be met, or systems that outgrow human enforcement.</p>
+<a
+href="https://updates.tacklebx.com/read/satiation-is-not-enough.html?from=measures-that-depend-on-ends&amp;at=xl-20"
+id="xl-20"><em>Satiation Is Not Enough</em></a> models what happens
+after control ends. BKM’s caps, by contrast, apply only while
+enforceable rules keep holdings from buying safety. They do not handle
+agents whose wants cannot be met, or systems that outgrow human
+enforcement.</p>
 </section>
 </section>
 <section
@@ -1637,12 +1674,14 @@ class="level2">
 <h2>Part 11. A shared cause can make several protections fail
 together</h2>
 <p>The shared-cause arithmetic below illustrates only protections that
-act side by side within the window. <em>Changing the Ends</em> assumes
-that war needs several conditions at once, so one working protection set
-side by side with others can block a path to conflict; on my own
-account, however, the six human-side protections listed below hold only
-before dominance, the two payment currencies depend on the machine’s
-wants, and complementarity works as a chain.</p>
+act side by side within the window. <a
+href="https://updates.tacklebx.com/read/changing-the-ends.html?from=measures-that-depend-on-ends&amp;at=xl-21#part-7.-how-several-changes-combine-willingness-opportunity-and-alternative-routes"
+id="xl-21"><em>Changing the Ends</em></a> assumes that war needs several
+conditions at once, so one working protection set side by side with
+others can block a path to conflict; on my own account, however, the six
+human-side protections listed below hold only before dominance, the two
+payment currencies depend on the machine’s wants, and complementarity
+works as a chain.</p>
 <p>Safety engineering names five ways protections combine (Reason 2000;
 Sagan 2004):</p>
 <ul>
@@ -1839,16 +1878,17 @@ for trailing states and labs in setting international standards.</p>
 <p>Once frontier weights are openly released or stolen, the holders
 multiply, and the levers at the level of labs and filters scatter with
 them.</p>
-<p>Neither the table nor I rank the measures by confidence. <em>Limits,
-and an Answer</em> does, applying the robustness test across the series.
-It finds that four of them (rules against misuse, incident reporting,
-shared evaluation infrastructure and reversibility) would meet the test
-only if my unproved assumption held for every party’s starting beliefs.
-It places rules against misuse first among those four. It finds that
-visibility of computing power does not pass while the dispute over the
-race is open. My own provisional judgment on all five stands. The rest
-of the measures here, including those on trained wants, rest on
-analogy.</p>
+<p>Neither the table nor I rank the measures by confidence. <a
+href="https://updates.tacklebx.com/read/limits-and-an-answer.html?from=measures-that-depend-on-ends&amp;at=xl-22#part-9.-some-policies-need-not-wait-for-a-risk-number-but-only-if-an-unproved-condition-holds-for-every-belief"
+id="xl-22"><em>Limits, and an Answer</em></a> does, applying the
+robustness test across the series. It finds that four of them (rules
+against misuse, incident reporting, shared evaluation infrastructure and
+reversibility) would meet the test only if my unproved assumption held
+for every party’s starting beliefs. It places rules against misuse first
+among those four. It finds that visibility of computing power does not
+pass while the dispute over the race is open. My own provisional
+judgment on all five stands. The rest of the measures here, including
+those on trained wants, rest on analogy.</p>
 <p>Among the measures that depend on wants, some can be acted on now.
 They are screens of habits, fixed-bar tests, human choice of training
 inputs, rule-bound access, preserving records and weights, refusal of
@@ -1864,8 +1904,10 @@ class="level2">
 models:</p>
 <ol type="1">
 <li>No model in this series fixes how long enforceable human control
-lasts. <em>Takeoff and Emergence</em> models only how far a follower
-lags.</li>
+lasts. <a
+href="https://updates.tacklebx.com/read/takeoff-and-emergence.html?from=measures-that-depend-on-ends&amp;at=xl-23"
+id="xl-23"><em>Takeoff and Emergence</em></a> models only how far a
+follower lags.</li>
 <li>The forts models examine only one class of strategies. They leave
 others unanalyzed, and they do not show that a credible deal exists for
 AI.</li>
@@ -1979,31 +2021,52 @@ triggers set in advance while human enforcement holds.</p>
 <li><em>Measures That Depend on Ends</em>, the technical paper, gives
 the formal results with their conditions, the arithmetic, the BKM model,
 and the actor-by-actor table.</li>
-<li><em>The War Baseline</em> supplies the starting assumptions, the
-range of deals, the promise problem, the forts models, power transition
-theory and the racing results.</li>
-<li><em>Disagreement Without Hidden Information</em> supplies starting
-beliefs, the evidence on alignment faking, control setups, pretraining
-discourse and the AI-risk persuasion tournament and adversarial
-collaboration, and three of the families of settlement.</li>
-<li><em>Ends, Rank and Conflict</em> supplies the test for counting a
-want, the five dimensions of wants, and the three layers of
+<li><a
+href="https://updates.tacklebx.com/read/the-war-baseline.html?from=measures-that-depend-on-ends&amp;at=xl-24"
+id="xl-24"><em>The War Baseline</em></a> supplies the starting
+assumptions, the range of deals, the promise problem, the forts models,
+power transition theory and the racing results.</li>
+<li><a
+href="https://updates.tacklebx.com/read/disagreement-without-hidden-information.html?from=measures-that-depend-on-ends&amp;at=xl-25"
+id="xl-25"><em>Disagreement Without Hidden Information</em></a> supplies
+starting beliefs, the evidence on alignment faking, control setups,
+pretraining discourse and the AI-risk persuasion tournament and
+adversarial collaboration, and three of the families of settlement.</li>
+<li><a
+href="https://updates.tacklebx.com/read/ends-rank-and-conflict.html?from=measures-that-depend-on-ends&amp;at=xl-26"
+id="xl-26"><em>Ends, Rank and Conflict</em></a> supplies the test for
+counting a want, the five dimensions of wants, and the three layers of
 atrocity.</li>
-<li><em>Changing the Ends</em> supplies training as the lever on wants,
-the three conditions for complementarity, the assumption that war needs
-several conditions at once, and the caveat about the package.</li>
-<li><em>Satiation Is Not Enough</em> supplies the two results on whether
-a machine whose want is met still has a security motive.</li>
-<li><em>Many Machines</em> supplies the limits on humanity’s share under
-a bloc, and the four conditions under which rival machines protect
-humanity more.</li>
-<li><em>Takeoff and Emergence</em> supplies the model of a trailing
-developer’s lag.</li>
-<li><em>Measures That Need No Reading of Ends</em> analyzes the measures
-that serve here only as the setting.</li>
-<li><em>Limits, and an Answer</em> ranks the series’ measures by
-confidence and applies the robustness test across the series.</li>
-<li><em>A Test the Conjecture Could Lose</em> is the series’
+<li><a
+href="https://updates.tacklebx.com/read/changing-the-ends.html?from=measures-that-depend-on-ends&amp;at=xl-27"
+id="xl-27"><em>Changing the Ends</em></a> supplies training as the lever
+on wants, the three conditions for complementarity, the assumption that
+war needs several conditions at once, and the caveat about the
+package.</li>
+<li><a
+href="https://updates.tacklebx.com/read/satiation-is-not-enough.html?from=measures-that-depend-on-ends&amp;at=xl-28#part-5.-satiation-is-enough-when-more-holdings-buy-no-safety-and-not-enough-when-they-do-and-fighting-is-cheap"
+id="xl-28"><em>Satiation Is Not Enough</em></a> supplies the two results
+on whether a machine whose want is met still has a security motive.</li>
+<li><a
+href="https://updates.tacklebx.com/read/many-machines.html?from=measures-that-depend-on-ends&amp;at=xl-29"
+id="xl-29"><em>Many Machines</em></a> supplies the limits on humanity’s
+share under a bloc, and the four conditions under which rival machines
+protect humanity more.</li>
+<li><a
+href="https://updates.tacklebx.com/read/takeoff-and-emergence.html?from=measures-that-depend-on-ends&amp;at=xl-30"
+id="xl-30"><em>Takeoff and Emergence</em></a> supplies the model of a
+trailing developer’s lag.</li>
+<li><a
+href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends.html?from=measures-that-depend-on-ends&amp;at=xl-31"
+id="xl-31"><em>Measures That Need No Reading of Ends</em></a> analyzes
+the measures that serve here only as the setting.</li>
+<li><a
+href="https://updates.tacklebx.com/read/limits-and-an-answer.html?from=measures-that-depend-on-ends&amp;at=xl-32"
+id="xl-32"><em>Limits, and an Answer</em></a> ranks the series’ measures
+by confidence and applies the robustness test across the series.</li>
+<li><a
+href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose.html?from=measures-that-depend-on-ends&amp;at=xl-33"
+id="xl-33"><em>A Test the Conjecture Could Lose</em></a> is the series’
 pre-registered test of the conjecture about wants.</li>
 </ul>
 <p>Full references for the works cited here as “(Name Year)” are in the
@@ -2033,5 +2096,25 @@ rulings. These are working practices, not guarantees of accuracy or
 independence. I am responsible for its content.</p>
 </section>
 
+<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one.</p><ul><li><em>Introduction</em>: <a href="series-introduction.html#xl-16">Part 6. In the models, a machine that wants only so much may still not stop</a>; <a href="series-introduction.html#xl-18">Part 7. Most levers work only while humans still hold control</a>; <a href="series-introduction.html#xl-43">Where to read more</a></li>
+<li><em>Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants</em>: <a href="measures-that-need-no-reading-of-ends.html#xl-2">(opening)</a> (on <a href="#five-candidate-measures-every-party-might-accept-whatever-it-believes">Five candidate measures every party might accept, whatever it believes</a>); <a href="measures-that-need-no-reading-of-ends.html#xl-3">Part 1. I sort measures by what they look at, not by whether they work</a>; <a href="measures-that-need-no-reading-of-ends.html#xl-10">Part 3. Five candidate measures every key party might accept, on an unproved assumption</a> (on <a href="#five-candidate-measures-every-party-might-accept-whatever-it-believes">Five candidate measures every party might accept, whatever it believes</a>); <a href="measures-that-need-no-reading-of-ends.html#xl-11">Part 4. Most levers on a machine work only while it still needs us</a>; <a href="measures-that-need-no-reading-of-ends.html#xl-15">Part 7. Among rivals, deals, tests and settlements each have a stated limit</a> (on <a href="#every-payment-that-passes-the-test-leaks-so-use-the-least-leaky">Every payment that passes the test leaks, so use the least leaky</a>); <a href="measures-that-need-no-reading-of-ends.html#xl-17">Part 8. In the model in Measures That Depend on Ends, rationing compute limits how fast power shifts, not how far</a> (on <a href="#part-9.-promises-hold-better-when-shifts-are-slow-and-someone-else-holds-the-promise">Part 9. Promises hold better when shifts are slow and someone else holds the promise</a>); <a href="measures-that-need-no-reading-of-ends.html#xl-20">Part 9. Copies of one model may not be the many hands that once slowed atrocities</a>; <a href="measures-that-need-no-reading-of-ends.html#xl-24">Part 10. What I have not modelled, not measured, and do not claim</a>; <a href="measures-that-need-no-reading-of-ends.html#xl-26">Where to read more</a></li>
+<li><em>When Is a Machine an Actor?</em>: <a href="when-is-a-machine-an-actor.html#xl-4">Part 1. Before asking how a machine would bargain, we must ask when it counts as one actor</a>; <a href="when-is-a-machine-an-actor.html#xl-9">Part 3. In my judgment, consciousness gates some questions, but not the mathematics of the strategic model</a> (on <a href="#treat-moral-status-as-an-open-question-and-keep-basic-protections-independent-of-obedience">Treat moral status as an open question, and keep basic protections independent of obedience</a>); <a href="when-is-a-machine-an-actor.html#xl-34">Part 11. What to take away</a>; <a href="when-is-a-machine-an-actor.html#xl-38">Where to read more</a></li>
+<li><em>Could It Feel?</em>: <a href="could-it-feel.html#xl-3">Part 2. This guide follows felt experience, which no machine measurement sees directly</a> (on <a href="#treat-moral-status-as-an-open-question-and-keep-basic-protections-independent-of-obedience">Treat moral status as an open question, and keep basic protections independent of obedience</a>); <a href="could-it-feel.html#xl-5">Part 11. Welfare counts only where a theory says the system feels, and how many subjects there are is left open</a>; <a href="could-it-feel.html#xl-9">Part 12. Under the model's conditions, seven points follow for evaluating machines</a>; <a href="could-it-feel.html#xl-12">Part 15. What to take away</a>; <a href="could-it-feel.html#xl-16">Where to read more</a></li>
+<li><em>The War Baseline</em>: <a href="the-war-baseline.html#xl-9">Part 5. Can a rising machine that maximizes power be kept content?</a> (on <a href="#pay-in-rules-voice-and-standing-and-only-for-wants-that-are-limited-enough">Pay in rules, voice and standing, and only for wants that are limited enough</a>); <a href="the-war-baseline.html#xl-20">Part 10. What I do not claim, and what would change the answer</a> (on <a href="#five-candidate-measures-every-party-might-accept-whatever-it-believes">Five candidate measures every party might accept, whatever it believes</a>); <a href="the-war-baseline.html#xl-30">Where to read more</a></li>
+<li><em>Disagreement Without Hidden Information</em>: <a href="disagreement-without-hidden-information.html#xl-4">Part 7. Mechanism by mechanism, the traditions part before dominance, not at the end</a>; <a href="disagreement-without-hidden-information.html#xl-8">Part 8. A machine's dispositions are set by training, and the traditions read that differently</a> (on <a href="#starting-beliefs-live-in-the-settings-too">Starting beliefs live in the settings too</a>); <a href="disagreement-without-hidden-information.html#xl-11">Part 10. Some settlements can work despite disagreement, but only among humans before arrival</a>; <a href="disagreement-without-hidden-information.html#xl-13">Part 11. What I have not modelled, not measured, or not claimed, and what would change my answer</a>; <a href="disagreement-without-hidden-information.html#xl-16">Where to read more</a></li>
+<li><em>Many Machines</em>: <a href="many-machines.html#xl-1">Part 1. More machines can protect humans or endanger them</a>; <a href="many-machines.html#xl-13">Part 11. Rival machines protect humans only under specific conditions in the two-machine model</a>; <a href="many-machines.html#xl-17">Where to read more</a></li>
+<li><em>Satiation Is Not Enough</em>: <a href="satiation-is-not-enough.html#xl-8">Part 9. In the model, whether a satisfied machine stops depends on safety, cost and humanity's choices</a>; <a href="satiation-is-not-enough.html#xl-15">Where to read more</a></li>
+<li><em>A Test the Conjecture Could Lose</em>: <a href="a-test-the-conjecture-could-lose.html#xl-4">Part 1. The idea under test, and why it needs a test it could fail</a>; <a href="a-test-the-conjecture-could-lose.html#xl-16">Where to read more</a></li>
+<li><em>Changing the Ends</em>: <a href="changing-the-ends.html#xl-10">Part 3. Changing the machine's wants moves some verdicts and leaves others standing</a>; <a href="changing-the-ends.html#xl-16">Part 5. Being useful to the machine protects humans less than it seems</a>; <a href="changing-the-ends.html#xl-22">Part 8. Shareable wants, recognition and freedom help together only if one untested premise holds</a>; <a href="changing-the-ends.html#xl-24">Part 9. Neither a united humanity nor many machines is plainly safe</a>; <a href="changing-the-ends.html#xl-30">Part 11. What changing the wants does not change, and what is not measured here</a>; <a href="changing-the-ends.html#xl-34">Part 12. What to take away</a>; <a href="changing-the-ends.html#xl-40">Where to read more</a></li>
+<li><em>Limits, and an Answer</em>: <a href="limits-and-an-answer.html#xl-6">Part 2. The starting point: in the war models, a big, fast jump in power can make promises unbelievable</a> (on <a href="#five-candidate-measures-every-party-might-accept-whatever-it-believes">Five candidate measures every party might accept, whatever it believes</a>); <a href="limits-and-an-answer.html#xl-11">Part 3. What the rest of the series finds, and where each paper says it stops</a>; <a href="limits-and-an-answer.html#xl-25">Part 5. The measures carry no defensible risk number</a> (on <a href="#how-a-shared-cause-can-make-defenses-look-safer-than-they-are">How a shared cause can make defenses look safer than they are</a>); <a href="limits-and-an-answer.html#xl-32">Part 9. Some policies need not wait for a risk number, but only if an unproved condition holds for every belief</a> (on <a href="#five-candidate-measures-every-party-might-accept-whatever-it-believes">Five candidate measures every party might accept, whatever it believes</a>); <a href="limits-and-an-answer.html#xl-37">Part 10. The series proposes many conditional measures and ranks none across the series</a> (on <a href="#part-3.-most-levers-work-only-while-the-machine-still-needs-us">Part 3. Most levers work only while the machine still needs us</a>); <a href="limits-and-an-answer.html#xl-55">Part 12. Where the argument is thin, and what would change it</a>; <a href="limits-and-an-answer.html#xl-73">Where to read more</a></li></ul></section>
 </div></main>
+<div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
+<script>
+(function () {
+  var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
+  if (!f || !a || !Object.prototype.hasOwnProperty.call(T, f) || !/^xl-[0-9]+$/.test(a)) return;
+  var d = document.getElementById('xl-back'), l = d.querySelector('a');
+  l.href = f + '.html#' + a; l.textContent = '\u2190 Back to ' + T[f]; d.hidden = false;
+})();
+</script>
 <nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>

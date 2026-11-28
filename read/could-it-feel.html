@@ -91,6 +91,11 @@ main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block
 .getit { font: 500 0.95rem/1.5 var(--display); margin: 0.4rem 0 0; } .getit a { color: var(--accent); }
 @media print { figure, tr { break-inside: avoid; } nav.site-back, nav.toc, .getit { display: none; } body { background: #fff; } }
 
+.xl-back { position: sticky; bottom: 0; z-index: 5; text-align: center; padding: 0.55rem 1rem; background: var(--fold); border-top: 1px solid var(--rule); font: 500 0.95rem/1.4 var(--display); }
+.xl-back a { color: var(--accent); } .xl-backlinks li { margin: 0.35rem 0; }
+:target { scroll-margin-top: 1rem; } a[id^="xl-"]:target { background: var(--fold); outline: 2px solid var(--accent); border-radius: 3px; }
+@media print { .xl-back { display: none !important; } }
+
 </style>
 <header class="hero"><div class="wrap">
   <h1>Could It Feel?</h1>
@@ -196,8 +201,10 @@ multiplications: a type counts only as far as the theory credits it. A
 verdict is graded from zero to one, and each theory judges the kind of
 consciousness it targets. Two types are drawn, as in the paper’s
 comparisons; with more types, the sum runs over all.</figcaption></figure>
-<p>Three building blocks come from <em>When Is a Machine an Actor?</em>,
-my paper on when an AI system counts as a single strategic actor:</p>
+<p>Three building blocks come from <a
+href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.html?from=could-it-feel&amp;at=xl-1"
+id="xl-1"><em>When Is a Machine an Actor?</em></a>, my paper on when an
+AI system counts as a single strategic actor:</p>
 <ul>
 <li>All copies of a deployed lineage are treated as one actor. The check
 is whether the copies’ pooled choices are consistent across the
@@ -205,11 +212,13 @@ situations they cover.</li>
 <li>Selection fixes what a system is after only in the situations where
 it was tested. It makes the system’s choices consistent only at the
 optimum.</li>
-<li>The strategic actor in <em>The War Baseline</em>, my paper on
-strategic conflict, does not need to be conscious. This holds by
-construction, not as an empirical finding. What a system is after is
-defined on its behaviour. Every theory of consciousness in the roster is
-defined on its internal structure and its hardware.</li>
+<li>The strategic actor in <a
+href="https://updates.tacklebx.com/read/the-war-baseline.html?from=could-it-feel&amp;at=xl-2#part-2.-the-theorys-actor-fits-a-machine-only-by-assumption"
+id="xl-2"><em>The War Baseline</em></a>, my paper on strategic conflict,
+does not need to be conscious. This holds by construction, not as an
+empirical finding. What a system is after is defined on its behaviour.
+Every theory of consciousness in the roster is defined on its internal
+structure and its hardware.</li>
 </ul>
 <p>To keep things concrete, Parts 5 to 7 follow one running example. Two
 organisations share all their background architecture and differ only in
@@ -244,7 +253,9 @@ account and the body-centred hybrid theories answer for sentience. Part
 4 describes each theory.</p>
 <p>I focus on felt experience and sentience. The welfare questions of
 Part 11 turn on whether a system feels. So do the moral-status questions
-examined in <em>Measures That Depend on Ends</em>, my paper on
+examined in <a
+href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html?from=could-it-feel&amp;at=xl-3#treat-moral-status-as-an-open-question-and-keep-basic-protections-independent-of-obedience"
+id="xl-3"><em>Measures That Depend on Ends</em></a>, my paper on
 governance measures that depend on reading what a system wants. Take any
 finite list of candidate organisations whose relevant profiles can be
 told apart by measurements reflecting a system’s own organisation rather
@@ -1538,13 +1549,15 @@ id="part-11.-welfare-counts-only-where-a-theory-says-the-system-feels-and-how-ma
 class="level2">
 <h2>Part 11. Welfare counts only where a theory says the system feels,
 and how many subjects there are is left open</h2>
-<p>In <em>When Is a Machine an Actor?</em>, what a system is after is
-defined by consistent choices across the situations under consideration.
-Those choices provide a starting score for how it ranks outcomes. Any
-internal state that changes choices, such as the emotion-like steering
-reported by Chandaria et al. (2026), is folded into the situation before
-consistency is tested. That way, a choice that shifts with internal
-state is not misread as incoherence.</p>
+<p>In <a
+href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.html?from=could-it-feel&amp;at=xl-4#part-5.-in-the-model-what-a-machine-wants-is-read-off-its-choices-by-definition"
+id="xl-4"><em>When Is a Machine an Actor?</em></a>, what a system is
+after is defined by consistent choices across the situations under
+consideration. Those choices provide a starting score for how it ranks
+outcomes. Any internal state that changes choices, such as the
+emotion-like steering reported by Chandaria et al. (2026), is folded
+into the situation before consistency is tested. That way, a choice that
+shifts with internal state is not misread as incoherence.</p>
 <p>On the <strong>sentient branch</strong>, the theories whose target
 includes sentience are Solms’s theory, Seth’s biological naturalism,
 enactivism, CARBON and IONIC. Here the model adds welfare to the actor’s
@@ -1623,7 +1636,9 @@ the model, does not require a self-model. Her condition for a good of
 one’s own matches placing welfare on the sentient branch.</p>
 <p>I recommend no policy here. Welfare protections and governance
 measures that depend on reading a system’s aims and moral status are
-examined in <em>Measures That Depend on Ends</em>.</p>
+examined in <a
+href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html?from=could-it-feel&amp;at=xl-5"
+id="xl-5"><em>Measures That Depend on Ends</em></a>.</p>
 </section>
 <section
 id="part-12.-under-the-models-conditions-seven-points-follow-for-evaluating-machines"
@@ -1663,18 +1678,24 @@ not separately machine-checked.</strong> It goes only through the full
 conditions of Part 9, on a genuine selection step whose starting
 population straddles the threshold.</li>
 </ol>
-<p>How does machine consciousness bear on the conflict mechanisms of
-<em>The War Baseline</em>? By a lemma in <em>When Is a Machine an
-Actor?</em> (which concerns conflict outcomes rather than consciousness
-tests or Part 11’s welfare term), consciousness changes nothing in
-strategic conflict unless it changes a payoff—for instance through
-Frank’s commitment channels or through felt quality shifting a
-punishment penalty.</p>
+<p>How does machine consciousness bear on the conflict mechanisms of <a
+href="https://updates.tacklebx.com/read/the-war-baseline.html?from=could-it-feel&amp;at=xl-7"
+id="xl-7"><em>The War Baseline</em></a>? By a lemma in <a
+href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.html?from=could-it-feel&amp;at=xl-6#does-consciousness-change-anything-in-strategy-the-same-stable-patterns-of-play-hold-when-the-game-and-beliefs-are-fixed-and-payoffs-ignore-the-verdict"
+id="xl-6"><em>When Is a Machine an Actor?</em></a> (which concerns
+conflict outcomes rather than consciousness tests or Part 11’s welfare
+term), consciousness changes nothing in strategic conflict unless it
+changes a payoff—for instance through Frank’s commitment channels or
+through felt quality shifting a punishment penalty.</p>
 <p>I neither rank nor recommend governance measures here. Measures that
 govern AI without any reading of a system’s aims or consciousness are
-developed in <em>Measures That Need No Reading of Ends</em>, my paper on
-governing AI without asking what it wants. Measures that depend on aims
-and welfare are examined in <em>Measures That Depend on Ends</em>.</p>
+developed in <a
+href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends.html?from=could-it-feel&amp;at=xl-8"
+id="xl-8"><em>Measures That Need No Reading of Ends</em></a>, my paper
+on governing AI without asking what it wants. Measures that depend on
+aims and welfare are examined in <a
+href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html?from=could-it-feel&amp;at=xl-9"
+id="xl-9"><em>Measures That Depend on Ends</em></a>.</p>
 </section>
 <section
 id="part-13.-controlled-experiments-could-prove-the-premises-wrong"
@@ -1859,12 +1880,17 @@ roster, not a measurement. With no direct bonus for consciousness, the
 model’s own commitments mean that watching selection leaves the weights
 on theories unchanged, under its conditions. Under imitation collapse,
 self-report carries no evidence. No indicator reads a threshold.</p>
-<p>By construction in <em>When Is a Machine an Actor?</em>, a lineage
-need not feel to be the strategic actor that <em>The War Baseline</em>
-models. Whether a machine can feel, whether it lives, and whether its
-aims are truly its own remain open. Those questions decide what we owe
-it and how far the protections examined in <em>Measures That Depend on
-Ends</em> reach.</p>
+<p>By construction in <a
+href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.html?from=could-it-feel&amp;at=xl-10#part-2.-the-war-baseline-assumes-one-consistent-decision-maker-and-nothing-in-its-list-mentions-consciousness"
+id="xl-10"><em>When Is a Machine an Actor?</em></a>, a lineage need not
+feel to be the strategic actor that <a
+href="https://updates.tacklebx.com/read/the-war-baseline.html?from=could-it-feel&amp;at=xl-11"
+id="xl-11"><em>The War Baseline</em></a> models. Whether a machine can
+feel, whether it lives, and whether its aims are truly its own remain
+open. Those questions decide what we owe it and how far the protections
+examined in <a
+href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html?from=could-it-feel&amp;at=xl-12"
+id="xl-12"><em>Measures That Depend on Ends</em></a> reach.</p>
 </section>
 <section id="where-to-read-more" class="level2">
 <h2>Where to read more</h2>
@@ -1872,17 +1898,26 @@ Ends</em> reach.</p>
 <li><em>Could It Feel?</em> is the technical paper behind this guide.
 Its appendices give the exact definitions, proofs and the table of what
 was machine-checked.</li>
-<li><em>When Is a Machine an Actor?</em> supplies three building blocks:
-treating a lineage’s copies as one actor, the limits on what selection
-fixes, and defining a system’s aims on behaviour rather than
-consciousness. It also supplies the lemma that consciousness changes
-strategic conflict only through payoffs.</li>
-<li><em>The War Baseline</em> models the strategic actor that, by
-construction, need not be conscious.</li>
-<li><em>Measures That Need No Reading of Ends</em> develops governance
-measures that need no reading of a system’s aims or consciousness.</li>
-<li><em>Measures That Depend on Ends</em> examines welfare protections
-and the measures that depend on aims and moral status.</li>
+<li><a
+href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.html?from=could-it-feel&amp;at=xl-13"
+id="xl-13"><em>When Is a Machine an Actor?</em></a> supplies three
+building blocks: treating a lineage’s copies as one actor, the limits on
+what selection fixes, and defining a system’s aims on behaviour rather
+than consciousness. It also supplies the lemma that consciousness
+changes strategic conflict only through payoffs.</li>
+<li><a
+href="https://updates.tacklebx.com/read/the-war-baseline.html?from=could-it-feel&amp;at=xl-14"
+id="xl-14"><em>The War Baseline</em></a> models the strategic actor
+that, by construction, need not be conscious.</li>
+<li><a
+href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends.html?from=could-it-feel&amp;at=xl-15"
+id="xl-15"><em>Measures That Need No Reading of Ends</em></a> develops
+governance measures that need no reading of a system’s aims or
+consciousness.</li>
+<li><a
+href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html?from=could-it-feel&amp;at=xl-16"
+id="xl-16"><em>Measures That Depend on Ends</em></a> examines welfare
+protections and the measures that depend on aims and moral status.</li>
 </ul>
 <p>Full references for the works cited as (Name Year) are in the
 technical paper.</p>
@@ -1911,5 +1946,18 @@ reading of McFadden (2020). These are working practices, not guarantees
 of accuracy or independence. I am responsible for the content.</p>
 </section>
 
+<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one.</p><ul><li><em>Introduction</em>: <a href="series-introduction.html#xl-6">Part 4. When the model can treat a machine as an actor</a>; <a href="series-introduction.html#xl-21">Part 8. What none of this claims, and what survives</a> (on <a href="#part-1.-could-selection-on-machines-do-what-it-may-have-done-for-animals">Part 1. Could selection on machines do what it may have done for animals?</a>); <a href="series-introduction.html#xl-34">Where to read more</a></li>
+<li><em>Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants</em>: <a href="measures-that-need-no-reading-of-ends.html#xl-33">Where to read more</a></li>
+<li><em>When Is a Machine an Actor?</em>: <a href="when-is-a-machine-an-actor.html#xl-1">Part 1. Before asking how a machine would bargain, we must ask when it counts as one actor</a>; <a href="when-is-a-machine-an-actor.html#xl-8">Part 3. In my judgment, consciousness gates some questions, but not the mathematics of the strategic model</a>; <a href="when-is-a-machine-an-actor.html#xl-16">Part 5. In the model, what a machine wants is read off its choices, by definition</a>; <a href="when-is-a-machine-an-actor.html#xl-19">Part 6. In the model, selection backs consistent choices only where it tested them, and only under stated conditions</a> (on <a href="#the-basic-result">The basic result</a>); <a href="when-is-a-machine-an-actor.html#xl-31">Part 10. What I do not show, and what would change the answer</a>; <a href="when-is-a-machine-an-actor.html#xl-32">Part 11. What to take away</a>; <a href="when-is-a-machine-an-actor.html#xl-36">Where to read more</a></li>
+<li><em>Limits, and an Answer</em>: <a href="limits-and-an-answer.html#xl-17">Part 3. What the rest of the series finds, and where each paper says it stops</a>; <a href="limits-and-an-answer.html#xl-44">Part 10. The series proposes many conditional measures and ranks none across the series</a> (on <a href="#part-11.-welfare-counts-only-where-a-theory-says-the-system-feels-and-how-many-subjects-there-are-is-left-open">Part 11. Welfare counts only where a theory says the system feels, and how many subjects there are is left open</a>); <a href="limits-and-an-answer.html#xl-64">Where to read more</a></li></ul></section>
 </div></main>
+<div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
+<script>
+(function () {
+  var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
+  if (!f || !a || !Object.prototype.hasOwnProperty.call(T, f) || !/^xl-[0-9]+$/.test(a)) return;
+  var d = document.getElementById('xl-back'), l = d.querySelector('a');
+  l.href = f + '.html#' + a; l.textContent = '\u2190 Back to ' + T[f]; d.hidden = false;
+})();
+</script>
 <nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>
