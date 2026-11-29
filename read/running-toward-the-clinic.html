@@ -89,7 +89,7 @@ figure figcaption { font: 400 0.92rem/1.5 var(--body); color: var(--muted); marg
 main.prose blockquote { border-left: 3px solid var(--accent); background: var(--fold); margin: 1.5rem 0; padding: 0.9rem 1.1rem; }
 main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block; overflow-x: auto; margin: 1.2rem 0; } main.prose th, main.prose td { border-bottom: 1px solid var(--rule); padding: 0.35rem 0.6rem; text-align: left; vertical-align: top; }
 .getit { font: 500 0.95rem/1.5 var(--display); margin: 0.4rem 0 0; } .getit a { color: var(--accent); }
-@media print { figure, tr { break-inside: avoid; } nav.site-back, nav.toc, .getit { display: none; } body { background: #fff; } }
+@media print { figure, tr { break-inside: avoid; } nav.site-back, nav.toc, .getit { display: none; } body { background: #fff; } details.fold { break-inside: avoid; } }
 
 .xl-back { position: sticky; bottom: 0; z-index: 5; text-align: center; padding: 0.55rem 1rem; background: var(--fold); border-top: 1px solid var(--rule); font: 500 0.95rem/1.4 var(--display); }
 .xl-back a { color: var(--accent); } .xl-backlinks li { margin: 0.35rem 0; }
@@ -101,7 +101,7 @@ main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block
   <h1>Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition</h1>
   <p class="subtitle">A plain-language guide to the working paper of the same name (illustrated edition)</p>
   <p class="byline">Allan C. Stam · University of Virginia · Version 2, 27 November 2026</p>
-  <p class="getit">Paper 2 of a series on superintelligence and conflict. <a href="https://updates.tacklebx.com/read/running-toward-the-clinic.pdf">This guide as a PDF</a> · <a href="https://updates.tacklebx.com/read/running-toward-the-clinic-technical.pdf">The technical paper</a> · <a href="https://updates.tacklebx.com/read/series-versions.html">Versions</a></p>
+  <p class="getit">Paper 2 of a series on superintelligence and conflict. <a href="https://updates.tacklebx.com/read/running-toward-the-clinic.pdf">This guide as a PDF</a> · <a href="https://updates.tacklebx.com/read/running-toward-the-clinic-technical.pdf">The technical paper</a> · <a href="https://updates.tacklebx.com/read/running-toward-the-clinic-replication.zip">Replication files</a> · <a href="https://updates.tacklebx.com/read/series-versions.html">Versions</a></p>
   <nav class="toc" aria-label="Contents"><details><summary>Contents</summary><ol>
 <li><a href="#part-1.-counting-biological-risk-beside-health-benefits-leaves-the-balance-open">Part 1. Counting biological risk beside health benefits leaves the balance open</a></li>
 <li><a href="#part-2.-the-laboratory-behind-the-question-is-known-mainly-from-its-owners-account">Part 2. The laboratory behind the question is known mainly from its owner’s account</a></li>
@@ -371,13 +371,12 @@ id="part-4.-one-yardstick-every-healthy-year-gained-or-lost-counted-once"
 class="level2">
 <h2>Part 4. One yardstick: every healthy year gained or lost, counted
 once</h2>
-<blockquote>
-<p><strong>What is a year of healthy life?</strong></p>
+<details class="fold"><summary><span class="q">What is a year of healthy life?</span></summary><div class="fold-body">
 <p>The technical paper’s unit is the disability-adjusted life year, or
 DALY. One DALY is one year of healthy life lost. Using one unit for
 benefits and harms is what lets them be set against each other in a
 single ledger.</p>
-</blockquote>
+</div></details>
 <section
 id="the-earlier-model-supplies-a-speed-threshold-and-a-health-balance"
 class="level3">
@@ -1148,8 +1147,7 @@ strongly danger responds to speed. Without that convention, the relative
 scale of the two readings’ danger also enters. Counted from the start,
 these disagreements may, in my judgment, be a firmer core result than
 the unfinished construction described in Part 12.</p>
-<blockquote>
-<p><strong>How are these results checked?</strong></p>
+<details class="fold"><summary><span class="q">How are these results checked?</span></summary><div class="fold-body">
 <p>The technical paper’s appendix records how each claim is supported:
 proved by hand, checked by a proof-checking program, computed, or an
 accounting rule. A proof-checking program confirms that a conclusion
@@ -1160,7 +1158,7 @@ under the level reading, the plateau result under the speed reading
 counted from the start, the defence race under the level reading and
 under the speed reading counted from the start, Result B, and the
 disagreements counted from the start.</p>
-</blockquote>
+</div></details>
 </section>
 </section>
 <section id="part-11.-the-evidence-on-misuse-stops-at-task-performance"
@@ -1227,8 +1225,7 @@ prints no control values. The four Anthropic trials report no plan free
 of critical failures, no plan judged likely to succeed, or
 model-assisted protocols that were not viable. Graded WEAK.</li>
 </ul>
-<blockquote>
-<p><strong>What do the individual trials report?</strong></p>
+<details class="fold"><summary><span class="q">What do the individual trials report?</span></summary><div class="fold-body">
 <ul>
 <li>OpenAI’s test of GPT-4, with tasks built and scored by Gryphon
 Scientific, reports average gains of 0.88 (experts) and 0.25 (students)
@@ -1266,7 +1263,7 @@ authority over the design or how it was carried out, developer staff are
 thanked for design and operations help, and the authors declare no
 competing interests.</li>
 </ul>
-</blockquote>
+</div></details>
 <p>My reading of the record, not a derived result, is that the evidence
 so far suggests models help more with knowing and planning than with
 doing. None of the eight trials measures attack probability, casualties,
@@ -1476,9 +1473,8 @@ floor (the lowest allowable value is zero, which a log scale cannot
 draw); each high end treats deaths as caused outright. The factor of
 about 260 is whether an attack brought a death forward or caused it. My
 arithmetic on the working paper’s counts, graded WEAK.</figcaption></figure>
-<blockquote>
-<p><strong>Why would a death brought forward cost so
-little?</strong></p>
+<details class="fold"><summary><span class="q">Why would a death brought forward cost so
+little?</span></summary><div class="fold-body">
 <p>If an attack hastens a death that would have come soon anyway, WHO’s
 life table counts the difference between the standard years lost at the
 two ages. That comes to less than the time by which the death was
@@ -1487,7 +1483,7 @@ displacement, or “harvesting” (Zeger et al. 1999; Schwartz 2000). I cite
 those works only to show the idea exists. I checked their permanent
 publication identifiers without reading the articles. The factor of
 about 260 is 21.62 years divided by 30 days.</p>
-</blockquote>
+</div></details>
 </section>
 <section id="when-misuse-or-hospitals-would-decide-a-comparison"
 class="level3">
@@ -1885,8 +1881,10 @@ technical paper.</p>
 <p><strong>The technical paper:</strong> Allan C. Stam, “Running Toward
 the Clinic: Speed, Biological Risk and Health in the AI Transition,”
 posted at
-https://updates.tacklebx.com/read/running-toward-the-clinic-technical.pdf.
-It holds the models, proofs and sources behind this guide.</p>
+<a href="https://updates.tacklebx.com/read/running-toward-the-clinic-technical.pdf">https://updates.tacklebx.com/read/running-toward-the-clinic-technical.pdf</a>.
+It holds the models, proofs and sources behind this guide. The
+replication files (programs, run outputs and figures) are posted at
+<a href="https://updates.tacklebx.com/read/running-toward-the-clinic-replication.zip">https://updates.tacklebx.com/read/running-toward-the-clinic-replication.zip</a>.</p>
 <p><strong>Proof status:</strong> A scripted check found all 108 Lean
 theorem names the paper cites in its proof project, and no placeholder
 for an unfinished proof, but Lean was not rebuilt for that check and the
@@ -1907,7 +1905,7 @@ guarantees of accuracy or independence. I am responsible for the paper’s
 content.</p>
 </section>
 
-<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one.</p><ul><li><em>Introduction</em>: <a href="series-introduction.html#xl-4">Part 3. In the cyber model, speeding up can lower or raise harm around the peak</a>; <a href="series-introduction.html#xl-31">Where to read more</a></li>
+<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one, or the book at the chapter that draws on this paper.</p><ul><li><em>Introduction</em>: <a href="series-introduction.html#xl-4">Part 3. In the cyber model, speeding up can lower or raise harm around the peak</a>; <a href="series-introduction.html#xl-31">Where to read more</a></li>
 <li><em>Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants</em>: <a href="measures-that-need-no-reading-of-ends.html#xl-5">Part 1. I sort measures by what they look at, not by whether they work</a>; <a href="measures-that-need-no-reading-of-ends.html#xl-13">Part 6. In the biology model in Running Toward the Clinic, a countermeasure programme helps at a given speed, within limits</a> (on <a href="#six-interventions-each-moving-named-pieces">Six interventions, each moving named pieces</a>); <a href="measures-that-need-no-reading-of-ends.html#xl-23">Part 10. What I have not modelled, not measured, and do not claim</a> (on <a href="#what-would-settle-what">What would settle what</a>); <a href="measures-that-need-no-reading-of-ends.html#xl-28">Where to read more</a></li>
 <li><em>Takeoff and Emergence</em>: <a href="takeoff-and-emergence.html#xl-5">Part 11. Speed, secrecy and open weights: links I conjecture to two earlier papers</a>; <a href="takeoff-and-emergence.html#xl-14">Where to read more</a></li>
 <li><em>Limits, and an Answer</em>: <a href="limits-and-an-answer.html#xl-9">Part 3. What the rest of the series finds, and where each paper says it stops</a>; <a href="limits-and-an-answer.html#xl-36">Part 10. The series proposes many conditional measures and ranks none across the series</a>; <a href="limits-and-an-answer.html#xl-58">Part 12. Where the argument is thin, and what would change it</a>; <a href="limits-and-an-answer.html#xl-61">Where to read more</a></li></ul></section>
@@ -1915,10 +1913,22 @@ content.</p>
 <div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
 <script>
 (function () {
-  var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
+  var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer", "reading-your-own-defeats": "Reading Your Own Defeats", "superintelligent-desires": "Superintelligent Desires"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
   if (!f || !a || !Object.prototype.hasOwnProperty.call(T, f) || !/^xl-[0-9]+$/.test(a)) return;
   var d = document.getElementById('xl-back'), l = d.querySelector('a');
   l.href = f + '.html#' + a; l.textContent = '\u2190 Back to ' + T[f]; d.hidden = false;
+})();
+</script>
+<div id="xl-inpage" class="xl-back" hidden><a href="#">&#8617; Back to where you were</a></div>
+<script>
+(function () {
+  var bar = document.getElementById('xl-inpage'), link = bar.querySelector('a'), y = null;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || a === link || a.closest('nav.toc')) return;
+    y = window.scrollY; bar.hidden = false;
+  });
+  link.addEventListener('click', function (e) { e.preventDefault(); if (y !== null) window.scrollTo(0, y); bar.hidden = true; y = null; });
 })();
 </script>
 <nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>

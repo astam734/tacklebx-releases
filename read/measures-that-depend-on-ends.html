@@ -89,7 +89,7 @@ figure figcaption { font: 400 0.92rem/1.5 var(--body); color: var(--muted); marg
 main.prose blockquote { border-left: 3px solid var(--accent); background: var(--fold); margin: 1.5rem 0; padding: 0.9rem 1.1rem; }
 main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block; overflow-x: auto; margin: 1.2rem 0; } main.prose th, main.prose td { border-bottom: 1px solid var(--rule); padding: 0.35rem 0.6rem; text-align: left; vertical-align: top; }
 .getit { font: 500 0.95rem/1.5 var(--display); margin: 0.4rem 0 0; } .getit a { color: var(--accent); }
-@media print { figure, tr { break-inside: avoid; } nav.site-back, nav.toc, .getit { display: none; } body { background: #fff; } }
+@media print { figure, tr { break-inside: avoid; } nav.site-back, nav.toc, .getit { display: none; } body { background: #fff; } details.fold { break-inside: avoid; } }
 
 .xl-back { position: sticky; bottom: 0; z-index: 5; text-align: center; padding: 0.55rem 1rem; background: var(--fold); border-top: 1px solid var(--rule); font: 500 0.95rem/1.4 var(--display); }
 .xl-back a { color: var(--accent); } .xl-backlinks li { margin: 0.35rem 0; }
@@ -208,8 +208,7 @@ href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends.ht
 id="xl-5"><em>Measures That Need No Reading of Ends</em></a> analyzes
 them, and here they appear only as the setting in which the
 want-dependent measures apply.</p>
-<blockquote>
-<p><strong>How are the formal results labelled?</strong> The technical
+<details class="fold"><summary><span class="q">How are the formal results labelled?</span></summary><div class="fold-body"><p>The technical
 paper’s appendices give statements of the results and their conditions
 without derivations. For results checked by a program, the exact
 statements are in the proof-checking code, which I plan to deposit with
@@ -219,7 +218,7 @@ proof-checking program. Such a program confirms that the conclusion
 follows from the stated assumptions, not that the assumptions hold in
 the world. Other steps are derived or computed without the
 proof-checking program, and I say so.</p>
-</blockquote>
+</div></details>
 </section>
 <section id="part-2.-tools-from-the-rest-of-the-series" class="level2">
 <h2>Part 2. Tools from the rest of the series</h2>
@@ -2018,9 +2017,11 @@ triggers set in advance while human enforcement holds.</p>
 <section id="where-to-read-more" class="level2">
 <h2>Where to read more</h2>
 <ul>
-<li><em>Measures That Depend on Ends</em>, the technical paper, gives
-the formal results with their conditions, the arithmetic, the BKM model,
-and the actor-by-actor table.</li>
+<li><a
+href="https://updates.tacklebx.com/read/measures-that-depend-on-ends-technical.pdf"><em>Measures
+That Depend on Ends</em></a>, the technical paper, gives the formal
+results with their conditions, the arithmetic, the BKM model, and the
+actor-by-actor table.</li>
 <li><a
 href="https://updates.tacklebx.com/read/the-war-baseline.html?from=measures-that-depend-on-ends&amp;at=xl-24"
 id="xl-24"><em>The War Baseline</em></a> supplies the starting
@@ -2074,7 +2075,7 @@ technical paper.</p>
 <hr />
 <p><strong>The technical paper:</strong> Allan C. Stam, “Measures That
 Depend on Ends,” posted at
-https://updates.tacklebx.com/read/measures-that-depend-on-ends-technical.pdf.
+<a href="https://updates.tacklebx.com/read/measures-that-depend-on-ends-technical.pdf">https://updates.tacklebx.com/read/measures-that-depend-on-ends-technical.pdf</a>.
 It holds the models, proofs and sources behind this guide.</p>
 <p><strong>Proof status:</strong> The paper’s table of machine-checked
 results cites 49 Lean theorem names, and a scripted check found 45 of
@@ -2096,7 +2097,8 @@ rulings. These are working practices, not guarantees of accuracy or
 independence. I am responsible for its content.</p>
 </section>
 
-<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one.</p><ul><li><em>Introduction</em>: <a href="series-introduction.html#xl-16">Part 6. In the models, a machine that wants only so much may still not stop</a>; <a href="series-introduction.html#xl-18">Part 7. Most levers work only while humans still hold control</a>; <a href="series-introduction.html#xl-43">Where to read more</a></li>
+<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one, or the book at the chapter that draws on this paper.</p><ul><li><em>Superintelligent Desires</em> (the book): <a href="https://updates.tacklebx.com/read/superintelligent-desires.html#xl-9004">Chapter 4</a>; <a href="https://updates.tacklebx.com/read/superintelligent-desires.html#xl-9009">Chapter 9</a>; <a href="https://updates.tacklebx.com/read/superintelligent-desires.html#xl-9011">Chapter 11</a></li>
+<li><em>Introduction</em>: <a href="series-introduction.html#xl-16">Part 6. In the models, a machine that wants only so much may still not stop</a>; <a href="series-introduction.html#xl-18">Part 7. Most levers work only while humans still hold control</a>; <a href="series-introduction.html#xl-43">Where to read more</a></li>
 <li><em>Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants</em>: <a href="measures-that-need-no-reading-of-ends.html#xl-2">(opening)</a> (on <a href="#five-candidate-measures-every-party-might-accept-whatever-it-believes">Five candidate measures every party might accept, whatever it believes</a>); <a href="measures-that-need-no-reading-of-ends.html#xl-3">Part 1. I sort measures by what they look at, not by whether they work</a>; <a href="measures-that-need-no-reading-of-ends.html#xl-10">Part 3. Five candidate measures every key party might accept, on an unproved assumption</a> (on <a href="#five-candidate-measures-every-party-might-accept-whatever-it-believes">Five candidate measures every party might accept, whatever it believes</a>); <a href="measures-that-need-no-reading-of-ends.html#xl-11">Part 4. Most levers on a machine work only while it still needs us</a>; <a href="measures-that-need-no-reading-of-ends.html#xl-15">Part 7. Among rivals, deals, tests and settlements each have a stated limit</a> (on <a href="#every-payment-that-passes-the-test-leaks-so-use-the-least-leaky">Every payment that passes the test leaks, so use the least leaky</a>); <a href="measures-that-need-no-reading-of-ends.html#xl-17">Part 8. In the model in Measures That Depend on Ends, rationing compute limits how fast power shifts, not how far</a> (on <a href="#part-9.-promises-hold-better-when-shifts-are-slow-and-someone-else-holds-the-promise">Part 9. Promises hold better when shifts are slow and someone else holds the promise</a>); <a href="measures-that-need-no-reading-of-ends.html#xl-20">Part 9. Copies of one model may not be the many hands that once slowed atrocities</a>; <a href="measures-that-need-no-reading-of-ends.html#xl-24">Part 10. What I have not modelled, not measured, and do not claim</a>; <a href="measures-that-need-no-reading-of-ends.html#xl-26">Where to read more</a></li>
 <li><em>When Is a Machine an Actor?</em>: <a href="when-is-a-machine-an-actor.html#xl-4">Part 1. Before asking how a machine would bargain, we must ask when it counts as one actor</a>; <a href="when-is-a-machine-an-actor.html#xl-9">Part 3. In my judgment, consciousness gates some questions, but not the mathematics of the strategic model</a> (on <a href="#treat-moral-status-as-an-open-question-and-keep-basic-protections-independent-of-obedience">Treat moral status as an open question, and keep basic protections independent of obedience</a>); <a href="when-is-a-machine-an-actor.html#xl-34">Part 11. What to take away</a>; <a href="when-is-a-machine-an-actor.html#xl-38">Where to read more</a></li>
 <li><em>Could It Feel?</em>: <a href="could-it-feel.html#xl-3">Part 2. This guide follows felt experience, which no machine measurement sees directly</a> (on <a href="#treat-moral-status-as-an-open-question-and-keep-basic-protections-independent-of-obedience">Treat moral status as an open question, and keep basic protections independent of obedience</a>); <a href="could-it-feel.html#xl-5">Part 11. Welfare counts only where a theory says the system feels, and how many subjects there are is left open</a>; <a href="could-it-feel.html#xl-9">Part 12. Under the model's conditions, seven points follow for evaluating machines</a>; <a href="could-it-feel.html#xl-12">Part 15. What to take away</a>; <a href="could-it-feel.html#xl-16">Where to read more</a></li>
@@ -2111,10 +2113,22 @@ independence. I am responsible for its content.</p>
 <div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
 <script>
 (function () {
-  var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
+  var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer", "reading-your-own-defeats": "Reading Your Own Defeats", "superintelligent-desires": "Superintelligent Desires"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
   if (!f || !a || !Object.prototype.hasOwnProperty.call(T, f) || !/^xl-[0-9]+$/.test(a)) return;
   var d = document.getElementById('xl-back'), l = d.querySelector('a');
   l.href = f + '.html#' + a; l.textContent = '\u2190 Back to ' + T[f]; d.hidden = false;
+})();
+</script>
+<div id="xl-inpage" class="xl-back" hidden><a href="#">&#8617; Back to where you were</a></div>
+<script>
+(function () {
+  var bar = document.getElementById('xl-inpage'), link = bar.querySelector('a'), y = null;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || a === link || a.closest('nav.toc')) return;
+    y = window.scrollY; bar.hidden = false;
+  });
+  link.addEventListener('click', function (e) { e.preventDefault(); if (y !== null) window.scrollTo(0, y); bar.hidden = true; y = null; });
 })();
 </script>
 <nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>

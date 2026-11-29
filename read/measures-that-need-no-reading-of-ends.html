@@ -89,7 +89,7 @@ figure figcaption { font: 400 0.92rem/1.5 var(--body); color: var(--muted); marg
 main.prose blockquote { border-left: 3px solid var(--accent); background: var(--fold); margin: 1.5rem 0; padding: 0.9rem 1.1rem; }
 main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block; overflow-x: auto; margin: 1.2rem 0; } main.prose th, main.prose td { border-bottom: 1px solid var(--rule); padding: 0.35rem 0.6rem; text-align: left; vertical-align: top; }
 .getit { font: 500 0.95rem/1.5 var(--display); margin: 0.4rem 0 0; } .getit a { color: var(--accent); }
-@media print { figure, tr { break-inside: avoid; } nav.site-back, nav.toc, .getit { display: none; } body { background: #fff; } }
+@media print { figure, tr { break-inside: avoid; } nav.site-back, nav.toc, .getit { display: none; } body { background: #fff; } details.fold { break-inside: avoid; } }
 
 .xl-back { position: sticky; bottom: 0; z-index: 5; text-align: center; padding: 0.55rem 1rem; background: var(--fold); border-top: 1px solid var(--rule); font: 500 0.95rem/1.4 var(--display); }
 .xl-back a { color: var(--accent); } .xl-backlinks li { margin: 0.35rem 0; }
@@ -1554,9 +1554,11 @@ measures above another.</p>
 <section id="where-to-read-more" class="level2">
 <h2>Where to read more</h2>
 <ul>
-<li><em>Measures That Need No Reading of Ends: Governing AI Without
-Asking What It Wants</em>, the technical paper behind this guide, with
-the full measure lists, informal result statements and sources.</li>
+<li><a
+href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends-technical.pdf"><em>Measures
+That Need No Reading of Ends: Governing AI Without Asking What It
+Wants</em></a>, the technical paper behind this guide, with the full
+measure lists, informal result statements and sources.</li>
 <li><a
 href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html?from=measures-that-need-no-reading-of-ends&amp;at=xl-26"
 id="xl-26"><em>Measures That Depend on Ends</em></a>: the robustness
@@ -1611,7 +1613,7 @@ technical paper.</p>
 <p><strong>The technical paper:</strong> Allan C. Stam, “Measures That
 Need No Reading of Ends: Governing AI Without Asking What It Wants,”
 posted at
-https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends-technical.pdf.
+<a href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends-technical.pdf">https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends-technical.pdf</a>.
 It holds the models and sources behind this guide, though its cited
 sources were not separately read for it.</p>
 <p><strong>Proof status:</strong> This paper has no formal result of its
@@ -1632,7 +1634,8 @@ pending. These are working practices, not guarantees of accuracy or
 independence. I am responsible for the content.</p>
 </section>
 
-<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one.</p><ul><li><em>Introduction</em>: <a href="series-introduction.html#xl-17">Part 7. Most levers work only while humans still hold control</a>; <a href="series-introduction.html#xl-32">Where to read more</a></li>
+<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one, or the book at the chapter that draws on this paper.</p><ul><li><em>Superintelligent Desires</em> (the book): <a href="https://updates.tacklebx.com/read/superintelligent-desires.html#xl-9011">Chapter 11</a></li>
+<li><em>Introduction</em>: <a href="series-introduction.html#xl-17">Part 7. Most levers work only while humans still hold control</a>; <a href="series-introduction.html#xl-32">Where to read more</a></li>
 <li><em>Could It Feel?</em>: <a href="could-it-feel.html#xl-8">Part 12. Under the model's conditions, seven points follow for evaluating machines</a>; <a href="could-it-feel.html#xl-15">Where to read more</a></li>
 <li><em>Measures That Depend on Ends</em>: <a href="measures-that-depend-on-ends.html#xl-5">Part 1. Real levers, but only inside a window</a>; <a href="measures-that-depend-on-ends.html#xl-31">Where to read more</a></li>
 <li><em>Limits, and an Answer</em>: <a href="limits-and-an-answer.html#xl-10">Part 3. What the rest of the series finds, and where each paper says it stops</a>; <a href="limits-and-an-answer.html#xl-35">Part 10. The series proposes many conditional measures and ranks none across the series</a>; <a href="limits-and-an-answer.html#xl-62">Where to read more</a></li></ul></section>
@@ -1640,10 +1643,22 @@ independence. I am responsible for the content.</p>
 <div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
 <script>
 (function () {
-  var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
+  var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer", "reading-your-own-defeats": "Reading Your Own Defeats", "superintelligent-desires": "Superintelligent Desires"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
   if (!f || !a || !Object.prototype.hasOwnProperty.call(T, f) || !/^xl-[0-9]+$/.test(a)) return;
   var d = document.getElementById('xl-back'), l = d.querySelector('a');
   l.href = f + '.html#' + a; l.textContent = '\u2190 Back to ' + T[f]; d.hidden = false;
+})();
+</script>
+<div id="xl-inpage" class="xl-back" hidden><a href="#">&#8617; Back to where you were</a></div>
+<script>
+(function () {
+  var bar = document.getElementById('xl-inpage'), link = bar.querySelector('a'), y = null;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || a === link || a.closest('nav.toc')) return;
+    y = window.scrollY; bar.hidden = false;
+  });
+  link.addEventListener('click', function (e) { e.preventDefault(); if (y !== null) window.scrollTo(0, y); bar.hidden = true; y = null; });
 })();
 </script>
 <nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>

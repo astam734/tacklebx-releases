@@ -89,7 +89,7 @@ figure figcaption { font: 400 0.92rem/1.5 var(--body); color: var(--muted); marg
 main.prose blockquote { border-left: 3px solid var(--accent); background: var(--fold); margin: 1.5rem 0; padding: 0.9rem 1.1rem; }
 main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block; overflow-x: auto; margin: 1.2rem 0; } main.prose th, main.prose td { border-bottom: 1px solid var(--rule); padding: 0.35rem 0.6rem; text-align: left; vertical-align: top; }
 .getit { font: 500 0.95rem/1.5 var(--display); margin: 0.4rem 0 0; } .getit a { color: var(--accent); }
-@media print { figure, tr { break-inside: avoid; } nav.site-back, nav.toc, .getit { display: none; } body { background: #fff; } }
+@media print { figure, tr { break-inside: avoid; } nav.site-back, nav.toc, .getit { display: none; } body { background: #fff; } details.fold { break-inside: avoid; } }
 
 .xl-back { position: sticky; bottom: 0; z-index: 5; text-align: center; padding: 0.55rem 1rem; background: var(--fold); border-top: 1px solid var(--rule); font: 500 0.95rem/1.4 var(--display); }
 .xl-back a { color: var(--accent); } .xl-backlinks li { margin: 0.35rem 0; }
@@ -1162,9 +1162,7 @@ problem is a hazard that more holdings can lower. Seen from ours, it is
 our inability to promise never to build a rival, which the two-actor
 model likely understates. These are, as I argue, one mechanism seen from
 two sides.</p>
-<blockquote>
-<p><strong>Why might a satisfied machine still secure itself?</strong>
-An analogy of my own, adding no claim: insurance is worth buying when
+<details class="fold"><summary><span class="q">Why might a satisfied machine still secure itself?</span></summary><div class="fold-body"><p>An analogy of my own, adding no claim: insurance is worth buying when
 its price is less than the loss it guards against, weighted by how
 likely that loss is. The technical paper gives an elementary version of
 this for one machine on its own, checked by a proof-checking program. It
@@ -1174,7 +1172,7 @@ most preferred outcome; that there is one future period, discounted by a
 positive factor (given a weight above zero); that securing itself now
 fully prevents a rival; and that there is a chance, set from outside, of
 a rival that would leave the machine strictly worse off.</p>
-</blockquote>
+</div></details>
 <p>Under those premises, the machine has reason to secure itself
 whenever doing so costs less than the chance of a rival, multiplied by
 how much the future counts and by the loss a rival would cause. The
@@ -1226,14 +1224,13 @@ id="xl-31"><em>Introduction</em></a>, call such subjective risk figures
 and Kapoor 2024): policies that make sense whether the danger turns out
 large or small. That is the robustness test, which does not need the
 disagreement to close.</p>
-<blockquote>
-<p><strong>What is the robustness test, in everyday terms?</strong> An
+<details class="fold"><summary><span class="q">What is the robustness test, in everyday terms?</span></summary><div class="fold-body"><p>An
 illustration only, adding no claim: two neighbours disagree about
 whether a nearby river will ever flood. One thinks it likely; the other
 thinks it almost never happens. Both might still agree to keep the storm
 drains clear, if each judges that what it buys covers its own cost.
 Neither has to change their mind.</p>
-</blockquote>
+</div></details>
 <section id="the-test-rests-on-a-condition-that-is-assumed-not-shown"
 class="level3">
 <h3>The test rests on a condition that is assumed, not shown</h3>
@@ -2202,8 +2199,10 @@ mind to the field.</p>
 <section id="where-to-read-more" class="level2">
 <h2>Where to read more</h2>
 <ul>
-<li><em>Limits, and an Answer</em>: the technical paper, with the formal
-checks and the inventory of 164 measure records in its appendices.</li>
+<li><a
+href="https://updates.tacklebx.com/read/limits-and-an-answer-technical.pdf"><em>Limits,
+and an Answer</em></a>: the technical paper, with the formal checks and
+the inventory of 164 measure records in its appendices.</li>
 <li><a
 href="https://updates.tacklebx.com/read/series-introduction.html?from=limits-and-an-answer&amp;at=xl-59"
 id="xl-59"><em>Introduction</em></a>: the student’s question, and the
@@ -2280,7 +2279,7 @@ technical paper.</p>
 <hr />
 <p><strong>The technical paper:</strong> Allan C. Stam, “Limits, and an
 Answer,” posted at
-https://updates.tacklebx.com/read/limits-and-an-answer-technical.pdf. It
+<a href="https://updates.tacklebx.com/read/limits-and-an-answer-technical.pdf">https://updates.tacklebx.com/read/limits-and-an-answer-technical.pdf</a>. It
 holds the models, proofs and sources behind this guide, and its
 Declarations name the source checks whose completion is unrecorded.</p>
 <p><strong>Proof status:</strong> Four readings of prose sentences, two
@@ -2306,7 +2305,8 @@ problems. These are working practices, not guarantees of accuracy or
 independence. I am responsible for the content.</p>
 </section>
 
-<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one.</p><ul><li><em>Introduction</em>: <a href="series-introduction.html#xl-1">Part 1. Why I do not give the student a measured or pooled number</a> (on <a href="#the-evidence-here-gives-me-no-defensible-risk-number">The evidence here gives me no defensible risk number</a>); <a href="series-introduction.html#xl-19">Part 7. Most levers work only while humans still hold control</a> (on <a href="#the-test-rests-on-a-condition-that-is-assumed-not-shown">The test rests on a condition that is assumed, not shown</a>); <a href="series-introduction.html#xl-26">Part 8. What none of this claims, and what survives</a>; <a href="series-introduction.html#xl-45">Where to read more</a></li>
+<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one, or the book at the chapter that draws on this paper.</p><ul><li><em>Superintelligent Desires</em> (the book): <a href="https://updates.tacklebx.com/read/superintelligent-desires.html#xl-9001">Chapter 1</a>; <a href="https://updates.tacklebx.com/read/superintelligent-desires.html#xl-9012">Chapter 12</a></li>
+<li><em>Introduction</em>: <a href="series-introduction.html#xl-1">Part 1. Why I do not give the student a measured or pooled number</a> (on <a href="#the-evidence-here-gives-me-no-defensible-risk-number">The evidence here gives me no defensible risk number</a>); <a href="series-introduction.html#xl-19">Part 7. Most levers work only while humans still hold control</a> (on <a href="#the-test-rests-on-a-condition-that-is-assumed-not-shown">The test rests on a condition that is assumed, not shown</a>); <a href="series-introduction.html#xl-26">Part 8. What none of this claims, and what survives</a>; <a href="series-introduction.html#xl-45">Where to read more</a></li>
 <li><em>Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants</em>: <a href="measures-that-need-no-reading-of-ends.html#xl-25">Part 10. What I have not modelled, not measured, and do not claim</a> (on <a href="#on-my-reading-governing-misuse-would-pass-most-plainly">On my reading, governing misuse would pass most plainly</a>); <a href="measures-that-need-no-reading-of-ends.html#xl-35">Where to read more</a></li>
 <li><em>Disagreement Without Hidden Information</em>: <a href="disagreement-without-hidden-information.html#xl-7">Part 7. Mechanism by mechanism, the traditions part before dominance, not at the end</a>; <a href="disagreement-without-hidden-information.html#xl-18">Where to read more</a></li>
 <li><em>Satiation Is Not Enough</em>: <a href="satiation-is-not-enough.html#xl-10">Part 10. What the model does not claim, and what would change the answer</a> (on <a href="#part-4.-no-source-shows-that-limited-or-rank-free-wants-can-be-trained-in-or-would-last">Part 4. No source shows that limited or rank-free wants can be trained in, or would last</a>); <a href="satiation-is-not-enough.html#xl-16">Where to read more</a></li>
@@ -2317,10 +2317,22 @@ independence. I am responsible for the content.</p>
 <div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
 <script>
 (function () {
-  var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
+  var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer", "reading-your-own-defeats": "Reading Your Own Defeats", "superintelligent-desires": "Superintelligent Desires"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
   if (!f || !a || !Object.prototype.hasOwnProperty.call(T, f) || !/^xl-[0-9]+$/.test(a)) return;
   var d = document.getElementById('xl-back'), l = d.querySelector('a');
   l.href = f + '.html#' + a; l.textContent = '\u2190 Back to ' + T[f]; d.hidden = false;
+})();
+</script>
+<div id="xl-inpage" class="xl-back" hidden><a href="#">&#8617; Back to where you were</a></div>
+<script>
+(function () {
+  var bar = document.getElementById('xl-inpage'), link = bar.querySelector('a'), y = null;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || a === link || a.closest('nav.toc')) return;
+    y = window.scrollY; bar.hidden = false;
+  });
+  link.addEventListener('click', function (e) { e.preventDefault(); if (y !== null) window.scrollTo(0, y); bar.hidden = true; y = null; });
 })();
 </script>
 <nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>

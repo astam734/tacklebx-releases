@@ -89,7 +89,7 @@ figure figcaption { font: 400 0.92rem/1.5 var(--body); color: var(--muted); marg
 main.prose blockquote { border-left: 3px solid var(--accent); background: var(--fold); margin: 1.5rem 0; padding: 0.9rem 1.1rem; }
 main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block; overflow-x: auto; margin: 1.2rem 0; } main.prose th, main.prose td { border-bottom: 1px solid var(--rule); padding: 0.35rem 0.6rem; text-align: left; vertical-align: top; }
 .getit { font: 500 0.95rem/1.5 var(--display); margin: 0.4rem 0 0; } .getit a { color: var(--accent); }
-@media print { figure, tr { break-inside: avoid; } nav.site-back, nav.toc, .getit { display: none; } body { background: #fff; } }
+@media print { figure, tr { break-inside: avoid; } nav.site-back, nav.toc, .getit { display: none; } body { background: #fff; } details.fold { break-inside: avoid; } }
 
 .xl-back { position: sticky; bottom: 0; z-index: 5; text-align: center; padding: 0.55rem 1rem; background: var(--fold); border-top: 1px solid var(--rule); font: 500 0.95rem/1.4 var(--display); }
 .xl-back a { color: var(--accent); } .xl-backlinks li { margin: 0.35rem 0; }
@@ -223,8 +223,7 @@ prints only its two conventions, which are definitions adopted, not
 results. “Pooled choices” are all copies’ choices taken together. Stam
 is this paper’s author. Only the main links named in the paper’s
 introduction are drawn; other links are not.</figcaption></figure>
-<blockquote>
-<p><strong>What here is standard, and what is new?</strong> Standard are
+<details class="fold"><summary><span class="q">What here is standard, and what is new?</span></summary><div class="fold-body"><p>Standard are
 the single rational actor of conflict studies (Allison 1969; Bendor and
 Hammond 1992; Bennett and Stam 2004), the equation for how the shares of
 competing groups change with their relative success (Harper 2009), the
@@ -240,7 +239,7 @@ when the game and beliefs are fixed and payoffs ignore the theories’
 verdicts. It also gives a separate check of the penalty in a game played
 once. Part 6 applies the selection model to policies, and Parts 7 and 8
 set out the conventions for copies and versions.</p>
-</blockquote>
+</div></details>
 </section>
 <section
 id="part-2.-the-war-baseline-assumes-one-consistent-decision-maker-and-nothing-in-its-list-mentions-consciousness"
@@ -1279,9 +1278,11 @@ id="xl-34"><em>Measures That Depend on Ends</em></a>.</p>
 <section id="where-to-read-more" class="level2">
 <h2>Where to read more</h2>
 <ul>
-<li><em>When Is a Machine an Actor?</em>, the technical paper, with
-formal statements, a proof sketch for Theorem R3, and a table of the
-proof checks and their scope.</li>
+<li><a
+href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor-technical.pdf"><em>When
+Is a Machine an Actor?</em></a>, the technical paper, with formal
+statements, a proof sketch for Theorem R3, and a table of the proof
+checks and their scope.</li>
 <li><a
 href="https://updates.tacklebx.com/read/the-war-baseline.html?from=when-is-a-machine-an-actor&amp;at=xl-35"
 id="xl-35"><em>The War Baseline</em></a>: the four baseline conditions
@@ -1319,7 +1320,7 @@ technical paper.</p>
 <hr />
 <p><strong>The technical paper:</strong> Allan C. Stam, “When Is a
 Machine an Actor?,” posted at
-https://updates.tacklebx.com/read/when-is-a-machine-an-actor-technical.pdf.
+<a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor-technical.pdf">https://updates.tacklebx.com/read/when-is-a-machine-an-actor-technical.pdf</a>.
 It holds the models, proofs and sources behind this guide, and its
 Declarations note two source claims not yet verified against the works
 cited.</p>
@@ -1341,7 +1342,8 @@ working practices, not guarantees of accuracy or independence. I am
 responsible for the content.</p>
 </section>
 
-<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one.</p><ul><li><em>Introduction</em>: <a href="series-introduction.html#xl-5">Part 4. When the model can treat a machine as an actor</a>; <a href="series-introduction.html#xl-33">Where to read more</a></li>
+<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one, or the book at the chapter that draws on this paper.</p><ul><li><em>Superintelligent Desires</em> (the book): <a href="https://updates.tacklebx.com/read/superintelligent-desires.html#xl-9002">Chapter 2</a></li>
+<li><em>Introduction</em>: <a href="series-introduction.html#xl-5">Part 4. When the model can treat a machine as an actor</a>; <a href="series-introduction.html#xl-33">Where to read more</a></li>
 <li><em>Could It Feel?</em>: <a href="could-it-feel.html#xl-1">Part 1. Could selection on machines do what it may have done for animals?</a>; <a href="could-it-feel.html#xl-4">Part 11. Welfare counts only where a theory says the system feels, and how many subjects there are is left open</a> (on <a href="#part-5.-in-the-model-what-a-machine-wants-is-read-off-its-choices-by-definition">Part 5. In the model, what a machine wants is read off its choices, by definition</a>); <a href="could-it-feel.html#xl-6">Part 12. Under the model's conditions, seven points follow for evaluating machines</a> (on <a href="#does-consciousness-change-anything-in-strategy-the-same-stable-patterns-of-play-hold-when-the-game-and-beliefs-are-fixed-and-payoffs-ignore-the-verdict">Does consciousness change anything in strategy? The same stable patterns of play hold when the game and beliefs are fixed and payoffs ignore the verdict</a>); <a href="could-it-feel.html#xl-10">Part 15. What to take away</a> (on <a href="#part-2.-the-war-baseline-assumes-one-consistent-decision-maker-and-nothing-in-its-list-mentions-consciousness">Part 2. The war baseline assumes one consistent decision-maker, and nothing in its list mentions consciousness</a>); <a href="could-it-feel.html#xl-13">Where to read more</a></li>
 <li><em>The War Baseline</em>: <a href="the-war-baseline.html#xl-3">Part 2. The theory's actor fits a machine only by assumption</a>; <a href="the-war-baseline.html#xl-16">Part 8. No one stands above a dominant machine, and more players change the problem</a>; <a href="the-war-baseline.html#xl-24">Where to read more</a></li>
 <li><em>Takeoff and Emergence</em>: <a href="takeoff-and-emergence.html#xl-2">Part 4. In my model, more projects can only bring the nearest follower closer</a> (on <a href="#part-7.-by-convention-copies-of-one-version-count-as-one-actor-only-when-they-cover-the-situations-and-their-pooled-choices-contain-no-circle">Part 7. By convention, copies of one version count as one actor only when they cover the situations and their pooled choices contain no circle</a>); <a href="takeoff-and-emergence.html#xl-3">Part 9. Several followers and copies can make suppressing everyone cost more than sharing</a> (on <a href="#part-7.-by-convention-copies-of-one-version-count-as-one-actor-only-when-they-cover-the-situations-and-their-pooled-choices-contain-no-circle">Part 7. By convention, copies of one version count as one actor only when they cover the situations and their pooled choices contain no circle</a>); <a href="takeoff-and-emergence.html#xl-11">Where to read more</a></li>
@@ -1352,10 +1354,22 @@ responsible for the content.</p>
 <div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
 <script>
 (function () {
-  var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
+  var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer", "reading-your-own-defeats": "Reading Your Own Defeats", "superintelligent-desires": "Superintelligent Desires"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
   if (!f || !a || !Object.prototype.hasOwnProperty.call(T, f) || !/^xl-[0-9]+$/.test(a)) return;
   var d = document.getElementById('xl-back'), l = d.querySelector('a');
   l.href = f + '.html#' + a; l.textContent = '\u2190 Back to ' + T[f]; d.hidden = false;
+})();
+</script>
+<div id="xl-inpage" class="xl-back" hidden><a href="#">&#8617; Back to where you were</a></div>
+<script>
+(function () {
+  var bar = document.getElementById('xl-inpage'), link = bar.querySelector('a'), y = null;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || a === link || a.closest('nav.toc')) return;
+    y = window.scrollY; bar.hidden = false;
+  });
+  link.addEventListener('click', function (e) { e.preventDefault(); if (y !== null) window.scrollTo(0, y); bar.hidden = true; y = null; });
 })();
 </script>
 <nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>

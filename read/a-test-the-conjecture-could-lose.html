@@ -89,7 +89,7 @@ figure figcaption { font: 400 0.92rem/1.5 var(--body); color: var(--muted); marg
 main.prose blockquote { border-left: 3px solid var(--accent); background: var(--fold); margin: 1.5rem 0; padding: 0.9rem 1.1rem; }
 main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block; overflow-x: auto; margin: 1.2rem 0; } main.prose th, main.prose td { border-bottom: 1px solid var(--rule); padding: 0.35rem 0.6rem; text-align: left; vertical-align: top; }
 .getit { font: 500 0.95rem/1.5 var(--display); margin: 0.4rem 0 0; } .getit a { color: var(--accent); }
-@media print { figure, tr { break-inside: avoid; } nav.site-back, nav.toc, .getit { display: none; } body { background: #fff; } }
+@media print { figure, tr { break-inside: avoid; } nav.site-back, nav.toc, .getit { display: none; } body { background: #fff; } details.fold { break-inside: avoid; } }
 
 .xl-back { position: sticky; bottom: 0; z-index: 5; text-align: center; padding: 0.55rem 1rem; background: var(--fold); border-top: 1px solid var(--rule); font: 500 0.95rem/1.4 var(--display); }
 .xl-back a { color: var(--accent); } .xl-backlinks li { margin: 0.35rem 0; }
@@ -809,8 +809,7 @@ several aims at once serves as a check. Three established methods for
 reading leaders “at a distance” also run on every passage, as
 cross-checks (Winter 1993, 2007; Hermann 1980; Walker, Schafer and Young
 1998).</p>
-<blockquote>
-<p><strong>What happens to unclear or missing codes?</strong></p>
+<details class="fold"><summary><span class="q">What happens to unclear or missing codes?</span></summary><div class="fold-body">
 <p>“Unclear” boundedness is kept as its own level, not dropped. Packets
 that show only means enter as their own category, neither rank-seeking
 nor not. Their count is reported, with a planned check that leaves them
@@ -825,7 +824,7 @@ coding fame as rank-seeking is reported as a sensitivity check. The
 pilot tests these rules, and sends them back for repair if they fail,
 rather than choosing among them. It reports the share classified as
 rank-seeking both with and without counting fame as rank-seeking.</p>
-</blockquote>
+</div></details>
 </section>
 <section id="how-conduct-is-measured" class="level3">
 <h3>How conduct is measured</h3>
@@ -1374,8 +1373,7 @@ using a learned value estimate and a learned model of the opponent; they
 are never given the opponent’s true policy. This adapts the work of
 Schrittwieser et al. (2020), whose planner searched a learned model
 rather than the simulator. They run at short and long horizons.</p>
-<blockquote>
-<p><strong>How big is the machine study?</strong></p>
+<details class="fold"><summary><span class="q">How big is the machine study?</span></summary><div class="fold-body">
 <p>Each game setting runs with at least ten random seeds, set from pilot
 variation. There are 268 settings in all: 190 for learning agents that
 do not plan and 78 for planning agents. Of these, 84 are confirmatory,
@@ -1384,7 +1382,7 @@ settings need about 64,600 hours of graphics-processor time at ten seeds
 each, with a reserve of 27,000 hours. Sizing for H3c gives 11, 25 and 34
 seeds per scored dose setting when run-to-run spread (the standard
 deviation) is 0.20, 0.30 and 0.35.</p>
-</blockquote>
+</div></details>
 </section>
 </section>
 <section
@@ -1878,8 +1876,10 @@ still lose against the 2.2 bar but cannot be supported.</p>
 <section id="where-to-read-more" class="level2">
 <h2>Where to read more</h2>
 <ul>
-<li><em>A Test the Conjecture Could Lose</em>, the technical paper: the
-full design, with exact definitions, protocols, decision rules, the Lean
+<li><a
+href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose-technical.pdf"><em>A
+Test the Conjecture Could Lose</em></a>, the technical paper: the full
+design, with exact definitions, protocols, decision rules, the Lean
 checks and the computed figures in its appendices and supplement.</li>
 <li><a
 href="https://updates.tacklebx.com/read/the-war-baseline.html?from=a-test-the-conjecture-could-lose&amp;at=xl-14"
@@ -1911,7 +1911,7 @@ technical paper.</p>
 <hr />
 <p><strong>The technical paper:</strong> Allan C. Stam, “A Test the
 Conjecture Could Lose,” posted at
-https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose-technical.pdf.
+<a href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose-technical.pdf">https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose-technical.pdf</a>.
 It holds the models, proofs and sources behind this guide, and its
 Declarations name the source checks still open.</p>
 <p><strong>Proof status:</strong> A script found all 24 Lean theorem
@@ -1933,7 +1933,8 @@ guarantees of accuracy or independence. I am responsible for the
 content.</p>
 </section>
 
-<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one.</p><ul><li><em>Introduction</em>: <a href="series-introduction.html#xl-14">Part 6. In the models, a machine that wants only so much may still not stop</a>; <a href="series-introduction.html#xl-42">Where to read more</a></li>
+<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one, or the book at the chapter that draws on this paper.</p><ul><li><em>Superintelligent Desires</em> (the book): <a href="https://updates.tacklebx.com/read/superintelligent-desires.html#xl-9010">Chapter 10</a></li>
+<li><em>Introduction</em>: <a href="series-introduction.html#xl-14">Part 6. In the models, a machine that wants only so much may still not stop</a>; <a href="series-introduction.html#xl-42">Where to read more</a></li>
 <li><em>Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants</em>: <a href="measures-that-need-no-reading-of-ends.html#xl-19">Part 9. Copies of one model may not be the many hands that once slowed atrocities</a>; <a href="measures-that-need-no-reading-of-ends.html#xl-34">Where to read more</a></li>
 <li><em>Many Machines</em>: <a href="many-machines.html#xl-16">Part 12. What the models leave out, and what would change the answer</a>; <a href="many-machines.html#xl-23">Where to read more</a></li>
 <li><em>Satiation Is Not Enough</em>: <a href="satiation-is-not-enough.html#xl-7">Part 9. In the model, whether a satisfied machine stops depends on safety, cost and humanity's choices</a> (on <a href="#h3c-does-stockpiling-for-security-start-at-the-same-point-for-both-objectives">H3c: Does stockpiling for security start at the same point for both objectives?</a>); <a href="satiation-is-not-enough.html#xl-14">Where to read more</a></li>
@@ -1945,10 +1946,22 @@ content.</p>
 <div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
 <script>
 (function () {
-  var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
+  var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer", "reading-your-own-defeats": "Reading Your Own Defeats", "superintelligent-desires": "Superintelligent Desires"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
   if (!f || !a || !Object.prototype.hasOwnProperty.call(T, f) || !/^xl-[0-9]+$/.test(a)) return;
   var d = document.getElementById('xl-back'), l = d.querySelector('a');
   l.href = f + '.html#' + a; l.textContent = '\u2190 Back to ' + T[f]; d.hidden = false;
+})();
+</script>
+<div id="xl-inpage" class="xl-back" hidden><a href="#">&#8617; Back to where you were</a></div>
+<script>
+(function () {
+  var bar = document.getElementById('xl-inpage'), link = bar.querySelector('a'), y = null;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || a === link || a.closest('nav.toc')) return;
+    y = window.scrollY; bar.hidden = false;
+  });
+  link.addEventListener('click', function (e) { e.preventDefault(); if (y !== null) window.scrollTo(0, y); bar.hidden = true; y = null; });
 })();
 </script>
 <nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>
