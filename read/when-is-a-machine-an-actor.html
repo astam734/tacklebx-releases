@@ -192,6 +192,21 @@ the draft of the technical paper supplies no link to where that project
 is deposited. Some results are checked only under narrower conditions
 than the plain statement suggests, and a few clauses are not established
 at all (Part 10).</p>
+<details class="fold"><summary><span class="q">If a computer has checked the proofs, what is left to
+doubt?</span></summary><div class="fold-body"><p>Whether the assumptions fit the world. On my report, the
+program checks that each named result follows from its stated
+assumptions for the model as typed in the proof files. Some checks add
+assumptions the plain statement lacks, such as a bound on fitness or no
+mutation. The rational-choice checks use small models built for each
+claim. The program does not check that the model’s definitions describe
+any real machine or training process. Nor does it check that the ends
+test is the right test of ends, that my conventions for copies and
+versions are apt, or any empirical claim I cite. My rule for versions
+has no formal statement, so there is nothing there for the program to
+check. The checks did catch mistakes, though. Three earlier statements,
+and the first wording of the money-pump sentence, were proved false and
+then corrected.</p>
+</div></details>
 <p>I take several inputs as given from neighbouring papers in the
 series. <a
 href="https://updates.tacklebx.com/read/the-war-baseline.html?from=when-is-a-machine-an-actor&amp;at=xl-2#the-four-conditions"
@@ -486,6 +501,15 @@ feeling to self-preservation, and only for self-regulating systems
 from Hinton (2022) and Aru and colleagues (2023) holds that backups may
 lower the value any one instance puts on its own survival, conscious or
 not.</p>
+<details class="fold"><summary><span class="q">If a machine can be backed up, why would it fight to survive
+at all?</span></summary><div class="fold-body"><p>That doubt is the conjecture this paragraph ends on,
+and it stays a conjecture drawn from two sources, not a result. Notice
+what it is about: the value one running instance puts on its own
+survival. The war baseline’s drive is a different thing. There, for a
+copyable machine, duration means the trained weights and goal persisting
+across copies (Part 2), not any single instance staying switched on. I
+do not work out here whether backups would weaken that drive.</p>
+</div></details>
 <p>Now consider what can make a commitment credible. Frank (2008) uses a
 game played once in which both players do better if both cooperate than
 if neither does, but each can gain by withholding cooperation if the
@@ -661,6 +685,22 @@ nothing about choices among gambles or how beliefs about the chances of
 possible outcomes affect how a machine weighs those outcomes. Because
 the ranking must be strict, a failure under exact payoff ties reflects
 that strictness, not a failure to do the best available.</p>
+<details class="fold"><summary><span class="q">Why must the chosen outcome rank strictly above the others,
+not just as high?</span></summary><div class="fold-body"><p>Because otherwise every pattern of fixed
+choices would pass. If the chosen outcome only had to rank at least as
+high as the others, a ranking that rates every outcome the same would
+‘explain’ any such pattern, circles included. On my report, a small
+proof check records this. Strictness is what lets a circle fail. The
+price is that ties can cause failure. Suppose two outcomes tie for best,
+and a machine picks one in one situation and the other in a second
+situation with the same menu. No strict ranking explains both choices,
+so the machine fails, though it did the best available each time. That
+failure reflects the strictness, not a bad choice. For the same reason,
+Part 6’s R3(a) holds only when the selector’s valuation depends on the
+outcome alone and has no ties within any menu on the tested situations.
+Then the policy that picks the highest-valued outcome there passes the
+ends test on those situations. With ties, R3(a) can fail.</p>
+</div></details>
 <p>Three features of the definition matter.</p>
 <ol type="1">
 <li><strong>The test bites only where menus overlap.</strong> If no two
@@ -1067,6 +1107,14 @@ and not a theorem, the rule that <em>a new version is a new actor</em>.
 <em>Lineage</em> names the chain of versions. This convention rules out
 treating a retrained version as the same actor over time or assuming its
 earlier ends persist outside its new tested set.</p>
+<details class="fold"><summary><span class="q">Does this mean retraining wipes out what a model
+wanted?</span></summary><div class="fold-body"><p>No. The rule is a choice about how to count actors, not
+a finding about what training does to a machine. It does not say a
+retrained model behaves differently. It only declines to assume that it
+behaves the same, so whether ends survive a change of weights stays
+open. Like any version, the new one has ends where its own choices pass
+the ends test.</p>
+</div></details>
 <p>The convention has costs, and they should be stated plainly. Any
 weight change, including a change to trained weights through continual
 learning during a crisis, makes a new actor. Self-improvement through
