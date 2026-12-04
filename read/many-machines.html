@@ -100,7 +100,7 @@ main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block
 <header class="hero"><div class="wrap">
   <h1>Many Machines</h1>
   <p class="subtitle">A plain-language guide to the working paper of the same name (illustrated edition)</p>
-  <p class="byline">Allan C. Stam · University of Virginia · Version 2, 30 November 2026</p>
+  <p class="byline">Allan C. Stam · University of Virginia · Version 3, 4 December 2026</p>
   <p class="getit">Paper 10 of a series on superintelligence and conflict. <a href="https://updates.tacklebx.com/read/many-machines.pdf">This guide as a PDF</a> · <a href="https://updates.tacklebx.com/read/many-machines-technical.pdf">The technical paper</a> · <a href="https://updates.tacklebx.com/read/series-versions.html">Versions</a></p>
   <nav class="toc" aria-label="Contents"><details><summary>Contents</summary><ol>
 <li><a href="#part-1.-more-machines-can-protect-humans-or-endanger-them">Part 1. More machines can protect humans or endanger them</a></li>
@@ -199,11 +199,11 @@ humanity.</li>
 <li><a
 href="https://updates.tacklebx.com/read/takeoff-and-emergence.html?from=many-machines&amp;at=xl-4"
 id="xl-4"><em>Takeoff and Emergence</em></a>, on how a second machine
-can arise, shows that follower machines exist and can still combine
-against a leader only when the leader has no decisive lead and no
-preventive strike pays while the followers are emerging. Here I start
-with two or more machines already in the field and do not model how the
-second one arrives.</li>
+can arise, shows that follower machines exist only when the leader has
+no decisive lead and either no preventive strike pays while the
+followers are emerging or such a strike fails. Here I start with two or
+more machines already in the field and do not model how the second one
+arrives.</li>
 <li><a
 href="https://updates.tacklebx.com/read/satiation-is-not-enough.html?from=many-machines&amp;at=xl-5"
 id="xl-5"><em>Satiation Is Not Enough</em></a> proves two results about
@@ -636,14 +636,16 @@ class="level3">
 the guardianship window. The rules allow only one-on-one attacks, with
 no joint seizure and no side payments. Suppose instead the two could
 seize humanity’s share jointly, at a total cost equal to the seizure
-cost, and divide the take and the cost as they chose. Then safe shares
-would be capped at the seizure cost divided by one minus the rival
-weight plus twice the human weight (the same multiplier as in the second
-machine-peace condition). Below the cap, no division of the take and
-cost makes both machines better off than the deal. Above it, dividing
-both equally would make both machines better off. Any part of the window
-would survive only when that cap sits above the window’s lower edge.
-(Both points are derived by hand.)</p>
+cost, and divide the take and the cost as they chose. Then, as long as
+one minus the rival weight plus twice the human weight is above zero
+(the same multiplier as in the second machine-peace condition), safe
+shares would be capped at the seizure cost divided by that multiplier.
+Below the cap, no division of the take and cost makes both machines
+better off than the deal. Above it, dividing both equally would make
+both machines better off. With equal war costs, any part of the window
+would survive only when that cap sits above the window’s lower edge, and
+each machine’s best-case condition would still limit it. (Both points
+are derived by hand.)</p>
 <p>Under that cap the 90-to-10 example fails, because the cap of 0.10 is
 below 0.25 and below the window’s lower edge of 0.133. In case 1 the cap
 is 0.100, which leaves nothing of the window. In case 5 the cap is
@@ -1476,8 +1478,8 @@ formed very slowly and infrequently, they did not have enough members to
 overpower Qin, they rarely had unified command, and they readily
 disintegrated”. Once Qin had conquered more than half the system, Hui
 finds that even the combined strength of the other six states could not
-match it. For machines, whether followers exist and can still combine is
-the question <em>Takeoff and Emergence</em> answers.</p>
+match it. For machines, whether followers exist is the question
+<em>Takeoff and Emergence</em> answers.</p>
 </section>
 <section
 id="a-small-human-balancer-can-swing-the-outcome-reliably-when-war-is-highly-decisive-and-the-blocs-are-nearly-equal"
@@ -1615,7 +1617,9 @@ distance.</li>
 <li><strong>A fixed fraction arriving.</strong> If both sides grow by
 the same proportion, nothing changes. But if the hegemon grows enough
 faster than the defender (<em>self-strengthening</em>), it overcomes any
-such loss, as long as some of its strength arrives at all.</li>
+given loss of this kind, as long as some of its strength arrives. How
+much faster it must grow depends on how much of its strength
+arrives.</li>
 </ul>
 <p>The historical record shows both brakes at work and how bidders got
 past them. Testing balance-of-power theory across eight pre-modern
@@ -1761,14 +1765,15 @@ well.</li>
 <p>Two cautions attach to the third condition. Both machines would like
 to move humanity’s share to themselves, so the model does not explain
 how humanity’s share comes to sit inside the window. And guardianship
-rests on ruling out a joint grab; allowing one would cap safe shares at
-the seizure cost divided by one minus the rival weight plus twice the
-human weight, leaving none of the window unless that cap sits above the
-window’s lower edge, as Part 4 showed. With a rank prize, equal machines
-also need the prize to be no more than twice the war cost plus twice the
-tie value for machine peace. Seizure under a rank prize is unsolved, and
-the prize can both prompt defense outside these conditions and tempt a
-grab of a small share.</p>
+rests on ruling out a joint grab; allowing one would, when one minus the
+rival weight plus twice the human weight is above zero, cap safe shares
+at the seizure cost divided by that multiplier. With equal war costs,
+that leaves none of the window unless the cap sits above the window’s
+lower edge, as Part 4 showed. With a rank prize, equal machines also
+need the prize to be no more than twice the war cost plus twice the tie
+value for machine peace. Seizure under a rank prize is unsolved, and the
+prize can both prompt defense outside these conditions and tempt a grab
+of a small share.</p>
 <p>These conditions correspond to four quantities in the model and one
 assumption about information. They come from the two-machine model and
 are not a ranking of measures:</p>
@@ -1780,9 +1785,9 @@ joint seizure ruled out), checking a rival’s grab takes less than strict
 parity.</li>
 <li><strong>Raising the cost humans can impose on a seizer</strong> is
 the seizure cost. It stays part of humanity’s weight even when humans
-cannot win a war. Unlike guardianship, a higher seizure cost raises
-humanity’s safe share under a single bloc and under mutual deterrence,
-and never shrinks the safe set between rivals.</li>
+cannot win a war. Unlike guardianship, a higher seizure cost never
+lowers humanity’s safe share under a single bloc or under mutual
+deterrence, and never shrinks the safe set between rivals.</li>
 <li><strong>Keeping humanity’s holdings visible</strong> is an
 assumption of complete information, not a quantity in the model. A
 defender must see a rival’s grab for its choice to join to be
@@ -1796,9 +1801,10 @@ id="xl-14"><em>Ends, Rank and Conflict</em></a>, of Larson, Paul, and
 Wohlforth (2014), who hold that status is “not always zero-sum”.</li>
 <li><strong>Watching the cost of war between the machines</strong> cuts
 both ways. When war is too cheap relative to the seizure cost, rivalry
-caps humanity’s safe share below a bloc’s. Raising the war cost lifts
-the machine-peace ceiling. But it also raises the window’s lower edge
-and can make a weaker machine hopeless.</li>
+caps humanity’s safe share below a bloc’s. When one minus the rival
+weight plus twice the human weight is above zero, raising the war cost
+lifts the machine-peace ceiling. But it also raises the window’s lower
+edge and can make a weaker machine hopeless.</li>
 </ul>
 <p>Two tensions remain inside the model and cannot be drafted away.
 First, equal strength is exactly where a prize for strict first place is
@@ -1964,8 +1970,7 @@ that status is not always zero-sum.</li>
 <li><a
 href="https://updates.tacklebx.com/read/takeoff-and-emergence.html?from=many-machines&amp;at=xl-20"
 id="xl-20"><em>Takeoff and Emergence</em></a>: when follower machines
-exist and can combine against a leader, and when a leader strikes
-first.</li>
+exist, and when a leader strikes first.</li>
 <li><a
 href="https://updates.tacklebx.com/read/satiation-is-not-enough.html?from=many-machines&amp;at=xl-21"
 id="xl-21"><em>Satiation Is Not Enough</em></a>: Theorems A and C on

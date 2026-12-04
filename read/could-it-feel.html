@@ -100,7 +100,7 @@ main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block
 <header class="hero"><div class="wrap">
   <h1>Could It Feel?</h1>
   <p class="subtitle">A plain-language guide to the working paper of the same name (illustrated edition)</p>
-  <p class="byline">Allan C. Stam · University of Virginia · Version 2, 30 November 2026</p>
+  <p class="byline">Allan C. Stam · University of Virginia · Version 3, 4 December 2026</p>
   <p class="getit">Paper 5 of a series on superintelligence and conflict. <a href="https://updates.tacklebx.com/read/could-it-feel.pdf">This guide as a PDF</a> · <a href="https://updates.tacklebx.com/read/could-it-feel-technical.pdf">The technical paper</a> · <a href="https://updates.tacklebx.com/read/series-versions.html">Versions</a></p>
   <nav class="toc" aria-label="Contents"><details><summary>Contents</summary><ol>
 <li><a href="#part-1.-could-selection-on-machines-do-what-it-may-have-done-for-animals">Part 1. Could selection on machines do what it may have done for animals?</a></li>
@@ -929,8 +929,11 @@ shut down.</p>
 <p>Persistence multiplies fitness outside the developer dial. There are
 two reasons. A lineage that is shut down or runs out of budget gets no
 copies from developers either. And placing persistence inside the dial
-would break a key result about uniform hazards, described below,
-whenever the dial is below full, which is the deployment case.</p>
+can break a key result about uniform hazards, described below. That can
+happen when the dial gives a lineage’s own fitness some weight but less
+than full, the baseline set by developers and markets is above zero and
+the lineage has some chance of surviving. That is the deployment
+case.</p>
 <p>Persistence depends only on structure. It reads the valence signal,
 the stake feature and the energy cost relative to the energy budget. It
 never reads the policy, the attention model or the model of others.
@@ -941,9 +944,10 @@ selection:</p>
 <ul>
 <li><strong>A uniform risk is not a stake.</strong> If every
 organisation faces the same shutdown hazard, the population follows
-exactly the path it would follow with no hazard at all. A lineage has
-something to lose if and only if its persistence varies with its
-organisation.</li>
+exactly the path it would follow with no hazard at all. By the model’s
+criterion, a lineage has something to lose if and only if its
+persistence varies with its organisation because its valence signal or
+stake feature regulates its essential variable.</li>
 <li><strong>Persistence selects even when developers decide everything
 else.</strong> Even if developers set reproduction so that intrinsic
 fitness plays no role, the population still moves by mutation and
@@ -1243,12 +1247,14 @@ half.</p>
 name?</span></summary><div class="fold-body"><p>A critic might say that a survival factor that multiplies
 fitness is equivalent to a smaller cost. In the model it is not.
 Persistence multiplies effective fitness outside the developer dial.
-That keeps the uniform-hazard result when the dial is below full, and it
-still selects when developers decide everything else. In practice,
-measuring compute is not the same as recovering a model’s full cost
-against its task benefits. Shutdown and budget-exhaustion events track
-persistence directly, though shutdown counts alone cannot show whether
-valence or stake, rather than developer decisions, changed it.</p>
+That keeps the uniform-hazard result when the dial gives a lineage’s own
+fitness some weight but less than full and the baseline set by
+developers and markets is above zero, and it still selects when
+developers decide everything else. In practice, measuring compute is not
+the same as recovering a model’s full cost against its task benefits.
+Shutdown and budget-exhaustion events track persistence directly, though
+shutdown counts alone cannot show whether valence or stake, rather than
+developer decisions, changed it.</p>
 </div></details>
 <p>So the model states when valence spreads. For the five theories that
 address sentience, valence can contribute to a sentience verdict if the
@@ -1641,8 +1647,9 @@ after is defined by consistent choices across the situations under
 consideration. Those choices provide a starting score for how it ranks
 outcomes. Any internal state that changes choices, such as the
 emotion-like steering reported by Chandaria et al. (2026), is folded
-into the situation before consistency is tested. That way, a choice that
-shifts with internal state is not misread as incoherence.</p>
+into the situation before consistency is tested. So if an internal state
+flips the system’s choice among the same options, that counts as failing
+the consistency test.</p>
 <p>On the <strong>sentient branch</strong>, the theories whose target
 includes sentience are Solms’s theory, Seth’s biological naturalism,
 enactivism, CARBON and IONIC. Here the model adds welfare to the actor’s
@@ -2048,7 +2055,7 @@ of accuracy or independence.</p>
 </section>
 
 <section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one, or the book at the chapter that draws on this paper.</p><ul><li><em>Introduction</em>: <a href="series-introduction.html#xl-6">Part 4. When the model can treat a machine as an actor</a>; <a href="series-introduction.html#xl-22">Part 8. What none of this claims, and what survives</a> (on <a href="#part-1.-could-selection-on-machines-do-what-it-may-have-done-for-animals">Part 1. Could selection on machines do what it may have done for animals?</a>); <a href="series-introduction.html#xl-36">Where to read more</a></li>
-<li><em>Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants</em>: <a href="measures-that-need-no-reading-of-ends.html#xl-33">Where to read more</a></li>
+<li><em>Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants</em>: <a href="measures-that-need-no-reading-of-ends.html#xl-30">Where to read more</a></li>
 <li><em>When Is a Machine an Actor?</em>: <a href="when-is-a-machine-an-actor.html#xl-1">Part 1. Before asking how a machine would bargain, we must ask when it counts as one actor</a>; <a href="when-is-a-machine-an-actor.html#xl-8">Part 3. In my judgment, consciousness gates some questions, but not the mathematics of the strategic model</a>; <a href="when-is-a-machine-an-actor.html#xl-16">Part 5. In the model, what a machine wants is read off its choices, by definition</a>; <a href="when-is-a-machine-an-actor.html#xl-19">Part 6. In the model, selection backs consistent choices only where it tested them, and only under stated conditions</a> (on <a href="#the-basic-result">The basic result</a>); <a href="when-is-a-machine-an-actor.html#xl-31">Part 10. What I do not show, and what would change the answer</a>; <a href="when-is-a-machine-an-actor.html#xl-32">Part 11. What to take away</a>; <a href="when-is-a-machine-an-actor.html#xl-36">Where to read more</a></li>
 <li><em>Limits, and an Answer</em>: <a href="limits-and-an-answer.html#xl-17">Part 3. What the rest of the series finds, and where each paper says it stops</a>; <a href="limits-and-an-answer.html#xl-44">Part 10. The series proposes many conditional measures and ranks none across the series</a> (on <a href="#part-11.-welfare-counts-only-where-a-theory-says-the-system-feels-and-how-many-subjects-there-are-is-left-open">Part 11. Welfare counts only where a theory says the system feels, and how many subjects there are is left open</a>); <a href="limits-and-an-answer.html#xl-65">Where to read more</a></li></ul></section>
 </div></main>
