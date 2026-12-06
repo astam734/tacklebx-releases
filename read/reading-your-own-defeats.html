@@ -100,7 +100,7 @@ main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block
 <header class="hero"><div class="wrap">
   <h1>Reading Your Own Defeats</h1>
   <p class="subtitle">A plain-language guide to the working paper of the same name (illustrated edition)</p>
-  <p class="byline">Allan C. Stam · University of Virginia · Version 2, 29 November 2026</p>
+  <p class="byline">Allan C. Stam · University of Virginia · Version 3, 6 December 2026</p>
   <p class="getit">Paper 17 of a series on superintelligence and conflict. <a href="https://updates.tacklebx.com/read/reading-your-own-defeats.pdf">This guide as a PDF</a> · <a href="https://updates.tacklebx.com/read/reading-your-own-defeats-technical.pdf">The technical paper</a> · <a href="https://updates.tacklebx.com/read/reading-your-own-defeats-replication.zip">Replication files</a> · <a href="https://updates.tacklebx.com/read/series-versions.html">Versions</a></p>
   <nav class="toc" aria-label="Contents"><details><summary>Contents</summary><ol>
 <li><a href="#part-1.-the-odds-in-a-war-model-belong-to-someone">Part 1. The odds in a war model belong to someone</a></li>
@@ -451,16 +451,17 @@ of weights gives the exact odds of a leaning held from a firmer starting
 belief, and that split is also checked by the proof-checking
 program.</p>
 <p>A leaning is genuinely new, because under a leaning the order of
-battles changes the staff’s odds. Facing two battles, a win followed by
-a loss leaves a leaning staff with different odds than a loss followed
-by a win, whereas a correct reader never lets battle order matter
-regardless of what odds it starts from. It follows that no correct
-reader, starting from any opening belief of the kind the model allows,
-holds the leaning staff’s forecasts for even the first two battles. The
-program checks that result for two battles. It separately checks that
-neither a starting belief about the machine’s underlying chance of
-winning nor a belief that treats battle order as irrelevant can
-reproduce those forecasts.</p>
+battles matters. Facing two battles, a leaning staff gives a win
+followed by a loss a different chance than a loss followed by a win,
+even though either order leaves it holding the same odds afterward. A
+correct reader gives the two orders the same chance, regardless of what
+odds it starts from. It follows that no correct reader, starting from
+any opening belief of the kind the model allows, holds the leaning
+staff’s forecasts for even the first two battles. The program checks
+that result for two battles. It separately checks that neither a
+starting belief about the machine’s underlying chance of winning nor a
+belief that treats battle order as irrelevant can reproduce those
+forecasts.</p>
 <p>Within the kinds of starting belief this model allows, a leaning is a
 new source of disagreement beyond the two named in <em>Disagreement
 Without Hidden Information</em>, which were different information and
@@ -1101,9 +1102,10 @@ between 3 and 85 percent of the time when offers alternate and costs are
 equal, and more often against a stronger machine.</li>
 <li>The war is longer, and against a machine that fights cheaply it is
 much longer.</li>
-<li>Misreading defeats is not pure loss: against a machine no stronger
-than the humans it wins better terms on average, whereas against a
-strong machine it only costs.</li>
+<li>Misreading defeats is not pure loss: when offers alternate and costs
+are equal, against a machine that wins only half its battles it wins
+better terms on average, whereas against a strong machine it only
+costs.</li>
 <li>If the humans counted their own defeats for less than about half, a
 heavier misreading than the study suggests, the computations would no
 longer find any date by which the fighting must stop.</li>
@@ -1123,7 +1125,7 @@ the risk where it was.</p>
 <p>A model of conflict between a machine and humanity therefore cannot
 take its odds as given. Whose odds they are, and how each side comes to
 revise them, is part of the model itself, and in this model it decides
-whether the war has an end.</p>
+whether the computations find a date by which the war must end.</p>
 </section>
 <section id="where-to-read-more" class="level2">
 <h2>Where to read more</h2>
