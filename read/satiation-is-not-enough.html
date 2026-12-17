@@ -15,7 +15,11 @@ main.prose > .wrap { padding-block: 1.5rem 4rem; }
 .brief { background: var(--fold); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; padding: 1rem 1.15rem .2rem; margin: 0 0 2.5rem; }
 .brief .label { font: 500 .75rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 .6rem; }
 a.footnote-ref { padding: .2em .3em; margin: -.2em -.15em; }
-section.footnotes li:target { background: var(--fold); outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
+:is(section, aside).footnotes li:target { background: var(--fold); outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
+aside.footnotes { margin: 1.5rem 0 2.25rem; padding-top: .75rem; border-top: 1px solid var(--rule); font-size: .9rem; color: var(--muted); }
+aside.footnotes::before { content: "Notes"; display: block; font: 500 .7rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: .5rem; }
+aside.footnotes hr, hr:has(+ aside.footnotes) { display: none; }
+aside.footnotes ol { padding-left: 1.6rem; margin: 0; } aside.footnotes li { margin-bottom: .4em; }
 figure figcaption strong:first-child { color: var(--ink); font-weight: 600; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) figure :is(img, svg) { filter: brightness(.92); } }
 :root[data-theme="dark"] figure :is(img, svg) { filter: brightness(.92); }
