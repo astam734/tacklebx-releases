@@ -2,7 +2,58 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Doom, in Plain Words (illustrated edition)</title>
+<title>Superintelligent Desires: How What Machines Want May Shape the Future (plain-language edition, illustrated)</title><!--polish-v1--><link rel="canonical" href="https://updates.tacklebx.com/read/superintelligent-desires.html">
+<meta name="citation_title" content="Superintelligent Desires: How What Machines Want May Shape the Future">
+<meta name="citation_author" content="Stam, Allan C.">
+<meta name="citation_date" content="2026/12/09">
+<meta name="citation_technical_report_institution" content="University of Virginia">
+<meta name="citation_pdf_url" content="https://updates.tacklebx.com/read/superintelligent-desires-technical.pdf"><style>
+header.hero > .wrap { display: flex; flex-direction: column; }
+header.hero > .wrap > * { order: 1; }
+header.hero .site-back { order: 0; padding-top: 0; margin-bottom: 1.25rem; }
+main.prose > .wrap { padding-block: 1.5rem 4rem; }
+.brief { background: var(--fold); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; padding: 1rem 1.15rem .2rem; margin: 0 0 2.5rem; }
+.brief .label { font: 500 .75rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 .6rem; }
+a.footnote-ref { padding: .2em .3em; margin: -.2em -.15em; }
+section.footnotes li:target { background: var(--fold); outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
+figure figcaption strong:first-child { color: var(--ink); font-weight: 600; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) figure :is(img, svg) { filter: brightness(.92); } }
+:root[data-theme="dark"] figure :is(img, svg) { filter: brightness(.92); }
+a.to-contents { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: 1rem; z-index: 6;
+  font: 500 .75rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; text-decoration: none;
+  color: var(--accent); background: var(--bg); border: 1px solid var(--rule); border-radius: 999px; padding: .7rem .9rem; }
+a.to-contents:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+body:has(.xl-back:not([hidden])) a.to-contents { bottom: 3.6rem; }
+.side-toc { display: none; }
+@media (min-width: 76rem) {
+  .layout { display: grid; grid-template-columns: minmax(15rem, 1fr) minmax(0, 42rem) minmax(1rem, 1fr); column-gap: 3rem; }
+  .layout > main { grid-column: 2; min-width: 0; }
+  .layout > main > .wrap, .layout > main.wrap { max-width: none; padding-inline: 0; }
+  .side-toc { display: block; grid-column: 1; justify-self: end; width: 16rem; position: sticky; top: 1.5rem; align-self: start;
+    max-height: calc(100vh - 3rem); overflow: auto; padding-top: 2rem; font: 500 .9rem/1.35 var(--display); }
+  .side-toc p { font: 500 .72rem/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 .8rem; }
+  .side-toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+  .side-toc a { color: var(--muted); text-decoration: none; }
+  .side-toc a:hover, .side-toc a:focus-visible { color: var(--accent); text-decoration: underline; }
+  .side-toc li.part { margin-top: .8rem; font: 500 .72rem/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+  a.to-contents, html header.hero nav.toc { display: none; }
+}
+nav.prevnext { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 3rem 0 0; border-top: 1px solid var(--rule); padding-top: 1.25rem; font: 600 1rem/1.3 var(--display); }
+nav.prevnext a { color: var(--ink); text-decoration: none; }
+nav.prevnext a:hover, nav.prevnext a:focus-visible { color: var(--accent); }
+nav.prevnext a[rel="next"] { text-align: right; grid-column: 2; }
+nav.prevnext span { display: block; font: 500 .72rem/1.6 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+@media print {
+  @page { margin: 18mm 20mm; }
+  body { font-size: 10.5pt; line-height: 1.45; color: #000; }
+  header.hero { background: none; }
+  h2, h3 { break-after: avoid; } p { orphans: 3; widows: 3; }
+  .side-toc, a.to-contents, nav.prevnext { display: none; }
+  main a { color: inherit; }
+  figure :is(img, svg) { filter: none; }
+}
+html header.hero { background-image: none; border-bottom: 1px solid var(--rule); }
+</style><!--/polish-v1-->
 <style>.site-back { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; padding-top: 1.1rem; font: 600 0.95rem/1.4 var(--display); } .site-back a { color: var(--accent); text-decoration: none; } .site-back a:hover, .site-back a:focus-visible { text-decoration: underline; } .site-back.bottom { border-top: 1px solid var(--rule); padding-top: 1.25rem; padding-bottom: 3rem; }</style>
 <style>p, li, td, a { overflow-wrap: anywhere; } figure { margin: 1.5rem 0; }</style>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -87,12 +138,12 @@ a.footnote-back { text-decoration: none; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 </style>
 
-<nav class="wrap site-back" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>
+<!--polish-v1--><a class="to-contents" href="#contents">Contents</a><!--/polish-v1--><nav class="wrap site-back" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>
 <header class="hero"><div class="wrap">
   <h1>Superintelligent Desires: How What Machines Want May Shape the Future</h1>
   <p class="subtitle">The plain-language edition, illustrated</p>
-  <p class="byline">Allan C. Stam · University of Virginia</p>
-  <nav class="toc" aria-label="Contents"><details><summary>Contents</summary><ol>
+  <p class="byline">Allan C. Stam · University of Virginia<!--polish-v1--> · 9 December 2026<!--/polish-v1--></p>
+  <nav class="toc" id="contents" aria-label="Contents"><details open><summary>Contents</summary><ol>
 <li><a href="#the-argument-in-brief-a-bleak-verdict-one-changed-assumption-and-a-window-that-is-closing">The argument in brief: a bleak verdict, one changed assumption, and a window that is closing</a></li>
 <li><a href="#how-this-book-was-made-ai-helped-under-checks-that-have-limits">How this book was made: AI helped, under checks that have limits</a></li>
 <li><a href="#chapter-1.-the-famous-10-is-a-belief-so-i-ask-what-theory-predicts-instead">Chapter 1. The famous “10%” is a belief, so I ask what theory predicts instead</a></li>
@@ -116,7 +167,28 @@ a.footnote-back { text-decoration: none; }
   </ol></details></nav>
 </div></header>
 
-<main class="wrap">
+<div class="layout"><aside class="side-toc" aria-label="Contents, side column"><p>Contents</p><ol>
+<li><a href="#the-argument-in-brief-a-bleak-verdict-one-changed-assumption-and-a-window-that-is-closing">The argument in brief: a bleak verdict, one changed assumption, and a window that is closing</a></li>
+<li><a href="#how-this-book-was-made-ai-helped-under-checks-that-have-limits">How this book was made: AI helped, under checks that have limits</a></li>
+<li><a href="#chapter-1.-the-famous-10-is-a-belief-so-i-ask-what-theory-predicts-instead">Chapter 1. The famous “10%” is a belief, so I ask what theory predicts instead</a></li>
+<li class="part"><a href="#part-i.-the-starting-case-a-machine-that-acts-as-one-and-seeks-power">Part I. The starting case: a machine that acts as one and seeks power</a></li>
+<li><a href="#chapter-2.-the-study-of-war-has-worked-on-many-of-ais-worries-under-other-names">Chapter 2. The study of war has worked on many of AI’s worries, under other names</a></li>
+<li><a href="#chapter-3.-sides-that-reason-well-can-still-fight">Chapter 3. Sides that reason well can still fight</a></li>
+<li><a href="#chapter-4.-a-power-maximizer-is-hard-to-keep-content-or-pay-off">Chapter 4. A power maximizer is hard to keep content or pay off</a></li>
+<li><a href="#chapter-5.-more-players-can-block-a-deal-or-help-one-hold">Chapter 5. More players can block a deal or help one hold</a></li>
+<li><a href="#chapter-6.-the-starting-case-gives-a-conditional-verdict">Chapter 6. The starting case gives a conditional verdict</a></li>
+<li class="part"><a href="#part-ii.-change-one-assumption-what-the-machine-wants">Part II. Change one assumption: what the machine wants</a></li>
+<li><a href="#chapter-7.-a-minds-ends-come-in-kinds-and-the-kind-may-shape-the-conflict">Chapter 7. A mind’s ends come in kinds, and the kind may shape the conflict</a></li>
+<li><a href="#chapter-8.-illustrations-from-the-record-not-a-test">Chapter 8. Illustrations from the record, not a test</a></li>
+<li><a href="#chapter-9.-napoleon-the-two-layers-of-atrocity-and-what-training-leaves-in-the-machine">Chapter 9. Napoleon, the two layers of atrocity, and what training leaves in the machine</a></li>
+<li><a href="#chapter-10.-different-machine-wants-and-a-test-that-can-lose">Chapter 10. Different machine wants, and a test that can lose</a></li>
+<li class="part"><a href="#part-iii.-what-can-be-done-and-what-follows">Part III. What can be done, and what follows</a></li>
+<li><a href="#chapter-11.-what-can-be-done-while-people-still-hold-the-levers">Chapter 11. What can be done while people still hold the levers</a></li>
+<li><a href="#chapter-12.-where-the-evidence-is-thin-and-an-answer-for-the-student">Chapter 12. Where the evidence is thin, and an answer for the student</a></li>
+<li><a href="#appendix.-how-the-models-in-part-i-work-in-plain-words">Appendix. How the models in Part I work, in plain words</a></li>
+<li><a href="#further-reading">Further reading</a></li>
+<li><a href="#bibliography">Bibliography</a></li>
+  </ol></aside><main class="wrap">
 <style>
 .xl-back { position: sticky; bottom: 0; z-index: 5; text-align: center; padding: 0.55rem 1rem; background: var(--fold); border-top: 1px solid var(--rule); font: 500 0.95rem/1.4 var(--display); }
 .xl-back a { color: var(--accent); }
@@ -8550,5 +8622,6 @@ p.xl-papers a { color: var(--accent); }
   link.addEventListener('click', function (e) { e.preventDefault(); if (y !== null) window.scrollTo(0, y); bar.hidden = true; y = null; });
 })();
 </script>
-</main>
+</main></div><!--layout-->
 <nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>
+<!--polish-v1--><script>addEventListener('beforeprint',()=>document.querySelectorAll('details.fold:not([open])').forEach(d=>{d.open=true;d.dataset.p=1}));addEventListener('afterprint',()=>document.querySelectorAll('details[data-p]').forEach(d=>{d.open=false;delete d.dataset.p}));</script><!--/polish-v1-->

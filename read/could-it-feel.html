@@ -2,7 +2,58 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Could It Feel?: a plain-language guide</title>
+<title>Could It Feel?: a plain-language guide</title><!--polish-v1--><link rel="canonical" href="https://updates.tacklebx.com/read/could-it-feel.html">
+<meta name="citation_title" content="Could It Feel?">
+<meta name="citation_author" content="Stam, Allan C.">
+<meta name="citation_date" content="2026/12/15">
+<meta name="citation_technical_report_institution" content="University of Virginia">
+<meta name="citation_pdf_url" content="https://updates.tacklebx.com/read/could-it-feel-technical.pdf"><style>
+header.hero > .wrap { display: flex; flex-direction: column; }
+header.hero > .wrap > * { order: 1; }
+header.hero .site-back { order: 0; padding-top: 0; margin-bottom: 1.25rem; }
+main.prose > .wrap { padding-block: 1.5rem 4rem; }
+.brief { background: var(--fold); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; padding: 1rem 1.15rem .2rem; margin: 0 0 2.5rem; }
+.brief .label { font: 500 .75rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 .6rem; }
+a.footnote-ref { padding: .2em .3em; margin: -.2em -.15em; }
+section.footnotes li:target { background: var(--fold); outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
+figure figcaption strong:first-child { color: var(--ink); font-weight: 600; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) figure :is(img, svg) { filter: brightness(.92); } }
+:root[data-theme="dark"] figure :is(img, svg) { filter: brightness(.92); }
+a.to-contents { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: 1rem; z-index: 6;
+  font: 500 .75rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; text-decoration: none;
+  color: var(--accent); background: var(--bg); border: 1px solid var(--rule); border-radius: 999px; padding: .7rem .9rem; }
+a.to-contents:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+body:has(.xl-back:not([hidden])) a.to-contents { bottom: 3.6rem; }
+.side-toc { display: none; }
+@media (min-width: 76rem) {
+  .layout { display: grid; grid-template-columns: minmax(15rem, 1fr) minmax(0, 42rem) minmax(1rem, 1fr); column-gap: 3rem; }
+  .layout > main { grid-column: 2; min-width: 0; }
+  .layout > main > .wrap, .layout > main.wrap { max-width: none; padding-inline: 0; }
+  .side-toc { display: block; grid-column: 1; justify-self: end; width: 16rem; position: sticky; top: 1.5rem; align-self: start;
+    max-height: calc(100vh - 3rem); overflow: auto; padding-top: 2rem; font: 500 .9rem/1.35 var(--display); }
+  .side-toc p { font: 500 .72rem/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 .8rem; }
+  .side-toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+  .side-toc a { color: var(--muted); text-decoration: none; }
+  .side-toc a:hover, .side-toc a:focus-visible { color: var(--accent); text-decoration: underline; }
+  .side-toc li.part { margin-top: .8rem; font: 500 .72rem/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+  a.to-contents, html header.hero nav.toc { display: none; }
+}
+nav.prevnext { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 3rem 0 0; border-top: 1px solid var(--rule); padding-top: 1.25rem; font: 600 1rem/1.3 var(--display); }
+nav.prevnext a { color: var(--ink); text-decoration: none; }
+nav.prevnext a:hover, nav.prevnext a:focus-visible { color: var(--accent); }
+nav.prevnext a[rel="next"] { text-align: right; grid-column: 2; }
+nav.prevnext span { display: block; font: 500 .72rem/1.6 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+@media print {
+  @page { margin: 18mm 20mm; }
+  body { font-size: 10.5pt; line-height: 1.45; color: #000; }
+  header.hero { background: none; }
+  h2, h3 { break-after: avoid; } p { orphans: 3; widows: 3; }
+  .side-toc, a.to-contents, nav.prevnext { display: none; }
+  main a { color: inherit; }
+  figure :is(img, svg) { filter: none; }
+}
+html header.hero { background-image: none; border-bottom: 1px solid var(--rule); }
+</style><!--/polish-v1-->
 <meta name="description" content="Paper 5 of a series on superintelligence and conflict, retold in plain language.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -97,12 +148,12 @@ main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block
 @media print { .xl-back { display: none !important; } }
 
 </style>
-<header class="hero"><div class="wrap">
+<!--polish-v1--><a class="to-contents" href="#contents">Contents</a><!--/polish-v1--><header class="hero"><div class="wrap">
   <h1>Could It Feel?</h1>
   <p class="subtitle">A plain-language guide to the working paper of the same name (illustrated edition)</p>
   <p class="byline">Allan C. Stam · University of Virginia · Version 5, 15 December 2026</p>
   <p class="getit">Paper 5 of a series on superintelligence and conflict. <a href="https://updates.tacklebx.com/read/could-it-feel.pdf">This guide as a PDF</a> · <a href="https://updates.tacklebx.com/read/could-it-feel-technical.pdf">The technical paper</a> · <a href="https://updates.tacklebx.com/read/series-versions.html">Versions</a></p>
-  <nav class="toc" aria-label="Contents"><details><summary>Contents</summary><ol>
+  <nav class="toc" id="contents" aria-label="Contents"><details><summary>Contents</summary><ol>
 <li><a href="#part-1.-could-selection-on-machines-do-what-it-may-have-done-for-animals">Part 1. Could selection on machines do what it may have done for animals?</a></li>
 <li><a href="#part-2.-this-guide-follows-felt-experience-which-no-machine-measurement-sees-directly">Part 2. This guide follows felt experience, which no machine measurement sees directly</a></li>
 <li><a href="#part-3.-which-theory-is-right-is-treated-as-unknown-checked-against-human-report">Part 3. Which theory is right is treated as unknown, checked against human report</a></li>
@@ -122,9 +173,25 @@ main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block
 </ol></details></nav>
   <nav class="site-back" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>
 </div></header>
-<main class="prose"><div class="wrap">
-<blockquote>
-<p><strong>In brief</strong> I build a mathematical model of selection
+<div class="layout"><aside class="side-toc" aria-label="Contents, side column"><p>Contents</p><ol>
+<li><a href="#part-1.-could-selection-on-machines-do-what-it-may-have-done-for-animals">Part 1. Could selection on machines do what it may have done for animals?</a></li>
+<li><a href="#part-2.-this-guide-follows-felt-experience-which-no-machine-measurement-sees-directly">Part 2. This guide follows felt experience, which no machine measurement sees directly</a></li>
+<li><a href="#part-3.-which-theory-is-right-is-treated-as-unknown-checked-against-human-report">Part 3. Which theory is right is treated as unknown, checked against human report</a></li>
+<li><a href="#part-4.-in-the-roster-ten-of-seventeen-theories-rule-out-conventional-computers">Part 4. In the roster, ten of seventeen theories rule out conventional computers</a></li>
+<li><a href="#part-5.-on-an-illustrative-scoring-ai-lineages-are-selected-but-developers-and-markets-hold-much-of-the-say">Part 5. On an illustrative scoring, AI lineages are selected, but developers and markets hold much of the say</a></li>
+<li><a href="#part-6.-at-equal-persistence-and-fixed-weights-a-feature-spreads-only-when-its-gains-plus-any-bonus-beat-its-cost-and-below-a-threshold-consciousness-adds-nothing">Part 6. At equal persistence and fixed weights, a feature spreads only when its gains plus any bonus beat its cost, and below a threshold consciousness adds nothing</a></li>
+<li><a href="#part-7.-with-fixed-weights-and-no-task-payoff-for-valence-costly-valence-spreads-only-if-feeling-pays-enough-directly-or-the-lineage-has-something-to-lose">Part 7. With fixed weights and no task payoff for valence, costly valence spreads only if feeling pays enough directly or the lineage has something to lose</a></li>
+<li><a href="#part-8.-in-the-model-social-pressure-can-hold-a-population-mixed-or-split-it-by-history">Part 8. In the model, social pressure can hold a population mixed or split it by history</a></li>
+<li><a href="#part-9.-what-measurements-of-machines-can-and-cannot-tell-us">Part 9. What measurements of machines can and cannot tell us</a></li>
+<li><a href="#part-10.-how-the-model-sits-beside-assessing-ai-consciousness">Part 10. How the model sits beside Assessing AI Consciousness</a></li>
+<li><a href="#part-11.-welfare-counts-only-where-a-theory-says-the-system-feels-and-how-many-subjects-there-are-is-left-open">Part 11. Welfare counts only where a theory says the system feels, and how many subjects there are is left open</a></li>
+<li><a href="#part-12.-under-the-models-conditions-seven-points-follow-for-evaluating-machines">Part 12. Under the model’s conditions, seven points follow for evaluating machines</a></li>
+<li><a href="#part-13.-controlled-experiments-could-prove-the-premises-wrong">Part 13. Controlled experiments could prove the premises wrong</a></li>
+<li><a href="#part-14.-what-the-model-does-not-show">Part 14. What the model does not show</a></li>
+<li><a href="#part-15.-what-to-take-away">Part 15. What to take away</a></li>
+<li><a href="#where-to-read-more">Where to read more</a></li>
+</ol></aside><main class="prose"><div class="wrap">
+<section class="brief" aria-label="In brief"><p class="label">In brief</p><p>I build a mathematical model of selection
 among AI model lineages and ask when it would spread the kinds of
 organisation that seventeen theories of consciousness require. The
 baseline model compares two types on fixed hardware, with fixed pressure
@@ -149,7 +216,7 @@ measurement. When consciousness has no direct effect on fitness, the
 model’s own commitments mean that watching machines evolve leaves our
 weights across theories unchanged, under its stated conditions. No named
 system is assessed, and whether any machine feels stays open.</p>
-</blockquote>
+</section>
 <section
 id="part-1.-could-selection-on-machines-do-what-it-may-have-done-for-animals"
 class="level2">
@@ -2061,7 +2128,7 @@ of accuracy or independence.</p>
 <li><em>Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants</em>: <a href="measures-that-need-no-reading-of-ends.html#xl-30">Where to read more</a></li>
 <li><em>When Is a Machine an Actor?</em>: <a href="when-is-a-machine-an-actor.html#xl-1">Part 1. Before asking how a machine would bargain, we must ask when it counts as one actor</a>; <a href="when-is-a-machine-an-actor.html#xl-8">Part 3. In my judgment, consciousness gates some questions, but not the mathematics of the strategic model</a>; <a href="when-is-a-machine-an-actor.html#xl-16">Part 5. In the model, what a machine wants is read off its choices, by definition</a>; <a href="when-is-a-machine-an-actor.html#xl-19">Part 6. In the model, selection backs consistent choices only where it tested them, and only under stated conditions</a> (on <a href="#the-basic-result">The basic result</a>); <a href="when-is-a-machine-an-actor.html#xl-31">Part 10. What I do not show, and what would change the answer</a>; <a href="when-is-a-machine-an-actor.html#xl-32">Part 11. What to take away</a>; <a href="when-is-a-machine-an-actor.html#xl-36">Where to read more</a></li>
 <li><em>Limits, and an Answer</em>: <a href="limits-and-an-answer.html#xl-17">Part 3. What the rest of the series finds, and where each paper says it stops</a>; <a href="limits-and-an-answer.html#xl-44">Part 10. The series proposes many conditional measures and ranks none across the series</a> (on <a href="#part-11.-welfare-counts-only-where-a-theory-says-the-system-feels-and-how-many-subjects-there-are-is-left-open">Part 11. Welfare counts only where a theory says the system feels, and how many subjects there are is left open</a>); <a href="limits-and-an-answer.html#xl-65">Where to read more</a></li></ul></section>
-</div></main>
+<!--polish-v1--><nav class="prevnext" aria-label="The series"><a rel="prev" href="when-is-a-machine-an-actor.html"><span>← Paper 4</span>When Is a Machine an Actor?</a><a rel="next" href="the-war-baseline.html"><span>Paper 6 →</span>The War Baseline</a></nav><!--/polish-v1--></div></main></div><!--layout-->
 <div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
 <script>
 (function () {
@@ -2084,3 +2151,4 @@ of accuracy or independence.</p>
 })();
 </script>
 <nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>
+<!--polish-v1--><script>addEventListener('beforeprint',()=>document.querySelectorAll('details.fold:not([open])').forEach(d=>{d.open=true;d.dataset.p=1}));addEventListener('afterprint',()=>document.querySelectorAll('details[data-p]').forEach(d=>{d.open=false;delete d.dataset.p}));</script><!--/polish-v1-->

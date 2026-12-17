@@ -2,7 +2,58 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants: a plain-language guide</title>
+<title>Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants: a plain-language guide</title><!--polish-v1--><link rel="canonical" href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends.html">
+<meta name="citation_title" content="Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants">
+<meta name="citation_author" content="Stam, Allan C.">
+<meta name="citation_date" content="2026/12/04">
+<meta name="citation_technical_report_institution" content="University of Virginia">
+<meta name="citation_pdf_url" content="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends-technical.pdf"><style>
+header.hero > .wrap { display: flex; flex-direction: column; }
+header.hero > .wrap > * { order: 1; }
+header.hero .site-back { order: 0; padding-top: 0; margin-bottom: 1.25rem; }
+main.prose > .wrap { padding-block: 1.5rem 4rem; }
+.brief { background: var(--fold); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; padding: 1rem 1.15rem .2rem; margin: 0 0 2.5rem; }
+.brief .label { font: 500 .75rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 .6rem; }
+a.footnote-ref { padding: .2em .3em; margin: -.2em -.15em; }
+section.footnotes li:target { background: var(--fold); outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
+figure figcaption strong:first-child { color: var(--ink); font-weight: 600; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) figure :is(img, svg) { filter: brightness(.92); } }
+:root[data-theme="dark"] figure :is(img, svg) { filter: brightness(.92); }
+a.to-contents { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: 1rem; z-index: 6;
+  font: 500 .75rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; text-decoration: none;
+  color: var(--accent); background: var(--bg); border: 1px solid var(--rule); border-radius: 999px; padding: .7rem .9rem; }
+a.to-contents:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+body:has(.xl-back:not([hidden])) a.to-contents { bottom: 3.6rem; }
+.side-toc { display: none; }
+@media (min-width: 76rem) {
+  .layout { display: grid; grid-template-columns: minmax(15rem, 1fr) minmax(0, 42rem) minmax(1rem, 1fr); column-gap: 3rem; }
+  .layout > main { grid-column: 2; min-width: 0; }
+  .layout > main > .wrap, .layout > main.wrap { max-width: none; padding-inline: 0; }
+  .side-toc { display: block; grid-column: 1; justify-self: end; width: 16rem; position: sticky; top: 1.5rem; align-self: start;
+    max-height: calc(100vh - 3rem); overflow: auto; padding-top: 2rem; font: 500 .9rem/1.35 var(--display); }
+  .side-toc p { font: 500 .72rem/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 .8rem; }
+  .side-toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+  .side-toc a { color: var(--muted); text-decoration: none; }
+  .side-toc a:hover, .side-toc a:focus-visible { color: var(--accent); text-decoration: underline; }
+  .side-toc li.part { margin-top: .8rem; font: 500 .72rem/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+  a.to-contents, html header.hero nav.toc { display: none; }
+}
+nav.prevnext { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 3rem 0 0; border-top: 1px solid var(--rule); padding-top: 1.25rem; font: 600 1rem/1.3 var(--display); }
+nav.prevnext a { color: var(--ink); text-decoration: none; }
+nav.prevnext a:hover, nav.prevnext a:focus-visible { color: var(--accent); }
+nav.prevnext a[rel="next"] { text-align: right; grid-column: 2; }
+nav.prevnext span { display: block; font: 500 .72rem/1.6 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+@media print {
+  @page { margin: 18mm 20mm; }
+  body { font-size: 10.5pt; line-height: 1.45; color: #000; }
+  header.hero { background: none; }
+  h2, h3 { break-after: avoid; } p { orphans: 3; widows: 3; }
+  .side-toc, a.to-contents, nav.prevnext { display: none; }
+  main a { color: inherit; }
+  figure :is(img, svg) { filter: none; }
+}
+html header.hero { background-image: none; border-bottom: 1px solid var(--rule); }
+</style><!--/polish-v1-->
 <meta name="description" content="Paper 3 of a series on superintelligence and conflict, retold in plain language.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -97,12 +148,12 @@ main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block
 @media print { .xl-back { display: none !important; } }
 
 </style>
-<header class="hero"><div class="wrap">
+<!--polish-v1--><a class="to-contents" href="#contents">Contents</a><!--/polish-v1--><header class="hero"><div class="wrap">
   <h1>Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants</h1>
   <p class="subtitle">A plain-language guide to the working paper of the same name (illustrated edition)</p>
   <p class="byline">Allan C. Stam · University of Virginia · Version 2, 4 December 2026</p>
   <p class="getit">Paper 3 of a series on superintelligence and conflict. <a href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends.pdf">This guide as a PDF</a> · <a href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends-technical.pdf">The technical paper</a> · <a href="https://updates.tacklebx.com/read/series-versions.html">Versions</a></p>
-  <nav class="toc" aria-label="Contents"><details><summary>Contents</summary><ol>
+  <nav class="toc" id="contents" aria-label="Contents"><details><summary>Contents</summary><ol>
 <li><a href="#part-1.-i-sort-measures-by-what-they-look-at-not-by-whether-they-work">Part 1. I sort measures by what they look at, not by whether they work</a></li>
 <li><a href="#part-2.-what-i-take-as-given-from-the-rest-of-the-series">Part 2. What I take as given from the rest of the series</a></li>
 <li><a href="#part-3.-five-candidate-measures-every-key-party-might-accept-on-an-unproved-assumption">Part 3. Five candidate measures every key party might accept, on an unproved assumption</a></li>
@@ -118,9 +169,21 @@ main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block
 </ol></details></nav>
   <nav class="site-back" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>
 </div></header>
-<main class="prose"><div class="wrap">
-<blockquote>
-<p><strong>In brief</strong> Nobody can yet read what an AI system
+<div class="layout"><aside class="side-toc" aria-label="Contents, side column"><p>Contents</p><ol>
+<li><a href="#part-1.-i-sort-measures-by-what-they-look-at-not-by-whether-they-work">Part 1. I sort measures by what they look at, not by whether they work</a></li>
+<li><a href="#part-2.-what-i-take-as-given-from-the-rest-of-the-series">Part 2. What I take as given from the rest of the series</a></li>
+<li><a href="#part-3.-five-candidate-measures-every-key-party-might-accept-on-an-unproved-assumption">Part 3. Five candidate measures every key party might accept, on an unproved assumption</a></li>
+<li><a href="#part-4.-most-levers-on-a-machine-work-only-while-it-still-needs-us">Part 4. Most levers on a machine work only while it still needs us</a></li>
+<li><a href="#part-5.-in-the-cyber-models-in-running-through-the-rain-safety-arrives-on-other-peoples-clocks">Part 5. In the cyber models in Running Through the Rain, safety arrives on other people’s clocks</a></li>
+<li><a href="#part-6.-in-the-biology-model-in-running-toward-the-clinic-a-countermeasure-programme-helps-at-a-given-speed-within-limits">Part 6. In the biology model in Running Toward the Clinic, a countermeasure programme helps at a given speed, within limits</a></li>
+<li><a href="#part-7.-among-rivals-deals-tests-and-settlements-each-have-a-stated-limit">Part 7. Among rivals, deals, tests and settlements each have a stated limit</a></li>
+<li><a href="#part-8.-in-the-model-in-measures-that-depend-on-ends-rationing-compute-limits-how-fast-power-shifts-not-how-far">Part 8. In the model in Measures That Depend on Ends, rationing compute limits how fast power shifts, not how far</a></li>
+<li><a href="#part-9.-copies-of-one-model-share-weights-so-their-compliance-and-refusals-may-move-together">Part 9. Copies of one model share weights, so their compliance and refusals may move together</a></li>
+<li><a href="#part-10.-what-i-have-not-modelled-not-measured-and-do-not-claim">Part 10. What I have not modelled, not measured, and do not claim</a></li>
+<li><a href="#part-11.-what-to-take-away">Part 11. What to take away</a></li>
+<li><a href="#where-to-read-more">Where to read more</a></li>
+</ol></aside><main class="prose"><div class="wrap">
+<section class="brief" aria-label="In brief"><p class="label">In brief</p><p>Nobody can yet read what an AI system
 wants. So I sort out the measures in this series that can begin anyway,
 because they look at outputs, records, hardware and people, and I say
 where each one fails. In <a
@@ -139,7 +202,7 @@ past a ceiling set by the sources those rules miss. Among rivals, in a
 model checked under stated conditions, rationing computing power caps
 how fast power shifts but not how far, and I rank no measure above
 another.</p>
-</blockquote>
+</section>
 <section
 id="part-1.-i-sort-measures-by-what-they-look-at-not-by-whether-they-work"
 class="level2">
@@ -1749,7 +1812,7 @@ independence.</p>
 <li><em>Could It Feel?</em>: <a href="could-it-feel.html#xl-8">Part 12. Under the model's conditions, seven points follow for evaluating machines</a>; <a href="could-it-feel.html#xl-15">Where to read more</a></li>
 <li><em>Measures That Depend on Ends</em>: <a href="measures-that-depend-on-ends.html#xl-5">Part 1. Real levers, but only inside a window</a>; <a href="measures-that-depend-on-ends.html#xl-31">Where to read more</a></li>
 <li><em>Limits, and an Answer</em>: <a href="limits-and-an-answer.html#xl-10">Part 3. What the rest of the series finds, and where each paper says it stops</a>; <a href="limits-and-an-answer.html#xl-35">Part 10. The series proposes many conditional measures and ranks none across the series</a>; <a href="limits-and-an-answer.html#xl-63">Where to read more</a></li></ul></section>
-</div></main>
+<!--polish-v1--><nav class="prevnext" aria-label="The series"><a rel="prev" href="running-toward-the-clinic.html"><span>← Paper 2</span>Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition</a><a rel="next" href="when-is-a-machine-an-actor.html"><span>Paper 4 →</span>When Is a Machine an Actor?</a></nav><!--/polish-v1--></div></main></div><!--layout-->
 <div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
 <script>
 (function () {
@@ -1772,3 +1835,4 @@ independence.</p>
 })();
 </script>
 <nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>
+<!--polish-v1--><script>addEventListener('beforeprint',()=>document.querySelectorAll('details.fold:not([open])').forEach(d=>{d.open=true;d.dataset.p=1}));addEventListener('afterprint',()=>document.querySelectorAll('details[data-p]').forEach(d=>{d.open=false;delete d.dataset.p}));</script><!--/polish-v1-->

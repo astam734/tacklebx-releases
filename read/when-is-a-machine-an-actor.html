@@ -2,7 +2,58 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>When Is a Machine an Actor?: a plain-language guide</title>
+<title>When Is a Machine an Actor?: a plain-language guide</title><!--polish-v1--><link rel="canonical" href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.html">
+<meta name="citation_title" content="When Is a Machine an Actor?">
+<meta name="citation_author" content="Stam, Allan C.">
+<meta name="citation_date" content="2026/12/04">
+<meta name="citation_technical_report_institution" content="University of Virginia">
+<meta name="citation_pdf_url" content="https://updates.tacklebx.com/read/when-is-a-machine-an-actor-technical.pdf"><style>
+header.hero > .wrap { display: flex; flex-direction: column; }
+header.hero > .wrap > * { order: 1; }
+header.hero .site-back { order: 0; padding-top: 0; margin-bottom: 1.25rem; }
+main.prose > .wrap { padding-block: 1.5rem 4rem; }
+.brief { background: var(--fold); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; padding: 1rem 1.15rem .2rem; margin: 0 0 2.5rem; }
+.brief .label { font: 500 .75rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 .6rem; }
+a.footnote-ref { padding: .2em .3em; margin: -.2em -.15em; }
+section.footnotes li:target { background: var(--fold); outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
+figure figcaption strong:first-child { color: var(--ink); font-weight: 600; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) figure :is(img, svg) { filter: brightness(.92); } }
+:root[data-theme="dark"] figure :is(img, svg) { filter: brightness(.92); }
+a.to-contents { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: 1rem; z-index: 6;
+  font: 500 .75rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; text-decoration: none;
+  color: var(--accent); background: var(--bg); border: 1px solid var(--rule); border-radius: 999px; padding: .7rem .9rem; }
+a.to-contents:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+body:has(.xl-back:not([hidden])) a.to-contents { bottom: 3.6rem; }
+.side-toc { display: none; }
+@media (min-width: 76rem) {
+  .layout { display: grid; grid-template-columns: minmax(15rem, 1fr) minmax(0, 42rem) minmax(1rem, 1fr); column-gap: 3rem; }
+  .layout > main { grid-column: 2; min-width: 0; }
+  .layout > main > .wrap, .layout > main.wrap { max-width: none; padding-inline: 0; }
+  .side-toc { display: block; grid-column: 1; justify-self: end; width: 16rem; position: sticky; top: 1.5rem; align-self: start;
+    max-height: calc(100vh - 3rem); overflow: auto; padding-top: 2rem; font: 500 .9rem/1.35 var(--display); }
+  .side-toc p { font: 500 .72rem/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 .8rem; }
+  .side-toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+  .side-toc a { color: var(--muted); text-decoration: none; }
+  .side-toc a:hover, .side-toc a:focus-visible { color: var(--accent); text-decoration: underline; }
+  .side-toc li.part { margin-top: .8rem; font: 500 .72rem/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+  a.to-contents, html header.hero nav.toc { display: none; }
+}
+nav.prevnext { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 3rem 0 0; border-top: 1px solid var(--rule); padding-top: 1.25rem; font: 600 1rem/1.3 var(--display); }
+nav.prevnext a { color: var(--ink); text-decoration: none; }
+nav.prevnext a:hover, nav.prevnext a:focus-visible { color: var(--accent); }
+nav.prevnext a[rel="next"] { text-align: right; grid-column: 2; }
+nav.prevnext span { display: block; font: 500 .72rem/1.6 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+@media print {
+  @page { margin: 18mm 20mm; }
+  body { font-size: 10.5pt; line-height: 1.45; color: #000; }
+  header.hero { background: none; }
+  h2, h3 { break-after: avoid; } p { orphans: 3; widows: 3; }
+  .side-toc, a.to-contents, nav.prevnext { display: none; }
+  main a { color: inherit; }
+  figure :is(img, svg) { filter: none; }
+}
+html header.hero { background-image: none; border-bottom: 1px solid var(--rule); }
+</style><!--/polish-v1-->
 <meta name="description" content="Paper 4 of a series on superintelligence and conflict, retold in plain language.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -97,12 +148,12 @@ main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block
 @media print { .xl-back { display: none !important; } }
 
 </style>
-<header class="hero"><div class="wrap">
+<!--polish-v1--><a class="to-contents" href="#contents">Contents</a><!--/polish-v1--><header class="hero"><div class="wrap">
   <h1>When Is a Machine an Actor?</h1>
   <p class="subtitle">A plain-language guide to the working paper of the same name (illustrated edition)</p>
   <p class="byline">Allan C. Stam · University of Virginia · Version 4, 4 December 2026</p>
   <p class="getit">Paper 4 of a series on superintelligence and conflict. <a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.pdf">This guide as a PDF</a> · <a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor-technical.pdf">The technical paper</a> · <a href="https://updates.tacklebx.com/read/series-versions.html">Versions</a></p>
-  <nav class="toc" aria-label="Contents"><details><summary>Contents</summary><ol>
+  <nav class="toc" id="contents" aria-label="Contents"><details><summary>Contents</summary><ol>
 <li><a href="#part-1.-before-asking-how-a-machine-would-bargain-we-must-ask-when-it-counts-as-one-actor">Part 1. Before asking how a machine would bargain, we must ask when it counts as one actor</a></li>
 <li><a href="#part-2.-the-war-baseline-assumes-one-consistent-decision-maker-and-nothing-in-its-list-mentions-consciousness">Part 2. The war baseline assumes one consistent decision-maker, and nothing in its list mentions consciousness</a></li>
 <li><a href="#part-3.-in-my-judgment-consciousness-gates-some-questions-but-not-the-mathematics-of-the-strategic-model">Part 3. In my judgment, consciousness gates some questions, but not the mathematics of the strategic model</a></li>
@@ -118,7 +169,20 @@ main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block
 </ol></details></nav>
   <nav class="site-back" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>
 </div></header>
-<main class="prose"><div class="wrap">
+<div class="layout"><aside class="side-toc" aria-label="Contents, side column"><p>Contents</p><ol>
+<li><a href="#part-1.-before-asking-how-a-machine-would-bargain-we-must-ask-when-it-counts-as-one-actor">Part 1. Before asking how a machine would bargain, we must ask when it counts as one actor</a></li>
+<li><a href="#part-2.-the-war-baseline-assumes-one-consistent-decision-maker-and-nothing-in-its-list-mentions-consciousness">Part 2. The war baseline assumes one consistent decision-maker, and nothing in its list mentions consciousness</a></li>
+<li><a href="#part-3.-in-my-judgment-consciousness-gates-some-questions-but-not-the-mathematics-of-the-strategic-model">Part 3. In my judgment, consciousness gates some questions, but not the mathematics of the strategic model</a></li>
+<li><a href="#part-4.-working-code-need-not-choose-consistently-and-on-my-reading-training-pushes-behaviour-toward-solving-a-decision-problem">Part 4. Working code need not choose consistently, and on my reading training pushes behaviour toward solving a decision problem</a></li>
+<li><a href="#part-5.-in-the-model-what-a-machine-wants-is-read-off-its-choices-by-definition">Part 5. In the model, what a machine wants is read off its choices, by definition</a></li>
+<li><a href="#part-6.-in-the-model-selection-backs-consistent-choices-only-where-it-tested-them-and-only-under-stated-conditions">Part 6. In the model, selection backs consistent choices only where it tested them, and only under stated conditions</a></li>
+<li><a href="#part-7.-by-convention-copies-of-one-version-count-as-one-actor-only-when-they-cover-the-situations-and-their-pooled-choices-contain-no-circle">Part 7. By convention, copies of one version count as one actor only when they cover the situations and their pooled choices contain no circle</a></li>
+<li><a href="#part-8.-by-convention-every-new-version-is-a-new-actor">Part 8. By convention, every new version is a new actor</a></li>
+<li><a href="#part-9.-the-war-baselines-actor-is-narrower-than-it-first-looks">Part 9. The war baseline’s actor is narrower than it first looks</a></li>
+<li><a href="#part-10.-what-i-do-not-show-and-what-would-change-the-answer">Part 10. What I do not show, and what would change the answer</a></li>
+<li><a href="#part-11.-what-to-take-away">Part 11. What to take away</a></li>
+<li><a href="#where-to-read-more">Where to read more</a></li>
+</ol></aside><main class="prose"><div class="wrap">
 <p><strong>In brief.</strong> In my model, a machine can pass the test
 defined here for having coherent ends, the premise war-bargaining models
 start from, without anyone first settling whether it is conscious, for
@@ -1436,7 +1500,7 @@ working practices, not guarantees of accuracy or independence.</p>
 <li><em>Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict</em>: <a href="ends-rank-and-conflict.html#xl-4">Earlier papers in the series supply the tools</a> (on <a href="#part-7.-by-convention-copies-of-one-version-count-as-one-actor-only-when-they-cover-the-situations-and-their-pooled-choices-contain-no-circle">Part 7. By convention, copies of one version count as one actor only when they cover the situations and their pooled choices contain no circle</a>); <a href="ends-rank-and-conflict.html#xl-13">Where to read more</a> (on <a href="#part-7.-by-convention-copies-of-one-version-count-as-one-actor-only-when-they-cover-the-situations-and-their-pooled-choices-contain-no-circle">Part 7. By convention, copies of one version count as one actor only when they cover the situations and their pooled choices contain no circle</a>)</li>
 <li><em>Changing the Ends</em>: <a href="changing-the-ends.html#xl-28">Part 9. Neither a united humanity nor many machines is plainly safe</a> (on <a href="#part-7.-by-convention-copies-of-one-version-count-as-one-actor-only-when-they-cover-the-situations-and-their-pooled-choices-contain-no-circle">Part 7. By convention, copies of one version count as one actor only when they cover the situations and their pooled choices contain no circle</a>); <a href="changing-the-ends.html#xl-43">Where to read more</a> (on <a href="#part-7.-by-convention-copies-of-one-version-count-as-one-actor-only-when-they-cover-the-situations-and-their-pooled-choices-contain-no-circle">Part 7. By convention, copies of one version count as one actor only when they cover the situations and their pooled choices contain no circle</a>)</li>
 <li><em>Limits, and an Answer</em>: <a href="limits-and-an-answer.html#xl-12">Part 3. What the rest of the series finds, and where each paper says it stops</a> (on <a href="#part-5.-in-the-model-what-a-machine-wants-is-read-off-its-choices-by-definition">Part 5. In the model, what a machine wants is read off its choices, by definition</a>); <a href="limits-and-an-answer.html#xl-64">Where to read more</a></li></ul></section>
-</div></main>
+<!--polish-v1--><nav class="prevnext" aria-label="The series"><a rel="prev" href="measures-that-need-no-reading-of-ends.html"><span>← Paper 3</span>Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants</a><a rel="next" href="could-it-feel.html"><span>Paper 5 →</span>Could It Feel?</a></nav><!--/polish-v1--></div></main></div><!--layout-->
 <div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
 <script>
 (function () {
@@ -1459,3 +1523,4 @@ working practices, not guarantees of accuracy or independence.</p>
 })();
 </script>
 <nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>
+<!--polish-v1--><script>addEventListener('beforeprint',()=>document.querySelectorAll('details.fold:not([open])').forEach(d=>{d.open=true;d.dataset.p=1}));addEventListener('afterprint',()=>document.querySelectorAll('details[data-p]').forEach(d=>{d.open=false;delete d.dataset.p}));</script><!--/polish-v1-->

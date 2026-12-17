@@ -2,7 +2,58 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The War Baseline: a plain-language guide</title>
+<title>The War Baseline: a plain-language guide</title><!--polish-v1--><link rel="canonical" href="https://updates.tacklebx.com/read/the-war-baseline.html">
+<meta name="citation_title" content="The War Baseline">
+<meta name="citation_author" content="Stam, Allan C.">
+<meta name="citation_date" content="2026/12/04">
+<meta name="citation_technical_report_institution" content="University of Virginia">
+<meta name="citation_pdf_url" content="https://updates.tacklebx.com/read/the-war-baseline-technical.pdf"><style>
+header.hero > .wrap { display: flex; flex-direction: column; }
+header.hero > .wrap > * { order: 1; }
+header.hero .site-back { order: 0; padding-top: 0; margin-bottom: 1.25rem; }
+main.prose > .wrap { padding-block: 1.5rem 4rem; }
+.brief { background: var(--fold); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; padding: 1rem 1.15rem .2rem; margin: 0 0 2.5rem; }
+.brief .label { font: 500 .75rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 .6rem; }
+a.footnote-ref { padding: .2em .3em; margin: -.2em -.15em; }
+section.footnotes li:target { background: var(--fold); outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
+figure figcaption strong:first-child { color: var(--ink); font-weight: 600; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) figure :is(img, svg) { filter: brightness(.92); } }
+:root[data-theme="dark"] figure :is(img, svg) { filter: brightness(.92); }
+a.to-contents { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: 1rem; z-index: 6;
+  font: 500 .75rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; text-decoration: none;
+  color: var(--accent); background: var(--bg); border: 1px solid var(--rule); border-radius: 999px; padding: .7rem .9rem; }
+a.to-contents:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+body:has(.xl-back:not([hidden])) a.to-contents { bottom: 3.6rem; }
+.side-toc { display: none; }
+@media (min-width: 76rem) {
+  .layout { display: grid; grid-template-columns: minmax(15rem, 1fr) minmax(0, 42rem) minmax(1rem, 1fr); column-gap: 3rem; }
+  .layout > main { grid-column: 2; min-width: 0; }
+  .layout > main > .wrap, .layout > main.wrap { max-width: none; padding-inline: 0; }
+  .side-toc { display: block; grid-column: 1; justify-self: end; width: 16rem; position: sticky; top: 1.5rem; align-self: start;
+    max-height: calc(100vh - 3rem); overflow: auto; padding-top: 2rem; font: 500 .9rem/1.35 var(--display); }
+  .side-toc p { font: 500 .72rem/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 .8rem; }
+  .side-toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+  .side-toc a { color: var(--muted); text-decoration: none; }
+  .side-toc a:hover, .side-toc a:focus-visible { color: var(--accent); text-decoration: underline; }
+  .side-toc li.part { margin-top: .8rem; font: 500 .72rem/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+  a.to-contents, html header.hero nav.toc { display: none; }
+}
+nav.prevnext { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 3rem 0 0; border-top: 1px solid var(--rule); padding-top: 1.25rem; font: 600 1rem/1.3 var(--display); }
+nav.prevnext a { color: var(--ink); text-decoration: none; }
+nav.prevnext a:hover, nav.prevnext a:focus-visible { color: var(--accent); }
+nav.prevnext a[rel="next"] { text-align: right; grid-column: 2; }
+nav.prevnext span { display: block; font: 500 .72rem/1.6 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+@media print {
+  @page { margin: 18mm 20mm; }
+  body { font-size: 10.5pt; line-height: 1.45; color: #000; }
+  header.hero { background: none; }
+  h2, h3 { break-after: avoid; } p { orphans: 3; widows: 3; }
+  .side-toc, a.to-contents, nav.prevnext { display: none; }
+  main a { color: inherit; }
+  figure :is(img, svg) { filter: none; }
+}
+html header.hero { background-image: none; border-bottom: 1px solid var(--rule); }
+</style><!--/polish-v1-->
 <meta name="description" content="Paper 6 of a series on superintelligence and conflict, retold in plain language.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -97,12 +148,12 @@ main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block
 @media print { .xl-back { display: none !important; } }
 
 </style>
-<header class="hero"><div class="wrap">
+<!--polish-v1--><a class="to-contents" href="#contents">Contents</a><!--/polish-v1--><header class="hero"><div class="wrap">
   <h1>The War Baseline</h1>
   <p class="subtitle">A plain-language guide to the working paper of the same name (illustrated edition)</p>
   <p class="byline">Allan C. Stam · University of Virginia · Version 2, 4 December 2026</p>
   <p class="getit">Paper 6 of a series on superintelligence and conflict. <a href="https://updates.tacklebx.com/read/the-war-baseline.pdf">This guide as a PDF</a> · <a href="https://updates.tacklebx.com/read/the-war-baseline-technical.pdf">The technical paper</a> · <a href="https://updates.tacklebx.com/read/series-versions.html">Versions</a></p>
-  <nav class="toc" aria-label="Contents"><details><summary>Contents</summary><ol>
+  <nav class="toc" id="contents" aria-label="Contents"><details><summary>Contents</summary><ol>
 <li><a href="#part-1.-i-ask-what-the-study-of-war-suggests-not-what-it-shows-about-a-machine-that-seeks-power">Part 1. I ask what the study of war suggests, not what it shows, about a machine that seeks power</a></li>
 <li><a href="#part-2.-the-theorys-actor-fits-a-machine-only-by-assumption">Part 2. The theory’s actor fits a machine only by assumption</a></li>
 <li><a href="#part-3.-nine-worries-of-ai-researchers-have-counterparts-in-the-study-of-war-some-of-them-loose">Part 3. Nine worries of AI researchers have counterparts in the study of war, some of them loose</a></li>
@@ -118,7 +169,20 @@ main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block
 </ol></details></nav>
   <nav class="site-back" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>
 </div></header>
-<main class="prose"><div class="wrap">
+<div class="layout"><aside class="side-toc" aria-label="Contents, side column"><p>Contents</p><ol>
+<li><a href="#part-1.-i-ask-what-the-study-of-war-suggests-not-what-it-shows-about-a-machine-that-seeks-power">Part 1. I ask what the study of war suggests, not what it shows, about a machine that seeks power</a></li>
+<li><a href="#part-2.-the-theorys-actor-fits-a-machine-only-by-assumption">Part 2. The theory’s actor fits a machine only by assumption</a></li>
+<li><a href="#part-3.-nine-worries-of-ai-researchers-have-counterparts-in-the-study-of-war-some-of-them-loose">Part 3. Nine worries of AI researchers have counterparts in the study of war, some of them loose</a></li>
+<li><a href="#part-4.-the-machines-arrival-can-make-promises-hard-to-believe">Part 4. The machine’s arrival can make promises hard to believe</a></li>
+<li><a href="#part-5.-can-a-rising-machine-that-maximizes-power-be-kept-content">Part 5. Can a rising machine that maximizes power be kept content?</a></li>
+<li><a href="#part-6.-in-smiths-and-my-lump-sum-models-deals-paid-in-stakes-that-build-power-do-not-hold-while-fearons-thin-slices-can-dispossess">Part 6. In Smith’s and my lump-sum models, deals paid in stakes that build power do not hold, while Fearon’s thin slices can dispossess</a></li>
+<li><a href="#part-7.-in-a-race-rival-theories-and-self-selection-can-feed-optimism">Part 7. In a race, rival theories and self-selection can feed optimism</a></li>
+<li><a href="#part-8.-no-one-stands-above-a-dominant-machine-and-more-players-change-the-problem">Part 8. No one stands above a dominant machine, and more players change the problem</a></li>
+<li><a href="#part-9.-the-ledger-six-conditional-entries-and-which-of-them-rest-on-the-power-assumption">Part 9. The ledger: six conditional entries, and which of them rest on the power assumption</a></li>
+<li><a href="#part-10.-what-i-do-not-claim-and-what-would-change-the-answer">Part 10. What I do not claim, and what would change the answer</a></li>
+<li><a href="#part-11.-what-to-take-away">Part 11. What to take away</a></li>
+<li><a href="#where-to-read-more">Where to read more</a></li>
+</ol></aside><main class="prose"><div class="wrap">
 <p><strong>In brief</strong></p>
 <p>I ask what the study of war suggests if a superintelligent machine
 acts as one, reasons well, and seeks as much power and as long a
@@ -1969,7 +2033,7 @@ working practices, not guarantees of accuracy or independence.</p>
 <li><em>Changing the Ends</em>: <a href="changing-the-ends.html#xl-1">Part 1. What changes when only the machine's wants change?</a>; <a href="changing-the-ends.html#xl-4">Part 2. What does the series already establish about the baseline machine?</a> (on <a href="#the-four-conditions">The four conditions</a>); <a href="changing-the-ends.html#xl-10">Part 3. Changing the machine's wants moves some verdicts and leaves others standing</a>; <a href="changing-the-ends.html#xl-13">Part 4. A machine that valued knowledge might keep us alive and watched, for a time</a>; <a href="changing-the-ends.html#xl-16">Part 5. Being useful to the machine protects humans less than it seems</a> (on <a href="#part-4.-the-machines-arrival-can-make-promises-hard-to-believe">Part 4. The machine’s arrival can make promises hard to believe</a>); <a href="changing-the-ends.html#xl-19">Part 7. How several changes combine: willingness, opportunity and alternative routes</a>; <a href="changing-the-ends.html#xl-20">Part 8. Shareable wants, recognition and freedom help together only if one untested premise holds</a> (on <a href="#part-6.-in-smiths-and-my-lump-sum-models-deals-paid-in-stakes-that-build-power-do-not-hold-while-fearons-thin-slices-can-dispossess">Part 6. In Smith’s and my lump-sum models, deals paid in stakes that build power do not hold, while Fearon’s thin slices can dispossess</a>); <a href="changing-the-ends.html#xl-24">Part 9. Neither a united humanity nor many machines is plainly safe</a> (on <a href="#the-arrival-raises-three-separate-promise-problems">The arrival raises three separate promise problems</a>); <a href="changing-the-ends.html#xl-36">Where to read more</a></li>
 <li><em>Limits, and an Answer</em>: <a href="limits-and-an-answer.html#xl-2">Part 2. The starting point: in the war models, a big, fast jump in power can make promises unbelievable</a>; <a href="limits-and-an-answer.html#xl-13">Part 3. What the rest of the series finds, and where each paper says it stops</a>; <a href="limits-and-an-answer.html#xl-24">Part 5. The measures carry no defensible risk number</a> (on <a href="#the-named-conditions-for-war-are-far-more-common-than-war">The named conditions for war are far more common than war</a>); <a href="limits-and-an-answer.html#xl-28">Part 8. What the war models and great minds suggest</a> (on <a href="#part-4.-the-machines-arrival-can-make-promises-hard-to-believe">Part 4. The machine’s arrival can make promises hard to believe</a>); <a href="limits-and-an-answer.html#xl-33">Part 9. Some policies need not wait for a risk number, but only if an unproved condition holds for every belief</a> (on <a href="#transparency-can-calm-a-race-or-inflame-it">Transparency can calm a race or inflame it</a>); <a href="limits-and-an-answer.html#xl-39">Part 10. The series proposes many conditional measures and ranks none across the series</a> (on <a href="#there-are-two-ways-out-and-both-are-closed-by-assumption-for-a-power-maximizer">There are two ways out, and both are closed by assumption for a power maximizer</a>); <a href="limits-and-an-answer.html#xl-49">Part 12. Where the argument is thin, and what would change it</a>; <a href="limits-and-an-answer.html#xl-66">Where to read more</a></li>
 <li><em>Reading Your Own Defeats</em>: <a href="reading-your-own-defeats.html#xl-4">Part 2. The model is a war along a line of forts, and only the humans' reading changes</a> (on <a href="#part-4.-the-machines-arrival-can-make-promises-hard-to-believe">Part 4. The machine’s arrival can make promises hard to believe</a>); <a href="reading-your-own-defeats.html#xl-10">Where to read more</a></li></ul></section>
-</div></main>
+<!--polish-v1--><nav class="prevnext" aria-label="The series"><a rel="prev" href="could-it-feel.html"><span>← Paper 5</span>Could It Feel?</a><a rel="next" href="disagreement-without-hidden-information.html"><span>Paper 7 →</span>Disagreement Without Hidden Information</a></nav><!--/polish-v1--></div></main></div><!--layout-->
 <div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
 <script>
 (function () {
@@ -1992,3 +2056,4 @@ working practices, not guarantees of accuracy or independence.</p>
 })();
 </script>
 <nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>
+<!--polish-v1--><script>addEventListener('beforeprint',()=>document.querySelectorAll('details.fold:not([open])').forEach(d=>{d.open=true;d.dataset.p=1}));addEventListener('afterprint',()=>document.querySelectorAll('details[data-p]').forEach(d=>{d.open=false;delete d.dataset.p}));</script><!--/polish-v1-->
