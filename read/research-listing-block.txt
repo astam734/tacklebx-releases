@@ -70,14 +70,14 @@ background:var(--panel); border-radius:6px; font-size:.92rem; color:var(--muted)
 <p class="sub"><em>A plain guide to speed, secrecy and risk as AI learns to break code (illustrated edition)</em></p>
 <p class="meta">Version 17 · 17 December 2026</p>
 <p>The plain-language companion to the working paper of the same name. Where the paper is unsure, so is this guide.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/running-through-the-rain.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/running-through-the-rain.pdf">Guide PDF</a><span class="size">2 MB</span></li><li><a href="https://updates.tacklebx.com/read/running-through-the-rain-technical.pdf">Technical PDF</a><span class="size">5 MB</span></li><li><a href="https://updates.tacklebx.com/read/running-through-the-rain-replication.zip">Replication files</a><span class="size">ZIP · 0.9 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/running-through-the-rain.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/running-through-the-rain.pdf">Guide PDF</a><span class="size">2 MB</span></li><li><a href="https://updates.tacklebx.com/read/running-through-the-rain-technical.pdf">Technical PDF</a><span class="size">160 pp · 4.8 MB</span></li><li><a href="https://updates.tacklebx.com/read/running-through-the-rain-replication.zip">Replication files</a><span class="size">ZIP · 0.9 MB</span></li></ul>
 </article>
 <article class="item" id="p2">
 <p class="num">Paper 2</p>
 <h3><a href="https://updates.tacklebx.com/read/running-toward-the-clinic.html">Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition</a></h3>
 <p class="sub"><em>Two editions: the technical paper, and a plain-language guide with figures. Version 2, 27 November 2026.</em></p>
 <p>The successor to <em>Running Through the Rain</em>. The same capability that may speed new medicines may also make biological misuse easier, and attacks on hospitals already raise in-hospital deaths. The paper counts all of these in one unit, years of healthy life, each counted once, and asks which conclusions survive three modelling choices that no source settles. Some do. Most do not, and the paper says which quantity decides each one.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic.pdf">Guide PDF</a><span class="size">60 pp · 2.4 MB</span></li><li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic-technical.pdf">Technical PDF</a><span class="size">113 pp · 3.0 MB</span></li><li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic-replication.zip">Replication files</a><span class="size">ZIP · 0.1 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic.pdf">Guide PDF</a><span class="size">60 pp · 2.4 MB</span></li><li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic-technical.pdf">Technical PDF</a><span class="size">132 pp · 3.4 MB</span></li><li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic-replication.zip">Replication files</a><span class="size">ZIP · 0.1 MB</span></li></ul>
 </article>
 <h2 id="r-book">The book</h2>
 <article class="item" id="book">
@@ -96,112 +96,112 @@ background:var(--panel); border-radius:6px; font-size:.92rem; color:var(--muted)
 <h3><a href="https://updates.tacklebx.com/read/series-introduction.html">Introduction to the series</a></h3>
 <p class="meta">Version 4 · 15 December 2026</p>
 <p>A worried student asked whether AI will eliminate humanity. The series does not answer her with a measured or pooled risk number: there are no comparable past events to count, and the published figures are beliefs about different questions over different spans of time. It builds models of how the transition could go badly and how it could go better, and asks which mechanisms could make the better paths likelier. This introduction says what each of the seventeen papers asks, what footing its main claims have, and the cautions that govern all of them.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/series-introduction.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/series-introduction.pdf">Guide PDF</a><span class="size">22 pp · 1.2 MB</span></li><li><a href="https://updates.tacklebx.com/read/series-introduction-technical.pdf">Technical PDF</a><span class="size">15 pp · 0.2 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/series-introduction.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/series-introduction.pdf">Guide PDF</a><span class="size">22 pp · 1.2 MB</span></li><li><a href="https://updates.tacklebx.com/read/series-introduction-technical.pdf">Technical PDF</a><span class="size">17 pp · 0.2 MB</span></li></ul>
 </article>
 <article class="item" id="p3">
 <p class="num">Paper 3</p>
 <h3><a href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends.html">Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants</a></h3>
 <p class="meta">Version 2 · 4 December 2026</p>
 <p>Nobody can yet read what an AI system wants. This paper sorts out the measures that can begin anyway, because they look at outputs, records, hardware and people, and says where each one fails. Nobody has measured what any of them costs or achieves.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends.pdf">Guide PDF</a><span class="size">33 pp · 2.2 MB</span></li><li><a href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends-technical.pdf">Technical PDF</a><span class="size">35 pp · 1.5 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends.pdf">Guide PDF</a><span class="size">33 pp · 2.2 MB</span></li><li><a href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends-technical.pdf">Technical PDF</a><span class="size">41 pp · 1.6 MB</span></li></ul>
 </article>
 <article class="item" id="p4">
 <p class="num">Paper 4</p>
 <h3><a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.html">When Is a Machine an Actor?</a></h3>
 <p class="meta">Version 4 · 4 December 2026</p>
 <p>War-bargaining models start from an actor with coherent ends. This paper asks when a machine counts as one. In its model, a machine can pass a test of coherent ends without anyone first settling whether it is conscious, and that holds because of how the test is defined, not because of anything discovered about machines. Working software need not pass the test. Under stated conditions, selection favours coherent choice only on the situations it scores. Whether a machine can feel, and whether its ends are truly its own, stay open.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.pdf">Guide PDF</a><span class="size">27 pp · 1.4 MB</span></li><li><a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor-technical.pdf">Technical PDF</a><span class="size">44 pp · 0.6 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.pdf">Guide PDF</a><span class="size">27 pp · 1.4 MB</span></li><li><a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor-technical.pdf">Technical PDF</a><span class="size">51 pp · 0.7 MB</span></li></ul>
 </article>
 <article class="item" id="p5">
 <p class="num">Paper 5</p>
 <h3><a href="https://updates.tacklebx.com/read/could-it-feel.html">Could It Feel?</a></h3>
 <p class="meta">Version 5 · 15 December 2026</p>
 <p>Could selection among AI systems produce machines that are conscious, or that can suffer? The paper does not answer yes or no. It treats which theory of consciousness is right as unknown, sets seventeen theories side by side, and asks what selection would favour under each. In its model, consciousness adds nothing to fitness below a threshold, so nothing pulls a lineage toward it there, and what machines say about themselves leaves the question where it started under stated conditions. Four of the seventeen theory rows are provisional until one source has been read in full.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/could-it-feel.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/could-it-feel.pdf">Guide PDF</a><span class="size">41 pp · 1.7 MB</span></li><li><a href="https://updates.tacklebx.com/read/could-it-feel-technical.pdf">Technical PDF</a><span class="size">73 pp · 1.2 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/could-it-feel.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/could-it-feel.pdf">Guide PDF</a><span class="size">41 pp · 1.7 MB</span></li><li><a href="https://updates.tacklebx.com/read/could-it-feel-technical.pdf">Technical PDF</a><span class="size">87 pp · 1.4 MB</span></li></ul>
 </article>
 <article class="item" id="p6">
 <p class="num">Paper 6</p>
 <h3><a href="https://updates.tacklebx.com/read/the-war-baseline.html">The War Baseline</a></h3>
 <p class="meta">Version 2 · 4 December 2026</p>
 <p>What does the study of war suggest if a superintelligent machine acts as one, reasons well, and seeks as much power and as long a survival as it can? Under four stated assumptions, the answer is bleak. Some of the conclusions depend on the machine wanting power and others hold beyond power seeking. The paper attaches no probability to war or catastrophe.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/the-war-baseline.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/the-war-baseline.pdf">Guide PDF</a><span class="size">39 pp · 1.8 MB</span></li><li><a href="https://updates.tacklebx.com/read/the-war-baseline-technical.pdf">Technical PDF</a><span class="size">64 pp · 1.5 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/the-war-baseline.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/the-war-baseline.pdf">Guide PDF</a><span class="size">39 pp · 1.8 MB</span></li><li><a href="https://updates.tacklebx.com/read/the-war-baseline-technical.pdf">Technical PDF</a><span class="size">72 pp · 1.6 MB</span></li></ul>
 </article>
 <article class="item" id="p7">
 <p class="num">Paper 7</p>
 <h3><a href="https://updates.tacklebx.com/read/disagreement-without-hidden-information.html">Disagreement Without Hidden Information</a></h3>
 <p class="meta">Version 4 · 15 December 2026</p>
 <p>Can two sides that hide nothing, and know each other's beliefs, still disagree and fight? If both start from shared beliefs and reason fully, they cannot disagree. If their starting beliefs differ, open sides can still fight. Under stated, unmeasured conditions the leftover risk moves from secrets to open disagreement. Whether total risk is larger is left undetermined.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/disagreement-without-hidden-information.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/disagreement-without-hidden-information.pdf">Guide PDF</a><span class="size">43 pp · 1.9 MB</span></li><li><a href="https://updates.tacklebx.com/read/disagreement-without-hidden-information-technical.pdf">Technical PDF</a><span class="size">49 pp · 0.8 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/disagreement-without-hidden-information.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/disagreement-without-hidden-information.pdf">Guide PDF</a><span class="size">43 pp · 1.9 MB</span></li><li><a href="https://updates.tacklebx.com/read/disagreement-without-hidden-information-technical.pdf">Technical PDF</a><span class="size">57 pp · 0.8 MB</span></li></ul>
 </article>
 <article class="item" id="p8">
 <p class="num">Paper 8</p>
 <h3><a href="https://updates.tacklebx.com/read/fighting-for-free.html">Fighting for Free</a></h3>
 <p class="meta">Version 3 · 7 December 2026</p>
 <p>In a 2004 war model by Alastair Smith and Allan Stam, two sides who disagree learn from each battle. This paper shows that the model's rule for accepting offers fails in its own example, then gives each side its own cost per battle, so that one side, the machine, can fight for free. Settlement still comes by a finite deadline, unless the war is decided first, whenever the humans pay anything per battle. Specific settlement chances and shares are computed only for one baseline and variations on it.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/fighting-for-free.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/fighting-for-free.pdf">Guide PDF</a><span class="size">36 pp · 1.7 MB</span></li><li><a href="https://updates.tacklebx.com/read/fighting-for-free-technical.pdf">Technical PDF</a><span class="size">77 pp · 3.4 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/fighting-for-free.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/fighting-for-free.pdf">Guide PDF</a><span class="size">36 pp · 1.7 MB</span></li><li><a href="https://updates.tacklebx.com/read/fighting-for-free-technical.pdf">Technical PDF</a><span class="size">91 pp · 3.4 MB</span></li></ul>
 </article>
 <article class="item" id="p17">
 <p class="num">Paper 17</p>
 <h3><a href="https://updates.tacklebx.com/read/reading-your-own-defeats.html">Reading Your Own Defeats</a></h3>
 <p class="meta">Version 3 · 6 December 2026</p>
 <p>The mathematical models of war in this series treat the chance of winning a battle as a fixed fact that both sides learn as they fight. The statistician Leonard Savage held instead that odds belong to each person. This paper keeps his ideal reasoner for the machine, but lets the human staff undercount all battles equally, count its defeats for less than its victories, or both. In the model, when both sides read the record of battles correctly, the war is short and never ends in humanity's outright defeat. When the humans misread in both ways at sizes borrowed from one laboratory study, with the two sides taking turns to make offers and paying the same to fight, the computed war is longer and humanity is defeated outright between 3 and 85 percent of the time. These are computed results from one model setup, and they are not forecasts.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/reading-your-own-defeats.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/reading-your-own-defeats.pdf">Guide PDF</a><span class="size">23 pp · 2.5 MB</span></li><li><a href="https://updates.tacklebx.com/read/reading-your-own-defeats-technical.pdf">Technical PDF</a><span class="size">94 pp · 5.2 MB</span></li><li><a href="https://updates.tacklebx.com/read/reading-your-own-defeats-replication.zip">Replication files</a><span class="size">ZIP · 3.4 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/reading-your-own-defeats.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/reading-your-own-defeats.pdf">Guide PDF</a><span class="size">23 pp · 2.5 MB</span></li><li><a href="https://updates.tacklebx.com/read/reading-your-own-defeats-technical.pdf">Technical PDF</a><span class="size">117 pp · 5.3 MB</span></li><li><a href="https://updates.tacklebx.com/read/reading-your-own-defeats-replication.zip">Replication files</a><span class="size">ZIP · 3.4 MB</span></li></ul>
 </article>
 <article class="item" id="p9">
 <p class="num">Paper 9</p>
 <h3><a href="https://updates.tacklebx.com/read/takeoff-and-emergence.html">Takeoff and Emergence</a></h3>
 <p class="meta">Version 1 · 27 November 2026</p>
 <p>Many writers expect the first AI project that starts improving itself to end up as the only superintelligence. This paper asks when more than one can emerge and stay relevant. In a model of steady growth, a head start is decisive only if the lag between two projects spans enough doublings of capability. None of the quantities has been measured.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/takeoff-and-emergence.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/takeoff-and-emergence.pdf">Guide PDF</a><span class="size">30 pp · 1.6 MB</span></li><li><a href="https://updates.tacklebx.com/read/takeoff-and-emergence-technical.pdf">Technical PDF</a><span class="size">43 pp · 0.7 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/takeoff-and-emergence.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/takeoff-and-emergence.pdf">Guide PDF</a><span class="size">30 pp · 1.6 MB</span></li><li><a href="https://updates.tacklebx.com/read/takeoff-and-emergence-technical.pdf">Technical PDF</a><span class="size">52 pp · 0.7 MB</span></li></ul>
 </article>
 <article class="item" id="p10">
 <p class="num">Paper 10</p>
 <h3><a href="https://updates.tacklebx.com/read/many-machines.html">Many Machines</a></h3>
 <p class="meta">Version 4 · 7 December 2026</p>
 <p>Would several superintelligent machines protect humans, exploit them, or eliminate them? In the paper's models each outcome can happen, and the number of machines alone never decides which. These are bounds on what is safe, not predictions, and no quantity in them has been measured for any real machine.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/many-machines.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/many-machines.pdf">Guide PDF</a><span class="size">43 pp · 2.3 MB</span></li><li><a href="https://updates.tacklebx.com/read/many-machines-technical.pdf">Technical PDF</a><span class="size">72 pp · 1.1 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/many-machines.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/many-machines.pdf">Guide PDF</a><span class="size">43 pp · 2.3 MB</span></li><li><a href="https://updates.tacklebx.com/read/many-machines-technical.pdf">Technical PDF</a><span class="size">84 pp · 1.2 MB</span></li></ul>
 </article>
 <article class="item" id="p11">
 <p class="num">Paper 11</p>
 <h3><a href="https://updates.tacklebx.com/read/satiation-is-not-enough.html">Satiation Is Not Enough</a></h3>
 <p class="meta">Version 2 · 4 December 2026</p>
 <p>One hope about superintelligent AI is that a machine built to want only so much would stop expanding once it had enough. In a model of conflict over a chain of gains, wanting only so much is not enough when humanity cannot promise never to switch the machine off or build a rival, because each further gain can still make the machine safer. The paper states the further conditions under which wanting only so much does suffice.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/satiation-is-not-enough.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/satiation-is-not-enough.pdf">Guide PDF</a><span class="size">30 pp · 1.6 MB</span></li><li><a href="https://updates.tacklebx.com/read/satiation-is-not-enough-technical.pdf">Technical PDF</a><span class="size">54 pp · 0.8 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/satiation-is-not-enough.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/satiation-is-not-enough.pdf">Guide PDF</a><span class="size">30 pp · 1.6 MB</span></li><li><a href="https://updates.tacklebx.com/read/satiation-is-not-enough-technical.pdf">Technical PDF</a><span class="size">64 pp · 0.9 MB</span></li></ul>
 </article>
 <article class="item" id="p12">
 <p class="num">Paper 12</p>
 <h3><a href="https://updates.tacklebx.com/read/ends-rank-and-conflict.html">Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict</a></h3>
 <p class="meta">Version 3 · 15 December 2026</p>
 <p>Most bargaining models of war give every side the same want: more power, or a longer life. This paper proposes eight dimensions of what an actor wants, and an untested conjecture that the kind of want may shape the kind of violence: conquest, genocide or expulsion, dispossession, or a deal. The studies of states reviewed link the pursuit of status to conflict, but they do not show why.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/ends-rank-and-conflict.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/ends-rank-and-conflict.pdf">Guide PDF</a><span class="size">42 pp · 2.2 MB</span></li><li><a href="https://updates.tacklebx.com/read/ends-rank-and-conflict-technical.pdf">Technical PDF</a><span class="size">50 pp · 0.8 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/ends-rank-and-conflict.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/ends-rank-and-conflict.pdf">Guide PDF</a><span class="size">42 pp · 2.2 MB</span></li><li><a href="https://updates.tacklebx.com/read/ends-rank-and-conflict-technical.pdf">Technical PDF</a><span class="size">59 pp · 0.9 MB</span></li></ul>
 </article>
 <article class="item" id="p13">
 <p class="num">Paper 13</p>
 <h3><a href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose.html">A Test the Conjecture Could Lose</a></h3>
 <p class="meta">Version 5 · 15 December 2026</p>
 <p>The series proposes that the kind of thing a mind wants shapes the kind of conflict it gets into. This paper is a plan for testing that idea, not a finding: on historical state leaders, and on small AI agents trained in simulated games. No data have been collected and nothing has been run. Each of its six hypotheses can lose under rules fixed in advance, and on the archive counts expected the main historical test can lose but cannot be supported. Its practical conclusion is to fund a feasibility stage first.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose.pdf">Guide PDF</a><span class="size">44 pp · 2.7 MB</span></li><li><a href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose-technical.pdf">Technical PDF</a><span class="size">120 pp · 2.4 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose.pdf">Guide PDF</a><span class="size">44 pp · 2.7 MB</span></li><li><a href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose-technical.pdf">Technical PDF</a><span class="size">146 pp · 2.6 MB</span></li></ul>
 </article>
 <article class="item" id="p14">
 <p class="num">Paper 14</p>
 <h3><a href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html">Measures That Depend on Ends</a></h3>
 <p class="meta">Version 3 · 15 December 2026</p>
 <p>Every lever people hold over an advanced AI works only before it dominates, and most work only while it still needs human-run power, chips and labor. Whether wants that can be fully met can be trained into a machine at all is an unproved conjecture. Shared causes, among them deception and theft of the model, can defeat several protections at once, so multiplying their separate chances of failure overstates safety. The paper's untested judgment is that states and labs should combine protections across kinds of failure before dominance.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.pdf">Guide PDF</a><span class="size">49 pp · 2.5 MB</span></li><li><a href="https://updates.tacklebx.com/read/measures-that-depend-on-ends-technical.pdf">Technical PDF</a><span class="size">68 pp · 1.4 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.pdf">Guide PDF</a><span class="size">49 pp · 2.5 MB</span></li><li><a href="https://updates.tacklebx.com/read/measures-that-depend-on-ends-technical.pdf">Technical PDF</a><span class="size">79 pp · 1.5 MB</span></li></ul>
 </article>
 <article class="item" id="p15">
 <p class="num">Paper 15</p>
 <h3><a href="https://updates.tacklebx.com/read/changing-the-ends.html">Changing the Ends</a></h3>
 <p class="meta">Version 4 · 15 December 2026</p>
 <p>Take a superintelligent machine that acts as one rational mind, and change only what it wants. The raw costs of fighting stay the same by definition. In a simple model of when the machine stops expanding, a change of wants can make stopping its best choice only by lowering what more resources, or a higher place relative to others, are worth to it. Under stated assumptions, a machine that values knowledge has reason to keep humans alive and watched for a time, which promises neither freedom nor forever.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/changing-the-ends.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/changing-the-ends.pdf">Guide PDF</a><span class="size">43 pp · 2.8 MB</span></li><li><a href="https://updates.tacklebx.com/read/changing-the-ends-technical.pdf">Technical PDF</a><span class="size">42 pp · 1.3 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/changing-the-ends.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/changing-the-ends.pdf">Guide PDF</a><span class="size">43 pp · 2.8 MB</span></li><li><a href="https://updates.tacklebx.com/read/changing-the-ends-technical.pdf">Technical PDF</a><span class="size">43 pp · 1.2 MB</span></li></ul>
 </article>
 <article class="item" id="p16">
 <p class="num">Paper 16</p>
 <h3><a href="https://updates.tacklebx.com/read/limits-and-an-answer.html">Limits, and an Answer</a></h3>
 <p class="meta">Version 4 · 15 December 2026</p>
 <p>The closing paper turns the series on itself. Its evidence is thinnest in three places: what a superintelligent machine would want and keep wanting as it changes itself, how much any proposed measure lowers the risk, and what happens once a machine can beat every human check. What survives is conditional. The paper reports each earlier paper's findings and limits, gathers every measure the series proposes or weighs with what each rests on, and gives the author's own answer as counsel, not as a finding.</p>
-<ul class="get"><li><a href="https://updates.tacklebx.com/read/limits-and-an-answer.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/limits-and-an-answer.pdf">Guide PDF</a><span class="size">46 pp · 1.9 MB</span></li><li><a href="https://updates.tacklebx.com/read/limits-and-an-answer-technical.pdf">Technical PDF</a><span class="size">51 pp · 0.8 MB</span></li></ul>
+<ul class="get"><li><a href="https://updates.tacklebx.com/read/limits-and-an-answer.html">Read online</a></li><li><a href="https://updates.tacklebx.com/read/limits-and-an-answer.pdf">Guide PDF</a><span class="size">46 pp · 1.9 MB</span></li><li><a href="https://updates.tacklebx.com/read/limits-and-an-answer-technical.pdf">Technical PDF</a><span class="size">62 pp · 0.9 MB</span></li></ul>
 </article>
 <h2 id="r-drafts">Earlier unpublished drafts</h2>
 <p class="sub" style="margin-top:0"><em>Working drafts from 1998 to 2003 that the current papers on war and AI cite</em></p>
