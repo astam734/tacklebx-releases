@@ -61,6 +61,18 @@
 #tbx-research details.arch p{margin:.4rem 0 0}
 #tbx-research .foot{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--rule);color:var(--muted);font-size:.92rem}
 #tbx-research .vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.fe-block:has(#tbx-research){grid-column:2/-2 !important}
+#tbx-research .areas{margin-top:2rem}
+#tbx-research .areas h2{margin-bottom:1rem}
+#tbx-research .areagrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:1rem}
+#tbx-research .areagrid li{display:flex}
+#tbx-research a.area{display:flex;flex-direction:column;gap:.45rem;width:100%;padding:1rem 1.1rem;background:var(--tint);border-top:3px solid var(--deep);color:var(--ink);text-decoration:none}
+#tbx-research a.area strong{font:400 1.3rem/1.2 var(--display)}
+#tbx-research a.area .label{margin:0}
+#tbx-research a.area .what{font-size:.95rem;line-height:1.5}
+#tbx-research a.area .go{margin-top:auto;padding-top:.3rem;font-weight:600;font-size:.95rem;color:var(--accent)}
+#tbx-research a.area:hover{border-top-color:var(--accent);background:#e3ecf5}
+#tbx-research a.area:hover .go{text-decoration:underline}
 @container (min-width:40rem){#tbx-research .index{columns:2}}
 @container (min-width:48rem){#tbx-research .work{grid-template-columns:minmax(0,1fr) 15.5rem}#tbx-research .get{flex-direction:column;flex-wrap:nowrap}}
 @container (min-width:62rem){#tbx-research .index{columns:3}}
@@ -70,8 +82,18 @@
 <p class="label">Research · Allan C. Stam · University of Virginia</p>
 <h1>What the study of war can tell us about the AI transition</h1>
 <p class="lede">A book and an eighteen-paper series apply models of war and conflict to the transition to advanced AI, asking how it could go badly, how it could go better, and which mechanisms could make the better paths likelier. Each work comes in a technical edition and a plain-language guide that retells it for readers without a background in political science or computer security.</p>
-<nav class="jump" aria-label="On this page"><a href="#r-featured">Featured</a><a href="#r-read">How to read</a><a href="#r-about">About</a><a href="#r-earlier">Previous work</a><a href="#r-drafts">Unpublished drafts</a><a href="#r-series">All papers</a><a href="#r-book">Start here</a><a href="#r-first">Speed and risk</a><a href="#r-war">War and bargaining</a><a href="#r-ends">Minds and ends</a><a href="#r-govern">Governing</a><a href="https://updates.tacklebx.com/read/series-versions.html">Versions page</a></nav>
+<nav class="jump" aria-label="On this page"><a href="#r-areas">Focus areas</a><a href="#r-featured">Featured</a><a href="#r-read">How to read</a><a href="#r-about">About</a><a href="#r-earlier">Previous work</a><a href="#r-drafts">Unpublished drafts</a><a href="#r-series">All papers</a><a href="#r-book">Start here</a><a href="#r-first">Speed and risk</a><a href="#r-war">War and bargaining</a><a href="#r-ends">Minds and ends</a><a href="#r-govern">Governing</a><a href="https://updates.tacklebx.com/read/series-versions.html">Versions page</a></nav>
 </header>
+<section class="areas" id="r-areas" aria-labelledby="r-areas-h">
+<h2 id="r-areas-h">Five focus areas</h2>
+<ol class="areagrid">
+<li><a class="area" href="#r-book"><span class="label">Focus area 1</span><strong>Start here: the book, the introduction and the answer</strong><span class="what">The book sets out the argument the series grew from. The introduction says what each paper asks and what footing its claims have, and the closing paper turns the series on itself and gives the author’s answer as counsel, not as a finding.</span><span class="go">The book, the Introduction and Paper 16 →</span></a></li>
+<li><a class="area" href="#r-first"><span class="label">Focus area 2</span><strong>Speed, arrival and risk</strong><span class="what">When going faster through the AI transition helps and when it adds risk, in cyber security and in health, and when more than one superintelligence can emerge.</span><span class="go">Papers 1, 2 and 9 →</span></a></li>
+<li><a class="area" href="#r-war"><span class="label">Focus area 3</span><strong>War and bargaining with a superintelligent machine</strong><span class="what">Models of war built for states, applied by analogy to a machine and humanity: what they suggest under stated assumptions, and how disagreement, costs, many machines, capped wants and misreading change the picture. Every model’s premises are a baseline, not a forecast.</span><span class="go">Papers 6, 7, 8, 10, 11 and 17 →</span></a></li>
+<li><a class="area" href="#r-ends"><span class="label">Focus area 4</span><strong>Minds and their ends</strong><span class="what">When a machine counts as an actor, whether it could feel, and whether what a mind wants shapes the conflict it enters: a vocabulary, an untested conjecture, a plan to test it that has not been run, and a model of changing what a machine wants.</span><span class="go">Papers 4, 5, 12, 13 and 15 →</span></a></li>
+<li><a class="area" href="#r-govern"><span class="label">Focus area 5</span><strong>Governing the transition</strong><span class="what">Measures people can take before anyone can read what an AI wants, and measures that depend on what it wants. Nobody has measured what they cost or achieve, and the series ranks none.</span><span class="go">Papers 3 and 14 →</span></a></li>
+</ol>
+</section>
 <section class="sec" id="r-featured">
 <h2>Featured</h2>
 <div class="cards">
