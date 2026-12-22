@@ -210,7 +210,7 @@
 <div>
 <ul class="get">
 <li><a href="https://updates.tacklebx.com/read/superintelligent-desires.html">Read online<span class="vh">, the book</span></a></li>
-<li><a href="https://updates.tacklebx.com/read/superintelligent-desires.pdf">Plain-language PDF<span class="vh">, the book</span></a><span class="size">339 pp · 6.6 MB</span></li>
+<li><a href="https://updates.tacklebx.com/read/superintelligent-desires.pdf">Plain-language PDF<span class="vh">, the book</span></a><span class="size">347 pp · 6.7 MB</span></li>
 <li><a href="https://updates.tacklebx.com/read/superintelligent-desires-technical.pdf">Technical book PDF</a><span class="size">252 pp · 7.4 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of the book</span></summary>
@@ -232,7 +232,7 @@
 <div>
 <ul class="get">
 <li><a href="https://updates.tacklebx.com/read/series-introduction.html">Read online<span class="vh">, Introduction</span></a></li>
-<li><a href="https://updates.tacklebx.com/read/series-introduction.pdf">Guide PDF<span class="vh">, Introduction</span></a><span class="size">22 pp · 1.2 MB</span></li>
+<li><a href="https://updates.tacklebx.com/read/series-introduction.pdf">Guide PDF<span class="vh">, Introduction</span></a><span class="size">22 pp · 1.3 MB</span></li>
 <li><a href="https://updates.tacklebx.com/read/series-introduction-technical.pdf">Technical PDF<span class="vh">, Introduction</span></a><span class="size">17 pp · 0.2 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of the Introduction</span></summary>
@@ -254,7 +254,7 @@
 <div>
 <ul class="get">
 <li><a href="https://updates.tacklebx.com/read/limits-and-an-answer.html">Read online<span class="vh">, Paper 16</span></a></li>
-<li><a href="https://updates.tacklebx.com/read/limits-and-an-answer.pdf">Guide PDF<span class="vh">, Paper 16</span></a><span class="size">47 pp · 2.0 MB</span></li>
+<li><a href="https://updates.tacklebx.com/read/limits-and-an-answer.pdf">Guide PDF<span class="vh">, Paper 16</span></a><span class="size">50 pp · 2.0 MB</span></li>
 <li><a href="https://updates.tacklebx.com/read/limits-and-an-answer-technical.pdf">Technical PDF<span class="vh">, Paper 16</span></a><span class="size">62 pp · 0.9 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 16</span></summary>
@@ -304,7 +304,7 @@
 <div>
 <ul class="get">
 <li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic.html">Read online<span class="vh">, Paper 2</span></a></li>
-<li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic.pdf">Guide PDF<span class="vh">, Paper 2</span></a><span class="size">61 pp · 2.6 MB</span></li>
+<li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic.pdf">Guide PDF<span class="vh">, Paper 2</span></a><span class="size">63 pp · 2.6 MB</span></li>
 <li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic-technical.pdf">Technical PDF<span class="vh">, Paper 2</span></a><span class="size">132 pp · 3.4 MB</span></li>
 <li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic-replication.zip">Replication files<span class="vh">, Paper 2</span></a><span class="size">ZIP · 0.1 MB</span></li>
 </ul>
@@ -357,7 +357,7 @@
 </article>
 <article class="work" id="p7">
 <div>
-<p class="label">Paper 7 · Version 4 · 15 December 2026</p>
+<p class="label">Paper 7 · Version 5 · 22 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/disagreement-without-hidden-information.html">Disagreement Without Hidden Information</a></h3>
 <p>Can two sides that hide nothing, and know what each other believes, still go to war? They can, the paper argues, if they start from different beliefs. Rival labs or states could then see the same public news, read it differently, and both grow more confident. One way out is a deal that pays out according to what later happens, which each side can sign expecting to be proved right. But such deals work only among humans, before a machine dominates, because no one can enforce a deal on a dominant machine. Whether different starting beliefs raise total risk stays open. The claims that open disagreement causes war or inflames AI races rest on unmeasured premises: that each side rates its chances above the other’s rating, and that optimists are the ones who race.</p>
 </div>
@@ -372,6 +372,7 @@
 <li>Version 1: <a href="https://updates.tacklebx.com/read/archive/disagreement-without-hidden-information-v1.html">Online<span class="vh">, Paper 7 version 1</span></a> · <a href="https://updates.tacklebx.com/read/archive/disagreement-without-hidden-information-v1.pdf">Guide PDF<span class="vh">, Paper 7 version 1</span></a> · <a href="https://updates.tacklebx.com/read/archive/disagreement-without-hidden-information-technical-v1.pdf">Technical PDF<span class="vh">, Paper 7 version 1</span></a></li>
 <li>Version 2: <a href="https://updates.tacklebx.com/read/archive/disagreement-without-hidden-information-v2.html">Online<span class="vh">, Paper 7 version 2</span></a> · <a href="https://updates.tacklebx.com/read/archive/disagreement-without-hidden-information-v2.pdf">Guide PDF<span class="vh">, Paper 7 version 2</span></a> · <a href="https://updates.tacklebx.com/read/archive/disagreement-without-hidden-information-technical-v2.pdf">Technical PDF<span class="vh">, Paper 7 version 2</span></a></li>
 <li>Version 3: <a href="https://updates.tacklebx.com/read/archive/disagreement-without-hidden-information-v3.html">Online<span class="vh">, Paper 7 version 3</span></a> · <a href="https://updates.tacklebx.com/read/archive/disagreement-without-hidden-information-v3.pdf">Guide PDF<span class="vh">, Paper 7 version 3</span></a> · <a href="https://updates.tacklebx.com/read/archive/disagreement-without-hidden-information-technical-v3.pdf">Technical PDF<span class="vh">, Paper 7 version 3</span></a></li>
+<li>Version 4: <a href="https://updates.tacklebx.com/read/archive/disagreement-without-hidden-information-v4.html">Online<span class="vh">, Paper 7 version 4</span></a> · <a href="https://updates.tacklebx.com/read/archive/disagreement-without-hidden-information-v4.pdf">Guide PDF<span class="vh">, Paper 7 version 4</span></a> · <a href="https://updates.tacklebx.com/read/archive/disagreement-without-hidden-information-technical-v4.pdf">Technical PDF<span class="vh">, Paper 7 version 4</span></a></li>
 </ul>
 <p><a href="https://updates.tacklebx.com/read/series-versions.html">What changed: the versions page</a></p>
 </details>
@@ -386,7 +387,7 @@
 <div>
 <ul class="get">
 <li><a href="https://updates.tacklebx.com/read/fighting-for-free.html">Read online<span class="vh">, Paper 8</span></a></li>
-<li><a href="https://updates.tacklebx.com/read/fighting-for-free.pdf">Guide PDF<span class="vh">, Paper 8</span></a><span class="size">37 pp · 1.8 MB</span></li>
+<li><a href="https://updates.tacklebx.com/read/fighting-for-free.pdf">Guide PDF<span class="vh">, Paper 8</span></a><span class="size">39 pp · 1.8 MB</span></li>
 <li><a href="https://updates.tacklebx.com/read/fighting-for-free-technical.pdf">Technical PDF<span class="vh">, Paper 8</span></a><span class="size">91 pp · 3.4 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 8</span></summary>
@@ -407,7 +408,7 @@
 <div>
 <ul class="get">
 <li><a href="https://updates.tacklebx.com/read/many-machines.html">Read online<span class="vh">, Paper 10</span></a></li>
-<li><a href="https://updates.tacklebx.com/read/many-machines.pdf">Guide PDF<span class="vh">, Paper 10</span></a><span class="size">44 pp · 2.3 MB</span></li>
+<li><a href="https://updates.tacklebx.com/read/many-machines.pdf">Guide PDF<span class="vh">, Paper 10</span></a><span class="size">45 pp · 2.3 MB</span></li>
 <li><a href="https://updates.tacklebx.com/read/many-machines-technical.pdf">Technical PDF<span class="vh">, Paper 10</span></a><span class="size">84 pp · 1.2 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 10</span></summary>
@@ -429,7 +430,7 @@
 <div>
 <ul class="get">
 <li><a href="https://updates.tacklebx.com/read/satiation-is-not-enough.html">Read online<span class="vh">, Paper 11</span></a></li>
-<li><a href="https://updates.tacklebx.com/read/satiation-is-not-enough.pdf">Guide PDF<span class="vh">, Paper 11</span></a><span class="size">31 pp · 1.6 MB</span></li>
+<li><a href="https://updates.tacklebx.com/read/satiation-is-not-enough.pdf">Guide PDF<span class="vh">, Paper 11</span></a><span class="size">33 pp · 1.6 MB</span></li>
 <li><a href="https://updates.tacklebx.com/read/satiation-is-not-enough-technical.pdf">Technical PDF<span class="vh">, Paper 11</span></a><span class="size">64 pp · 0.9 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 11</span></summary>
@@ -476,7 +477,7 @@
 <div>
 <ul class="get">
 <li><a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.html">Read online<span class="vh">, Paper 4</span></a></li>
-<li><a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.pdf">Guide PDF<span class="vh">, Paper 4</span></a><span class="size">28 pp · 1.4 MB</span></li>
+<li><a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.pdf">Guide PDF<span class="vh">, Paper 4</span></a><span class="size">29 pp · 1.4 MB</span></li>
 <li><a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor-technical.pdf">Technical PDF<span class="vh">, Paper 4</span></a><span class="size">51 pp · 0.7 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 4</span></summary>
@@ -498,7 +499,7 @@
 <div>
 <ul class="get">
 <li><a href="https://updates.tacklebx.com/read/could-it-feel.html">Read online<span class="vh">, Paper 5</span></a></li>
-<li><a href="https://updates.tacklebx.com/read/could-it-feel.pdf">Guide PDF<span class="vh">, Paper 5</span></a><span class="size">42 pp · 1.8 MB</span></li>
+<li><a href="https://updates.tacklebx.com/read/could-it-feel.pdf">Guide PDF<span class="vh">, Paper 5</span></a><span class="size">43 pp · 1.8 MB</span></li>
 <li><a href="https://updates.tacklebx.com/read/could-it-feel-technical.pdf">Technical PDF<span class="vh">, Paper 5</span></a><span class="size">87 pp · 1.4 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 5</span></summary>
@@ -542,7 +543,7 @@
 <div>
 <ul class="get">
 <li><a href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose.html">Read online<span class="vh">, Paper 13</span></a></li>
-<li><a href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose.pdf">Guide PDF<span class="vh">, Paper 13</span></a><span class="size">45 pp · 2.7 MB</span></li>
+<li><a href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose.pdf">Guide PDF<span class="vh">, Paper 13</span></a><span class="size">47 pp · 2.7 MB</span></li>
 <li><a href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose-technical.pdf">Technical PDF<span class="vh">, Paper 13</span></a><span class="size">146 pp · 2.6 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 13</span></summary>
@@ -565,7 +566,7 @@
 <div>
 <ul class="get">
 <li><a href="https://updates.tacklebx.com/read/changing-the-ends.html">Read online<span class="vh">, Paper 15</span></a></li>
-<li><a href="https://updates.tacklebx.com/read/changing-the-ends.pdf">Guide PDF<span class="vh">, Paper 15</span></a><span class="size">44 pp · 2.9 MB</span></li>
+<li><a href="https://updates.tacklebx.com/read/changing-the-ends.pdf">Guide PDF<span class="vh">, Paper 15</span></a><span class="size">46 pp · 2.9 MB</span></li>
 <li><a href="https://updates.tacklebx.com/read/changing-the-ends-technical.pdf">Technical PDF<span class="vh">, Paper 15</span></a><span class="size">43 pp · 1.2 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 15</span></summary>
@@ -612,7 +613,7 @@
 <div>
 <ul class="get">
 <li><a href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html">Read online<span class="vh">, Paper 14</span></a></li>
-<li><a href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.pdf">Guide PDF<span class="vh">, Paper 14</span></a><span class="size">50 pp · 2.5 MB</span></li>
+<li><a href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.pdf">Guide PDF<span class="vh">, Paper 14</span></a><span class="size">51 pp · 2.5 MB</span></li>
 <li><a href="https://updates.tacklebx.com/read/measures-that-depend-on-ends-technical.pdf">Technical PDF<span class="vh">, Paper 14</span></a><span class="size">79 pp · 1.5 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 14</span></summary>
