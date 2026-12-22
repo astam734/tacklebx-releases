@@ -211,7 +211,7 @@
 <ul class="get">
 <li><a href="https://updates.tacklebx.com/read/superintelligent-desires.html">Read online<span class="vh">, the book</span></a></li>
 <li><a href="https://updates.tacklebx.com/read/superintelligent-desires.pdf">Plain-language PDF<span class="vh">, the book</span></a><span class="size">339 pp · 6.6 MB</span></li>
-<li><a href="https://updates.tacklebx.com/read/superintelligent-desires-technical.pdf">Technical book PDF</a><span class="size">253 pp · 7.4 MB</span></li>
+<li><a href="https://updates.tacklebx.com/read/superintelligent-desires-technical.pdf">Technical book PDF</a><span class="size">252 pp · 7.4 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of the book</span></summary>
 <ul>
