@@ -100,20 +100,20 @@
 <article class="card">
 <p class="label">Paper 1 · Version 17 · 17 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/running-through-the-rain.html">Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition</a></h3>
-<p>In the paper’s models, running faster through AI’s cyber danger helps less than it seems: once the time people take to patch and replace software, not AI’s pace, sets how long the danger lasts, going faster can add risk, under conditions the paper spells out. Nobody has measured where today’s speeds sit, and the paper ranks no policy. An illustrated plain guide, beside the technical paper and its replication files.</p>
+<p>In the paper’s models, racing through AI’s cyber danger helps less than it seems. Once the time people take to patch and replace software, not AI’s pace, sets how long the danger lasts, going faster can add risk, under conditions the paper spells out. Nobody has measured where today’s speeds sit, and the paper ranks no policy. An illustrated plain guide, beside the technical paper and its replication files.</p>
 <p class="down"><a href="#p1">All editions and earlier versions<span class="vh"> of Paper 1</span></a></p>
 </article>
 <article class="card">
 <p class="label">Paper 2 · Version 2 · 27 November 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/running-toward-the-clinic.html">Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition</a></h3>
-<p>What has been measured cannot settle whether faster AI progress helps health on balance, once biological misuse, laboratory releases and attacks on hospitals are counted against new therapies in years of healthy life; misuse harm is unmeasured, and the paper adopts no rule for acting while the balance is unsettled. The successor to <em>Running Through the Rain</em>.</p>
+<p>Faster AI could bring new therapies sooner. It could also bring biological misuse, laboratory accidents and attacks on hospitals sooner. The paper counts all of these in years of healthy life and finds that what has been measured so far cannot settle the balance. The harm from biological misuse is unmeasured, and the paper offers no rule for acting while the balance is unsettled. The successor to <em>Running Through the Rain</em>.</p>
 <p class="down"><a href="#p2">All editions and earlier versions<span class="vh"> of Paper 2</span></a></p>
 </article>
 </div>
 <article class="band">
 <p class="label">The book · 9 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/superintelligent-desires.html">Superintelligent Desires: How What Machines Want May Shape the Future</a></h3>
-<p>If a machine far smarter than any person wants what the study of war assumes, more power and a longer life, the theory’s verdict is bleak; if it wants what history’s greatest minds seem to have wanted, the verdict changes, but less than one might hope. The book behind the series, brought up to date and retitled, in plain-language, illustrated and technical editions.</p>
+<p>Suppose a machine far smarter than any person wants what the study of war assumes: more power and a longer life. Then the theory’s verdict is bleak. If it wants what history’s greatest minds seem to have wanted, the verdict changes, but less than one might hope. The book behind the series, brought up to date and retitled, in plain-language, illustrated and technical editions.</p>
 <p class="down"><a href="#book">All editions and earlier versions<span class="vh"> of the book</span></a></p>
 </article>
 </section>
@@ -205,7 +205,7 @@
 <div>
 <p class="label">Book · 9 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/superintelligent-desires.html">Superintelligent Desires: How What Machines Want May Shape the Future</a></h3>
-<p>If a machine far smarter than any person wants what the study of war assumes its actors want, more power and a longer life, the theory’s verdict is bleak; if it wants what history’s greatest minds seem to have wanted, the verdict changes, but less than one might hope. This is the book behind the series, brought up to date with the papers drawn from it.</p>
+<p>Suppose a machine far smarter than any person wants what the study of war assumes its actors want: more power and a longer life. Then the theory’s verdict is bleak. If it wants what history’s greatest minds seem to have wanted, the verdict changes, but less than one might hope. This is the book behind the series, brought up to date with the papers drawn from it.</p>
 </div>
 <div>
 <ul class="get">
@@ -227,7 +227,7 @@
 <div>
 <p class="label">Introduction · Version 4 · 15 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/series-introduction.html">Introduction to the series</a></h3>
-<p>The series gives no risk number: there are no comparable past events to count, and the published figures are beliefs about different questions over different spans of time, so they cannot be pooled. Its models establish conditions under which a mechanism helps, not a ranking: the war baseline is bleak for a machine that seeks power, and wants and inputs that one side can have without depriving the other leave more room for a deal. Models of war between states apply to machines only by analogy, every model’s premises are a baseline rather than a forecast, and key quantities are unmeasured.</p>
+<p>The series cannot give a risk number. There is no record of comparable past events to count, and the published figures are personal beliefs about different questions over different spans of time, so they cannot be combined. What its models can show is when a mechanism helps, and under which conditions. The starting case, borrowed from the study of war, is bleak: a machine that wants power, and can beat every human check, cannot make a believable promise to hold back when that costs it something. There is more room for a deal when the machine wants, and needs, things that one side can have without taking them from the other. Models of war between states apply to machines only by analogy. They are starting points, not forecasts, and key quantities are unmeasured.</p>
 </div>
 <div>
 <ul class="get">
@@ -249,7 +249,7 @@
 <div>
 <p class="label">Paper 16 · Version 4 · 15 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/limits-and-an-answer.html">Limits, and an Answer</a></h3>
-<p>The series’ evidence is thinnest on what a superintelligent machine would want and keep wanting, how much any measure lowers the risk, and what happens once a machine can beat every human check. What survives is conditional: in the war models, a single rational machine seeking power cannot make believable promises if its arrival brings a large, fast jump in power and nothing holds it to them, and even a satisfied machine leaves a security problem on the human side, since many states and firms cannot promise never to build a rival. The series ranks no measure overall. The paper ends with the author’s answer to the student, given as counsel, not as a finding.</p>
+<p>Where is the series weakest, and what should a student worried about AI be told? The evidence is thinnest on three things: what a superintelligent machine would want and keep wanting, how much any measure lowers the risk, and what happens once a machine can beat every human check. What survives is conditional. In the war models, a machine that seeks power cannot make believable promises if its arrival brings a large, fast jump in power and nothing holds it to its word. Even a satisfied machine leaves a problem on the human side, because many states and firms cannot each promise never to build a rival. The series ranks no measure overall. The answer to the student is the author’s counsel, not a finding.</p>
 </div>
 <div>
 <ul class="get">
@@ -277,7 +277,7 @@
 <p class="label">Paper 1 · Version 17 · 17 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/running-through-the-rain.html">Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition</a></h3>
 <p class="sub">A plain guide to speed, secrecy and risk as AI learns to break code (illustrated edition)</p>
-<p>In the paper’s models, running faster through AI’s cyber danger helps less than it seems. While AI’s pace sets how long the danger lasts, going faster can help; once the time people take to patch, retire and rewrite software sets it, and that time stays fixed, going faster adds risk when danger rises with speed. Holding a capability back in secret protects the defenders it covers for at most the shorter of the hold and their time to fix. Nobody has measured where today’s speeds sit or how danger and fix times respond to speed, and the paper ranks no policy.</p>
+<p>Should we race through the dangerous stretch when AI learns to break code, the way you would run through rain? In the paper’s models, running helps less than it seems. While AI’s own pace sets how long the danger lasts, going faster can help. Once the time people take to patch, retire and rewrite software sets it, and that time stays fixed, going faster adds risk if danger rises with speed. Keeping a capability secret shields defenders, and only from attackers without that capability, for no longer than the secret lasts or their fixes take, whichever is shorter. Nobody has measured where today’s speeds sit, or how danger and fix times respond to speed, and the paper ranks no policy.</p>
 </div>
 <div>
 <ul class="get">
@@ -299,7 +299,7 @@
 <div>
 <p class="label">Paper 2 · Version 2 · 27 November 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/running-toward-the-clinic.html">Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition</a></h3>
-<p>What has been measured cannot settle whether faster AI progress helps health on balance, counting biological misuse, laboratory releases and attacks on hospitals against new therapies in years of healthy life. In the paper’s model, under every open modelling choice and further stated conditions, once AI can enable misuse, going faster adds misuse harm when danger rises with speed and no countermeasure lowers it. The author’s arithmetic on one working paper’s estimate puts in-hospital deaths per hospital ransomware attack, among Medicare fee-for-service patients, at zero to 0.047 healthy years if the deaths were only hastened by up to thirty days, and 12.3 if they were caused. Misuse harm is unmeasured.</p>
+<p>Faster AI could bring new therapies sooner. It could also bring biological misuse, laboratory accidents and attacks on hospitals sooner. The paper counts all of these in years of healthy life, and finds that what has been measured so far cannot settle whether speed helps or hurts on balance. In its model, under stated conditions, once AI can help with misuse, going faster adds misuse harm if danger rises with speed and nothing is in place to lower it. The firmest evidence of harm concerns hospitals: a working paper finds that ransomware attacks raise in-hospital deaths among patients already admitted, though it finds no clear effect on deaths within thirty days. The harm from biological misuse is unmeasured, and the paper offers no rule for acting while the balance is unsettled.</p>
 </div>
 <div>
 <ul class="get">
@@ -320,7 +320,7 @@
 <div>
 <p class="label">Paper 9 · Version 1 · 27 November 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/takeoff-and-emergence.html">Takeoff and Emergence</a></h3>
-<p>In the paper’s model, whether one superintelligence emerges or several turns on how many times as capable the leader is when the follower arrives, and on whether the leader strikes first. With identical growth from equal starts, the paper proves that under steady compounding a lag is decisive exactly when it spans enough doublings. A close follower cannot bind itself in advance to take less, so the leader has a motive to strike, and under stated conditions each extra follower makes suppressing them all pay at fewer costs. The paper argues that several machines would not by themselves make humans safe; none of these quantities has been measured.</p>
+<p>When does the race to superintelligence end with one machine on top, and when with several? In the paper’s model, a follower must clear two hurdles. It must not arrive so far behind that the leader simply dominates. And it must survive the time before it arrives, when the leader may strike to stop it. How fast capability grows (the speed of takeoff) pulls these two hurdles in opposite directions. A fast takeoff favors a single winner. A slower one lets the follower come in closer to the leader, but that gives the leader a stronger reason to strike first. The paper argues that several machines would not by themselves make humans safe. Nothing in the model has been measured.</p>
 </div>
 <div>
 <ul class="get">
@@ -339,7 +339,7 @@
 <div>
 <p class="label">Paper 6 · Version 2 · 4 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/the-war-baseline.html">The War Baseline</a></h3>
-<p>Under four assumptions, the study of war suggests a bleak baseline. The assumptions: a superintelligent machine acts as one and reasons well, seeks as much power and survival as it can, fights far more cheaply than we do once it can protect itself and we cannot seriously damage what is fought over, and wants inputs that can be split, handed over and built on. Once it dominated, it could not believably promise to spare us when that cost it something it valued, nor could we promise never to build a rival when one would pay. These suggestions come from mostly untested models built for states; the paper offers no forecast and no probability of war or catastrophe.</p>
+<p>What does the study of war suggest about a superintelligent machine that wants as much power, and as long a survival, as it can get? The paper’s answer is a bleak starting point. It assumes that the machine acts as one and reasons well, that it fights far more cheaply than we do once it can protect itself and we cannot seriously damage what is fought over, and that it wants resources that build power. Once it dominated, it could not believably promise to spare us when that cost it something it valued. Nor could we believably promise never to build a rival when building one would pay. And paying it off works badly when the payment makes it stronger. These models were built for states and are mostly untested. The paper gives no forecast and no probability of war or catastrophe.</p>
 </div>
 <div>
 <ul class="get">
@@ -359,7 +359,7 @@
 <div>
 <p class="label">Paper 7 · Version 4 · 15 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/disagreement-without-hidden-information.html">Disagreement Without Hidden Information</a></h3>
-<p>In models of rational war, two sides that hide nothing and know each other’s beliefs can still fight if they start from different beliefs. In the paper’s analysis, if each side then rates its own chances above the other’s rating of them and the optimists are the ones who race, neither of which has been measured, racers can fight with nothing hidden and shared news can inflame races. Once openness and binding promises hold, the leftover risk moves from secrets to open disagreement; the paper leaves total risk undetermined, and the settlements it describes work only among humans before a machine dominates.</p>
+<p>Can two sides that hide nothing, and know what each other believes, still go to war? They can, the paper argues, if they start from different beliefs. Rival labs or states could then see the same public news, read it differently, and both grow more confident. One way out is a deal that pays out according to what later happens, which each side can sign expecting to be proved right. But such deals work only among humans, before a machine dominates, because no one can enforce a deal on a dominant machine. Whether different starting beliefs raise total risk stays open. The claims that open disagreement causes war or inflames AI races rest on unmeasured premises: that each side rates its chances above the other’s rating, and that optimists are the ones who race.</p>
 </div>
 <div>
 <ul class="get">
@@ -381,7 +381,7 @@
 <div>
 <p class="label">Paper 8 · Version 3 · 7 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/fighting-for-free.html">Fighting for Free</a></h3>
-<p>The paper proves that the rule for accepting offers in the 2004 war model by Alastair Smith and Allan Stam fails in its own example: a side should weigh an offer against what refusing is worth, not against fighting to the end. Giving each side its own cost per battle, it proves that under stated assumptions best play still reaches a settlement by a finite deadline, unless the war is decided first, whenever the humans pay anything per battle, even when the machine fights for free. In the computed main case, most wars settle once the humans’ cost per battle passes 0.35 to 0.40 of a prize of 30, though under machine offers much of that settlement is surrender. The humans’ cost is unmeasured.</p>
+<p>This paper checks the war models that other papers in the series lean on. It proves that a rule in the 2004 article by Smith and Stam, for when to accept an offer, is not the best choice in the article’s own example. With the rule corrected, most of the article’s formal results hold, two of them in amended form. The paper then asks what happens if a machine fights for free while humans pay for every battle. For the kind of beliefs the model uses, it proves that the war still ends by a finite deadline, in a deal if not on the battlefield first. Ending is not the same as ending well. In most of the cases computed with a machine that wins 80 to 99 percent of battles, the war usually ends in the humans’ surrender or outright defeat. The numbers rest on one worked example and its variations.</p>
 </div>
 <div>
 <ul class="get">
@@ -402,7 +402,7 @@
 <div>
 <p class="label">Paper 10 · Version 4 · 7 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/many-machines.html">Many Machines</a></h3>
-<p>In the paper’s models, several superintelligent machines can protect humans, exploit them or eliminate them, and their number alone never decides which. If the machines unite and humans cannot win a war, humans can safely keep only what they can make a grab cost the machines, and less the more the machines mind what humans hold. Under stated conditions, two rival machines guard more than that only if three things hold together, and cheap war between them can leave humans less than a united bloc would. Guarding is shown for two machines only; these are bounds on what is safe, not predictions, and nothing in them has been measured.</p>
+<p>Would several superintelligent machines be safer for humans than one? In the paper’s models, the number of machines alone never settles it. A machine can guard humanity by threatening war if its rival grabs humanity’s share. That protects more than a united pair of machines would leave only when three conditions hold. Neither machine is so outmatched that it would never fight. Each minds its rival’s gains more than humanity’s holdings. And humanity’s share is big enough to be worth defending, yet small enough that the machines do not fight over the division itself. If war between the machines is so ruinous that neither would ever fight it, the guarding ends. The main results cover two machines, one round, and humans who cannot win a war. Nothing in them has been measured.</p>
 </div>
 <div>
 <ul class="get">
@@ -424,7 +424,7 @@
 <div>
 <p class="label">Paper 11 · Version 2 · 4 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/satiation-is-not-enough.html">Satiation Is Not Enough</a></h3>
-<p>In the paper’s model, a machine built to want only so much need not stop expanding once it has enough: more holdings can still make it safer, because humanity cannot promise never to switch it off or build a rival when doing so would pay. The paper proves that under stated conditions such a machine keeps attacking whenever attacking is cheap enough. Adding communities of humans breaks up a shutdown that needs all of them, when pulling it is costly and can fail, but rivals that any one community might build can keep the safety motive alive. The model has one machine and no bargaining, and nothing in it is measured.</p>
+<p>Suppose a machine were built to want only so much. Would it stop expanding once it had enough? In the paper’s model, not necessarily. More holdings can still make it safer, because humanity cannot believably promise never to switch it off or build a rival when doing so would pay. The paper proves that if more holdings do buy safety, such a machine keeps attacking whenever attacking is cheap enough, under stated conditions. Adding human communities makes a shutdown that needs all of them harder to carry out when it is costly and can fail. But a rival needs only one community to build it, and that can keep the machine’s safety motive alive. The model has one machine and no bargaining, and nothing in it is measured.</p>
 </div>
 <div>
 <ul class="get">
@@ -444,7 +444,7 @@
 <div>
 <p class="label">Paper 17 · Version 3 · 6 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/reading-your-own-defeats.html">Reading Your Own Defeats</a></h3>
-<p>In baseline runs of the paper’s model, a human staff that misreads the battle record, facing a machine that reads it correctly, can be defeated outright, losing its last fort; that never happens when both read correctly. When the staff counts every battle for less than a full one and its own defeats for less than its victories, at sizes borrowed from one laboratory study, outright defeat comes 3 to 85 percent of the time with alternating offers and equal costs. In the cases run, a correct machine aide removes the risk when it has enough say and the human member can neither block a deal alone nor slant its report unanswered; one that only advises removes none. These outcomes are computed, not proved or forecast, nothing was measured in war, and the aide is assumed to share the humans’ aims.</p>
+<p>What happens in a war if a machine reads the record of battles correctly but the humans’ staff does not? The paper runs a computer model of a war along a line of forts. In the baseline runs, the humans are never defeated outright when both sides read correctly. Now let the staff count every battle for too little, and its own defeats for less than its victories. When the two sides take turns offering peace deals and pay equal battle costs, outright defeat then comes 3 to 85 percent of the time, more often the stronger the machine. In the cases run, a correct machine aide removes that risk when it gets enough weight in the staff’s combined forecast and the human side can neither block a deal alone nor misstate its own forecast unanswered. An aide that only advises removes none of it. The sizes of the misreading come from one laboratory study, not from war. These are computed results, not proofs or forecasts, and the aide is assumed to share the humans’ aims.</p>
 </div>
 <div>
 <ul class="get">
@@ -471,7 +471,7 @@
 <div>
 <p class="label">Paper 4 · Version 4 · 4 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.html">When Is a Machine an Actor?</a></h3>
-<p>In the paper’s model, a machine can pass a test for having coherent ends, one ranking of outcomes that puts each of its fixed choices above the alternatives, without anyone first settling whether it is conscious, for theories of consciousness that look only at how it is built. That follows from how the test is defined, not from anything discovered about machines. Working software need not pass it, and selection in the model does not reward consistency for its own sake. No real system is measured, and whether a machine can feel, whether it lives, and whether its ends are truly its own all stay open.</p>
+<p>When can a machine be treated as one actor with consistent goals, the way studies of war treat a state? The paper proposes a test. A machine passes on a set of situations if it makes one fixed choice in each and a single ranking of outcomes puts every choice strictly above the other options. For theories of consciousness that look only at how a machine is built, the test does not have to wait on whether the machine is conscious. That follows from how the test is defined, not from anything discovered about machines. Working software need not pass, and in the paper’s model selection among AI systems does not reward consistency for its own sake. No real system is measured. Whether a machine can feel, whether it lives, and whether its goals are truly its own all stay open.</p>
 </div>
 <div>
 <ul class="get">
@@ -493,7 +493,7 @@
 <div>
 <p class="label">Paper 5 · Version 5 · 15 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/could-it-feel.html">Could It Feel?</a></h3>
-<p>In the paper’s model of selection among AI lineages, consciousness makes no difference to which type wins when both fall below a theory’s threshold for it, and a costly signal of good and bad that earns nothing on the task can still spread if it improves the lineage’s survival enough to outweigh its cost. If imitation training makes every system give the same human-like report, that report carries no evidence. Ten of seventeen theories, or six of thirteen without four provisional ones, rule out conventional computers, a property of the list, not a measurement. No named system is assessed, and whether any machine feels stays open.</p>
+<p>Could selection among AI systems spread the kinds of internal design that theories of consciousness count as conscious? The paper’s model answers for a contest between two types of system under fixed pressures. Under stated conditions, when two types on the same hardware differ in one feature, survive equally well and face fixed pressures, that feature spreads if its benefits and any added reward for being conscious outweigh its extra cost. An inner signal of good and bad can spread even if it earns nothing on tasks, provided it helps the system survive by enough to outweigh its cost. The main kinds of evidence from machines leave open which theory of consciousness is right. If training on human text makes every system give the same human-like report of inner life, that report carries no evidence. No named system is assessed, and whether any machine feels stays open.</p>
 </div>
 <div>
 <ul class="get">
@@ -516,7 +516,7 @@
 <div>
 <p class="label">Paper 12 · Version 3 · 15 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/ends-rank-and-conflict.html">Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict</a></h3>
-<p>The paper’s untested conjecture is that the kind of thing a mind wants shapes the kind of conflict it enters. Under it, wanting standing that recognition cannot pay for points toward conquest and coercive killing; wanting a group gone or made to conform puts expulsion, genocide or forced assimilation on the menu; and wants that can be fully met with few resources widen the range of beliefs under which a deal exists. On the author’s reading, the studies of states reviewed link the pursuit of rank to conflict but do not show why. In the author’s judgment, once safety and competing demands for resources are counted, what a machine wants may change little for one that fights cheaply and needs vast resources.</p>
+<p>Does what a mind wants shape whether it fights, and how? The paper’s conjecture, which it states but does not test, is that the kind of thing a mind wants shapes the kind of conflict it enters. Under that conjecture, wanting status among others that recognition cannot satisfy points toward conquest and coercive killing. Wanting a group gone, or made to conform, puts expulsion, genocide or forced assimilation on the menu. Wants that can be fully met with few resources can leave more room for a deal. On the author’s reading, the studies of states reviewed link the pursuit of rank to conflict but do not show why. In the author’s judgment, once safety and scarce resources are counted, what a machine wants may change little for one that fights cheaply and needs vast resources.</p>
 </div>
 <div>
 <ul class="get">
@@ -537,7 +537,7 @@
 <div>
 <p class="label">Paper 13 · Version 5 · 15 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose.html">A Test the Conjecture Could Lose</a></h3>
-<p>A plan for a test, not a finding: nothing has been collected or run. Through six hypotheses that can each lose under rules fixed in advance, it would test whether the kind of thing a mind wants shapes the kind of conflict it enters, on historical state leaders and on small AI agents in simulated games. On the archive counts expected, the main historical test can lose but cannot be supported. Because the archive’s yield and the reliability of its coders must be measured rather than assumed, the plan’s practical conclusion is to fund a feasibility stage first.</p>
+<p>This is a plan for a test, not a finding: no data have been collected and nothing has been run. The idea to be tested is that the kind of thing a mind wants shapes the kind of conflict it enters. One half of the plan compares what historical leaders wrote before taking office with what they did in office. The other half trains small AI agents to want different things in simulated games and watches how they treat one another. Each of the six hypotheses can lose, under rules fixed in advance. Historical records are expected to hold too few qualifying leaders, so under the plan’s fallback rule the main historical hypothesis can still lose, but cannot be counted as supported. The plan’s practical conclusion is to fund a feasibility stage first.</p>
 </div>
 <div>
 <ul class="get">
@@ -560,7 +560,7 @@
 <div>
 <p class="label">Paper 15 · Version 4 · 15 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/changing-the-ends.html">Changing the Ends</a></h3>
-<p>In a simple one-period model of a superintelligent machine that acts as one rational mind, at a given value on what it already holds, changing only what it wants can make it stop expanding only by making more resources, or a higher place relative to us, worth less to it. In a period-by-period comparison, under stated conditions, a machine that values knowledge has reason to keep us alive and watched for a time, promising neither freedom nor forever. Once a machine dominates, being useful supports human survival only while we supply something it cannot produce more cheaply that covers our upkeep. No source shows that wants that can be fully met can be trained.</p>
+<p>Suppose a superintelligent machine wanted something other than power. Would that make a deal, or our survival, more likely? Some different wants do leave more room for a deal and give the machine reasons to keep us, the paper finds, but every reason is conditional and none guarantees survival or freedom. In the paper’s one-period model, at a fixed value on what the machine already holds, a change of wants stops it expanding only if more resources, or a higher place relative to us, become worth less to it. A machine that values knowledge has reason, under stated conditions, to keep us alive and watched for a time, because what we do next can teach it something. Once a machine dominates, being useful supports our survival only while we supply something it cannot make more cheaply and that supply is worth our upkeep. No source shows that wants that can be fully met can be trained.</p>
 </div>
 <div>
 <ul class="get">
@@ -587,7 +587,7 @@
 <div>
 <p class="label">Paper 3 · Version 2 · 4 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends.html">Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants</a></h3>
-<p>The paper proves nothing new. Measures that look at outputs, records, hardware and people can begin before anyone can read what an AI wants, though where a measure sits says nothing about whether it works. Most levers over a machine hold only while it still needs human-run power, chips and labor, and speed can defeat them where machines act faster than people can review. Nobody has measured what the candidate measures cost or achieve, no risk reduction is known, and the paper ranks none.</p>
+<p>What can governments and AI labs do while nobody can read what an AI system wants? The paper sorts proposed measures by what they look at. Those that look at a machine’s outputs, its records, its hardware or the people involved can begin before anyone can read its wants. Where a measure sits says nothing about whether it works. Most direct levers over a machine hold only while it still needs human-run power, chips and labor, and speed can defeat them where machines act faster than people can review. The paper proves nothing new. Nobody has measured what its candidate measures cost or achieve, so it claims no known reduction in risk and ranks none.</p>
 </div>
 <div>
 <ul class="get">
@@ -607,7 +607,7 @@
 <div>
 <p class="label">Paper 14 · Version 3 · 15 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html">Measures That Depend on Ends</a></h3>
-<p>As argued earlier in the series, every lever people hold over an advanced AI works only before it dominates, and on the paper’s reading most work only while it still needs human-run power, chips and labor. On its sorting, shared causes, among them deception and theft of the model, can defeat several protections at once, and for side-by-side protections under stated conditions, multiplying their separate chances of failure overstates safety. The author’s untested judgment is that states and labs should combine protections across three failure groups and settle early, while human enforcement still holds. The measures are unranked hypotheses, and the failure chances in the paper’s arithmetic are placeholders.</p>
+<p>What can people do about what an advanced AI wants, and how do those measures fail? The paper argues that the measures exist but are fragile. A refusal trained into a model can be trained away. None of the restraint research programs the paper reviews changes what a machine mainly wants. And several protections can fail together for one shared reason, such as deception or theft of the model. Multiplying their separate chances of failure then overstates safety, under stated conditions. As argued earlier in the series, every lever people hold works only before the machine dominates. The author’s untested judgment is that states and labs should combine protections that fail for different reasons, and settle early, while human enforcement still holds. The measures are unranked hypotheses, and the failure chances in the paper’s arithmetic are placeholders.</p>
 </div>
 <div>
 <ul class="get">
