@@ -181,27 +181,74 @@ main.prose table { border-collapse: collapse; font-size: 0.92rem; display: block
 <li><a href="#part-8.-what-to-take-away">Part 8. What to take away</a></li>
 <li><a href="#where-to-read-more">Where to read more</a></li>
 </ol></aside><main class="prose"><div class="wrap">
-<section class="brief" aria-label="In brief"><p class="label">In brief</p><p>In baseline runs of this model, a human
-staff that misreads the battle record, facing a machine that reads it
-correctly, can be defeated outright, meaning it loses its last fort. In
-the same runs that never happens when both read correctly. The staff
-counts every battle for less than a full battle, its own defeats for
-less than its victories, or both, at sizes borrowed from one laboratory
-study. With the two sides taking turns to make offers and paying the
-same to fight, both misreadings together make the computed war longer
-and bring outright defeat 3 to 85 percent of the time, more often
-against a stronger machine. When the staff counts an own defeat as less
-than about half a victory, a heavier misreading than the borrowed sizes,
-the runs with alternating offers find no date by which fighting must
-end; that is a pattern in the runs, not a proved threshold. Who makes
-the offers, how firmly the humans hold their opening view and whether
-the machine knows their error move the risk as much. In the cases run, a
-correct machine aide on the staff removes the risk when it has enough
-say and the human member can neither block a deal alone nor slant its
-report unanswered. An aide that only advises removes none. These
-outcomes are computed on one baseline and its variations, not proved or
-forecast, nothing was measured in war, and the aide is assumed to share
-the humans’ aims.</p>
+<section class="brief" aria-label="In brief"><p class="label">In brief</p><p>In <em>Fighting for Free</em>, an earlier paper in this series, a
+machine and humanity fight a war in which both sides learn from the same
+record of battles, and both learn from it without error. That paper
+proves that, under this assumption, the fighting must stop by a fixed
+date. This paper asks what happens if the machine reads the record
+correctly but the humans’ staff does not. My answer, from computer runs
+of the model, is that the risk changes a great deal. Humanity can now be
+defeated outright, which never happens in the baseline runs when both
+sides read correctly.</p>
+<p>The model is a war along a line of ten forts. Each period, one side
+can propose how to split a fixed prize. The other side accepts if the
+offer is worth at least what it expects from fighting on. If no
+acceptable offer is made, they fight one battle. Each side holds its own
+odds of winning the next battle and revises them as battles are won and
+lost. (The statistician Leonard Savage held that odds belong to each
+person in this way.) Outright defeat means the machine takes the humans’
+last fort. I change only how the humans revise their odds. Their staff
+may count every battle for less than a full battle (“slowness”), count
+its own defeats for less than its victories (“a leaning”), or both. I
+borrow the main sizes from one laboratory study of students judging
+their own quiz scores. Carrying those numbers over to battles is my
+assumption, and nothing was measured in war. Some other sizes are
+invented, as stress tests. Unless I say otherwise, both the staff and
+the machine know exactly how the staff misreads.</p>
+<p>In the baseline runs, the two sides take turns making offers and pay
+the same to fight. There, the two misreadings together, at the borrowed
+sizes, bring outright defeat 3 to 85 percent of the time, more often the
+stronger the machine. Neither misreading alone brings defeat at these
+settings, though each makes the war longer. The misreading is not all
+loss. Against a machine that wins only half its battles, the stubborn
+staff gets better terms on average. Against the strongest machine run,
+one that wins four battles in five, it only costs them: they do worse on
+average than correct readers.</p>
+<p>Suppose the staff counted an own defeat as less than about half a
+victory, while counting its victories in full. That is a heavier
+misreading than the study suggests. Then, with offers alternating, the
+runs stop finding any date by which the fighting must end. That is a
+pattern in the computations, not a proved threshold. It also does not
+mean the usual war drags on: the latest possible battle can lie on a
+path of wins and losses that almost never happens.</p>
+<p>Three other things move the risk as much as the misreading does. At
+the borrowed sizes, outright defeat comes more often when the humans
+make every offer than when offers alternate. It never comes when the
+machine makes every offer. These runs have both sides paying the same to
+fight. Humans who hold their opening odds four times as firmly as in the
+baseline can be defeated even when they read correctly. And in runs at
+invented sizes, the humans were safer, or in a few cases no worse off,
+when the machine knew how they misread.</p>
+<p>In the runs, seating a correct machine aide on the human staff brings
+outright defeat to zero, under three conditions. First, the aide needs a
+real say. If the staff acts on a blend of the two members’ forecasts,
+the aide’s share must be large enough. At the borrowed sizes, with the
+aide starting from the humans’ own odds, the smallest share that worked
+was a third or less when offers alternate. When the humans make every
+offer and both sides pay the same to fight, it was more than half.
+Second, the human member must not be able to block a deal alone. Third,
+the human member must not be able to slant its report on its own.
+Slanting means stating a forecast other than its own, to pull the blend
+onto its own view. With equal voices, a human member who slants alone
+gets the same outcomes as if it decided alone. When both members slant,
+outright defeat disappears in the runs, but that result depends on the
+limits placed on a report. An aide that only advises removes none of the
+risk.</p>
+<p>The results about beliefs are checked by a proof-checking program.
+Every outcome of the war is computed on one baseline and its variations,
+not proved, and none is a forecast. The misreading sizes were not
+measured in war, and the aide is simply assumed to share the humans’
+aims.</p>
 </section>
 <section id="part-1.-the-odds-in-a-war-model-belong-to-someone"
 class="level2">
