@@ -351,6 +351,7 @@
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 6</span></summary>
 <ul>
 <li>Version 1: <a href="https://updates.tacklebx.com/read/archive/the-war-baseline-v1.html">Online<span class="vh">, Paper 6 version 1</span></a> · <a href="https://updates.tacklebx.com/read/archive/the-war-baseline-v1.pdf">Guide PDF<span class="vh">, Paper 6 version 1</span></a> · <a href="https://updates.tacklebx.com/read/archive/the-war-baseline-technical-v1.pdf">Technical PDF<span class="vh">, Paper 6 version 1</span></a></li>
+<li>Version 2: <a href="https://updates.tacklebx.com/read/archive/the-war-baseline-v2.html">Online<span class="vh">, Paper 6 version 2</span></a> · <a href="https://updates.tacklebx.com/read/archive/the-war-baseline-v2.pdf">Guide PDF<span class="vh">, Paper 6 version 2</span></a> · <a href="https://updates.tacklebx.com/read/archive/the-war-baseline-technical-v2.pdf">Technical PDF<span class="vh">, Paper 6 version 2</span></a></li>
 </ul>
 <p><a href="https://updates.tacklebx.com/read/series-versions.html">What changed: the versions page</a></p>
 </details>
@@ -487,6 +488,7 @@
 <li>Version 1: <a href="https://updates.tacklebx.com/read/archive/when-is-a-machine-an-actor-v1.html">Online<span class="vh">, Paper 4 version 1</span></a> · <a href="https://updates.tacklebx.com/read/archive/when-is-a-machine-an-actor-v1.pdf">Guide PDF<span class="vh">, Paper 4 version 1</span></a> · <a href="https://updates.tacklebx.com/read/archive/when-is-a-machine-an-actor-technical-v1.pdf">Technical PDF<span class="vh">, Paper 4 version 1</span></a></li>
 <li>Version 2: <a href="https://updates.tacklebx.com/read/archive/when-is-a-machine-an-actor-v2.html">Online<span class="vh">, Paper 4 version 2</span></a> · <a href="https://updates.tacklebx.com/read/archive/when-is-a-machine-an-actor-v2.pdf">Guide PDF<span class="vh">, Paper 4 version 2</span></a> · <a href="https://updates.tacklebx.com/read/archive/when-is-a-machine-an-actor-technical-v2.pdf">Technical PDF<span class="vh">, Paper 4 version 2</span></a></li>
 <li>Version 3: <a href="https://updates.tacklebx.com/read/archive/when-is-a-machine-an-actor-v3.html">Online<span class="vh">, Paper 4 version 3</span></a> · <a href="https://updates.tacklebx.com/read/archive/when-is-a-machine-an-actor-v3.pdf">Guide PDF<span class="vh">, Paper 4 version 3</span></a> · <a href="https://updates.tacklebx.com/read/archive/when-is-a-machine-an-actor-technical-v3.pdf">Technical PDF<span class="vh">, Paper 4 version 3</span></a></li>
+<li>Version 4: <a href="https://updates.tacklebx.com/read/archive/when-is-a-machine-an-actor-v4.html">Online<span class="vh">, Paper 4 version 4</span></a> · <a href="https://updates.tacklebx.com/read/archive/when-is-a-machine-an-actor-v4.pdf">Guide PDF<span class="vh">, Paper 4 version 4</span></a> · <a href="https://updates.tacklebx.com/read/archive/when-is-a-machine-an-actor-technical-v4.pdf">Technical PDF<span class="vh">, Paper 4 version 4</span></a></li>
 </ul>
 <p><a href="https://updates.tacklebx.com/read/series-versions.html">What changed: the versions page</a></p>
 </details>
@@ -531,6 +533,7 @@
 <ul>
 <li>Version 1: <a href="https://updates.tacklebx.com/read/archive/ends-rank-and-conflict-v1.html">Online<span class="vh">, Paper 12 version 1</span></a> · <a href="https://updates.tacklebx.com/read/archive/ends-rank-and-conflict-v1.pdf">Guide PDF<span class="vh">, Paper 12 version 1</span></a> · <a href="https://updates.tacklebx.com/read/archive/ends-rank-and-conflict-technical-v1.pdf">Technical PDF<span class="vh">, Paper 12 version 1</span></a></li>
 <li>Version 2: <a href="https://updates.tacklebx.com/read/archive/ends-rank-and-conflict-v2.html">Online<span class="vh">, Paper 12 version 2</span></a> · <a href="https://updates.tacklebx.com/read/archive/ends-rank-and-conflict-v2.pdf">Guide PDF<span class="vh">, Paper 12 version 2</span></a> · <a href="https://updates.tacklebx.com/read/archive/ends-rank-and-conflict-technical-v2.pdf">Technical PDF<span class="vh">, Paper 12 version 2</span></a></li>
+<li>Version 3: <a href="https://updates.tacklebx.com/read/archive/ends-rank-and-conflict-v3.html">Online<span class="vh">, Paper 12 version 3</span></a> · <a href="https://updates.tacklebx.com/read/archive/ends-rank-and-conflict-v3.pdf">Guide PDF<span class="vh">, Paper 12 version 3</span></a> · <a href="https://updates.tacklebx.com/read/archive/ends-rank-and-conflict-technical-v3.pdf">Technical PDF<span class="vh">, Paper 12 version 3</span></a></li>
 </ul>
 <p><a href="https://updates.tacklebx.com/read/series-versions.html">What changed: the versions page</a></p>
 </details>
