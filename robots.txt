@@ -1,0 +1,7 @@
+# Papers and guides are meant to be read, quoted and cited, by people and by machines.
+User-agent: *
+Allow: /
+# Superseded versions are kept for the record; the current one is always at the plain address.
+Disallow: /read/archive/
+
+Sitemap: https://updates.tacklebx.com/sitemap.xml
