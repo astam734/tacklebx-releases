@@ -104,7 +104,7 @@
 <p class="down"><a href="#p1">All editions and earlier versions<span class="vh"> of Paper 1</span></a></p>
 </article>
 <article class="card">
-<p class="label">Paper 2 · Version 2 · 27 November 2026</p>
+<p class="label">Paper 2 · Version 4 · 23 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/running-toward-the-clinic.html">Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition</a></h3>
 <p>Faster AI could bring new therapies sooner. It could also bring biological misuse, laboratory accidents and attacks on hospitals sooner. The paper counts all of these in years of healthy life and finds that what has been measured so far cannot settle the balance. The harm from biological misuse is unmeasured and cannot be known in advance. The paper adopts no overall rule, but for eight choices it says what decides them and what to do on each side. The successor to <em>Running Through the Rain</em>.</p>
 <p class="down"><a href="#p2">All editions and earlier versions<span class="vh"> of Paper 2</span></a></p>
@@ -297,7 +297,7 @@
 </article>
 <article class="work" id="p2">
 <div>
-<p class="label">Paper 2 · Version 2 · 27 November 2026</p>
+<p class="label">Paper 2 · Version 4 · 23 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/running-toward-the-clinic.html">Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition</a></h3>
 <p>Faster AI could bring new therapies sooner. It could also bring biological misuse, laboratory accidents and attacks on hospitals sooner. The paper counts all of these in years of healthy life, and finds that what has been measured so far cannot settle whether speed helps or hurts on balance. In its model, under stated conditions, once AI can help with misuse, going faster adds misuse harm if danger rises with speed and nothing is in place to lower it. The firmest evidence of harm concerns hospitals: a working paper finds that ransomware attacks raise in-hospital deaths among patients already admitted, though it finds no clear effect on deaths within thirty days. The harm from biological misuse is unmeasured and cannot be known in advance. The paper adopts no overall rule, but for eight choices it says what decides them and what to do on each side.</p>
 </div>
@@ -305,13 +305,14 @@
 <ul class="get">
 <li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic.html">Read online<span class="vh">, Paper 2</span></a></li>
 <li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic.pdf">Guide PDF<span class="vh">, Paper 2</span></a><span class="size">70 pp · 2.6 MB</span></li>
-<li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic-technical.pdf">Technical PDF<span class="vh">, Paper 2</span></a><span class="size">144 pp · 3.6 MB</span></li>
+<li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic-technical.pdf">Technical PDF<span class="vh">, Paper 2</span></a><span class="size">145 pp · 3.6 MB</span></li>
 <li><a href="https://updates.tacklebx.com/read/running-toward-the-clinic-replication.zip">Replication files<span class="vh">, Paper 2</span></a><span class="size">ZIP · 0.1 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 2</span></summary>
 <ul>
 <li>Version 1: <a href="https://updates.tacklebx.com/read/archive/running-toward-the-clinic-v1.html">Online<span class="vh">, Paper 2 version 1</span></a> · <a href="https://updates.tacklebx.com/read/archive/running-toward-the-clinic-v1.pdf">Guide PDF<span class="vh">, Paper 2 version 1</span></a> · <a href="https://updates.tacklebx.com/read/archive/running-toward-the-clinic-technical-v1.pdf">Technical PDF<span class="vh">, Paper 2 version 1</span></a></li>
 <li>Version 2: <a href="https://updates.tacklebx.com/read/archive/running-toward-the-clinic-v2.html">Online<span class="vh">, Paper 2 version 2</span></a> · <a href="https://updates.tacklebx.com/read/archive/running-toward-the-clinic-v2.pdf">Guide PDF<span class="vh">, Paper 2 version 2</span></a> · <a href="https://updates.tacklebx.com/read/archive/running-toward-the-clinic-technical-v2.pdf">Technical PDF<span class="vh">, Paper 2 version 2</span></a></li>
+<li>Version 3: <a href="https://updates.tacklebx.com/read/archive/running-toward-the-clinic-v3.html">Online<span class="vh">, Paper 2 version 3</span></a> · <a href="https://updates.tacklebx.com/read/archive/running-toward-the-clinic-v3.pdf">Guide PDF<span class="vh">, Paper 2 version 3</span></a> · <a href="https://updates.tacklebx.com/read/archive/running-toward-the-clinic-technical-v3.pdf">Technical PDF<span class="vh">, Paper 2 version 3</span></a></li>
 </ul>
 <p><a href="https://updates.tacklebx.com/read/series-versions.html">What changed: the versions page</a></p>
 </details>
@@ -338,7 +339,7 @@
 <p class="area-lede">Models of war built for states, applied by analogy to a machine and humanity: what they suggest under stated assumptions, and how disagreement, costs, many machines, capped wants and misreading change the picture. Every model’s premises are a baseline, not a forecast.</p>
 <article class="work" id="p6">
 <div>
-<p class="label">Paper 6 · Version 2 · 4 December 2026</p>
+<p class="label">Paper 6 · Version 3 · 23 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/the-war-baseline.html">The War Baseline</a></h3>
 <p>What does the study of war suggest about a superintelligent machine that wants as much power, and as long a survival, as it can get? The paper’s answer is a bleak starting point. It assumes that the machine acts as one and reasons well, that it fights far more cheaply than we do once it can protect itself and we cannot seriously damage what is fought over, and that it wants resources that build power. Once it dominated, it could not believably promise to spare us when that cost it something it valued. Nor could we believably promise never to build a rival when building one would pay. And paying it off works badly when the payment makes it stronger. These models were built for states and are mostly untested. The paper gives no forecast and no probability of war or catastrophe.</p>
 </div>
@@ -425,7 +426,7 @@
 </article>
 <article class="work" id="p11">
 <div>
-<p class="label">Paper 11 · Version 2 · 4 December 2026</p>
+<p class="label">Paper 11 · Version 4 · 23 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/satiation-is-not-enough.html">Satiation Is Not Enough</a></h3>
 <p>Suppose a machine were built to want only so much. Would it stop expanding once it had enough? In the paper’s model, not necessarily. More holdings can still make it safer, because humanity cannot believably promise never to switch it off or build a rival when doing so would pay. The paper proves that if more holdings do buy safety, such a machine keeps attacking whenever attacking is cheap enough, under stated conditions. Adding human communities makes a shutdown that needs all of them harder to carry out when it is costly and can fail. But a rival needs only one community to build it, and that can keep the machine’s safety motive alive. The paper separates what could be studied now from what is hidden or cannot be observed beforehand. The model has one machine and no bargaining, and nothing in it is measured.</p>
 </div>
@@ -433,12 +434,13 @@
 <ul class="get">
 <li><a href="https://updates.tacklebx.com/read/satiation-is-not-enough.html">Read online<span class="vh">, Paper 11</span></a></li>
 <li><a href="https://updates.tacklebx.com/read/satiation-is-not-enough.pdf">Guide PDF<span class="vh">, Paper 11</span></a><span class="size">37 pp · 1.6 MB</span></li>
-<li><a href="https://updates.tacklebx.com/read/satiation-is-not-enough-technical.pdf">Technical PDF<span class="vh">, Paper 11</span></a><span class="size">72 pp · 1.0 MB</span></li>
+<li><a href="https://updates.tacklebx.com/read/satiation-is-not-enough-technical.pdf">Technical PDF<span class="vh">, Paper 11</span></a><span class="size">73 pp · 1.0 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 11</span></summary>
 <ul>
 <li>Version 1: <a href="https://updates.tacklebx.com/read/archive/satiation-is-not-enough-v1.html">Online<span class="vh">, Paper 11 version 1</span></a> · <a href="https://updates.tacklebx.com/read/archive/satiation-is-not-enough-v1.pdf">Guide PDF<span class="vh">, Paper 11 version 1</span></a> · <a href="https://updates.tacklebx.com/read/archive/satiation-is-not-enough-technical-v1.pdf">Technical PDF<span class="vh">, Paper 11 version 1</span></a></li>
 <li>Version 2: <a href="https://updates.tacklebx.com/read/archive/satiation-is-not-enough-v2.html">Online<span class="vh">, Paper 11 version 2</span></a> · <a href="https://updates.tacklebx.com/read/archive/satiation-is-not-enough-v2.pdf">Guide PDF<span class="vh">, Paper 11 version 2</span></a> · <a href="https://updates.tacklebx.com/read/archive/satiation-is-not-enough-technical-v2.pdf">Technical PDF<span class="vh">, Paper 11 version 2</span></a></li>
+<li>Version 3: <a href="https://updates.tacklebx.com/read/archive/satiation-is-not-enough-v3.html">Online<span class="vh">, Paper 11 version 3</span></a> · <a href="https://updates.tacklebx.com/read/archive/satiation-is-not-enough-v3.pdf">Guide PDF<span class="vh">, Paper 11 version 3</span></a> · <a href="https://updates.tacklebx.com/read/archive/satiation-is-not-enough-technical-v3.pdf">Technical PDF<span class="vh">, Paper 11 version 3</span></a></li>
 </ul>
 <p><a href="https://updates.tacklebx.com/read/series-versions.html">What changed: the versions page</a></p>
 </details>
@@ -473,7 +475,7 @@
 <p class="area-lede">When a machine counts as an actor, whether it could feel, and whether what a mind wants shapes the conflict it enters: a vocabulary, an untested conjecture, a plan to test it that has not been run, and a model of changing what a machine wants.</p>
 <article class="work" id="p4">
 <div>
-<p class="label">Paper 4 · Version 4 · 4 December 2026</p>
+<p class="label">Paper 4 · Version 5 · 23 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.html">When Is a Machine an Actor?</a></h3>
 <p>When can a machine be treated as one actor with consistent goals, the way studies of war treat a state? The paper proposes a test. A machine passes on a set of situations if it makes one fixed choice in each and a single ranking of outcomes puts every choice strictly above the other options. For theories of consciousness that look only at how a machine is built, the test does not have to wait on whether the machine is conscious. That follows from how the test is defined, not from anything discovered about machines. Working software need not pass, and in the paper’s model selection among AI systems does not reward consistency for its own sake. No real system is measured. Whether a machine can feel, whether it lives, and whether its goals are truly its own all stay open.</p>
 </div>
@@ -519,7 +521,7 @@
 </article>
 <article class="work" id="p12">
 <div>
-<p class="label">Paper 12 · Version 3 · 15 December 2026</p>
+<p class="label">Paper 12 · Version 4 · 23 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/ends-rank-and-conflict.html">Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict</a></h3>
 <p>Does what a mind wants shape whether it fights, and how? The paper’s conjecture, which it states but does not test, is that the kind of thing a mind wants shapes the kind of conflict it enters. Under that conjecture, wanting status among others that recognition cannot satisfy points toward conquest and coercive killing. Wanting a group gone, or made to conform, puts expulsion, genocide or forced assimilation on the menu. Wants that can be fully met with few resources can leave more room for a deal. On the author’s reading, the studies of states reviewed link the pursuit of rank to conflict but do not show why. In the author’s judgment, once safety and scarce resources are counted, what a machine wants may change little for one that fights cheaply and needs vast resources.</p>
 </div>
@@ -591,7 +593,7 @@
 <p class="area-lede">Measures people can take before anyone can read what an AI wants, and measures that depend on what it wants. Nobody has measured what they cost or achieve, and the series ranks none.</p>
 <article class="work" id="p3">
 <div>
-<p class="label">Paper 3 · Version 2 · 4 December 2026</p>
+<p class="label">Paper 3 · Version 4 · 23 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends.html">Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants</a></h3>
 <p>What can governments and AI labs do while nobody can read what an AI system wants? Most of their choices turn on one or two facts that can be named, so a government can say in advance what each finding would tell it to do. The paper works through nine choices. Some wait on measurements that can begin now, and a blind trial of the people who test AI models comes first. Others also wait on which account of the process is right. The chance of catastrophe, the time when human control ends and how a dominant machine would act cannot be fully known in advance. For those, the paper says what to agree on now. It claims no known reduction in risk and gives no overall ranking.</p>
 </div>
@@ -599,12 +601,13 @@
 <ul class="get">
 <li><a href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends.html">Read online<span class="vh">, Paper 3</span></a></li>
 <li><a href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends.pdf">Guide PDF<span class="vh">, Paper 3</span></a><span class="size">22 pp · 0.7 MB</span></li>
-<li><a href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends-technical.pdf">Technical PDF<span class="vh">, Paper 3</span></a><span class="size">38 pp · 1.3 MB</span></li>
+<li><a href="https://updates.tacklebx.com/read/measures-that-need-no-reading-of-ends-technical.pdf">Technical PDF<span class="vh">, Paper 3</span></a><span class="size">39 pp · 1.3 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 3</span></summary>
 <ul>
 <li>Version 1: <a href="https://updates.tacklebx.com/read/archive/measures-that-need-no-reading-of-ends-v1.html">Online<span class="vh">, Paper 3 version 1</span></a> · <a href="https://updates.tacklebx.com/read/archive/measures-that-need-no-reading-of-ends-v1.pdf">Guide PDF<span class="vh">, Paper 3 version 1</span></a> · <a href="https://updates.tacklebx.com/read/archive/measures-that-need-no-reading-of-ends-technical-v1.pdf">Technical PDF<span class="vh">, Paper 3 version 1</span></a></li>
 <li>Version 2: <a href="https://updates.tacklebx.com/read/archive/measures-that-need-no-reading-of-ends-v2.html">Online<span class="vh">, Paper 3 version 2</span></a> · <a href="https://updates.tacklebx.com/read/archive/measures-that-need-no-reading-of-ends-v2.pdf">Guide PDF<span class="vh">, Paper 3 version 2</span></a> · <a href="https://updates.tacklebx.com/read/archive/measures-that-need-no-reading-of-ends-technical-v2.pdf">Technical PDF<span class="vh">, Paper 3 version 2</span></a></li>
+<li>Version 3: <a href="https://updates.tacklebx.com/read/archive/measures-that-need-no-reading-of-ends-v3.html">Online<span class="vh">, Paper 3 version 3</span></a> · <a href="https://updates.tacklebx.com/read/archive/measures-that-need-no-reading-of-ends-v3.pdf">Guide PDF<span class="vh">, Paper 3 version 3</span></a> · <a href="https://updates.tacklebx.com/read/archive/measures-that-need-no-reading-of-ends-technical-v3.pdf">Technical PDF<span class="vh">, Paper 3 version 3</span></a></li>
 </ul>
 <p><a href="https://updates.tacklebx.com/read/series-versions.html">What changed: the versions page</a></p>
 </details>
@@ -612,7 +615,7 @@
 </article>
 <article class="work" id="p14">
 <div>
-<p class="label">Paper 14 · Version 3 · 15 December 2026</p>
+<p class="label">Paper 14 · Version 5 · 23 December 2026</p>
 <h3><a href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html">Measures That Depend on Ends</a></h3>
 <p>What can people do about what an advanced AI wants, and how do those measures fail? The paper argues that the measures exist but are fragile. A refusal trained into a model can be trained away. None of the restraint research programs the paper reviews changes what a machine mainly wants. And several protections can fail together for one shared reason, such as deception or theft of the model. Multiplying their separate chances of failure then overstates safety, under stated conditions. As argued earlier in the series, every lever people hold works only before the machine dominates. The author’s untested judgment is that states and labs should combine protections that fail for different reasons, and settle early, while human enforcement still holds. None of the paper’s five candidate measures has yet been shown acceptable to every party whose agreement matters; an earlier version judged that all five were. For nine open choices it says what decides them and what can be found out. The measures are unranked hypotheses, and the failure chances in the arithmetic are placeholders.</p>
 </div>
@@ -627,6 +630,7 @@
 <li>Version 1: <a href="https://updates.tacklebx.com/read/archive/measures-that-depend-on-ends-v1.html">Online<span class="vh">, Paper 14 version 1</span></a> · <a href="https://updates.tacklebx.com/read/archive/measures-that-depend-on-ends-v1.pdf">Guide PDF<span class="vh">, Paper 14 version 1</span></a> · <a href="https://updates.tacklebx.com/read/archive/measures-that-depend-on-ends-technical-v1.pdf">Technical PDF<span class="vh">, Paper 14 version 1</span></a></li>
 <li>Version 2: <a href="https://updates.tacklebx.com/read/archive/measures-that-depend-on-ends-v2.html">Online<span class="vh">, Paper 14 version 2</span></a> · <a href="https://updates.tacklebx.com/read/archive/measures-that-depend-on-ends-v2.pdf">Guide PDF<span class="vh">, Paper 14 version 2</span></a> · <a href="https://updates.tacklebx.com/read/archive/measures-that-depend-on-ends-technical-v2.pdf">Technical PDF<span class="vh">, Paper 14 version 2</span></a></li>
 <li>Version 3: <a href="https://updates.tacklebx.com/read/archive/measures-that-depend-on-ends-v3.html">Online<span class="vh">, Paper 14 version 3</span></a> · <a href="https://updates.tacklebx.com/read/archive/measures-that-depend-on-ends-v3.pdf">Guide PDF<span class="vh">, Paper 14 version 3</span></a> · <a href="https://updates.tacklebx.com/read/archive/measures-that-depend-on-ends-technical-v3.pdf">Technical PDF<span class="vh">, Paper 14 version 3</span></a></li>
+<li>Version 4: <a href="https://updates.tacklebx.com/read/archive/measures-that-depend-on-ends-v4.html">Online<span class="vh">, Paper 14 version 4</span></a> · <a href="https://updates.tacklebx.com/read/archive/measures-that-depend-on-ends-v4.pdf">Guide PDF<span class="vh">, Paper 14 version 4</span></a> · <a href="https://updates.tacklebx.com/read/archive/measures-that-depend-on-ends-technical-v4.pdf">Technical PDF<span class="vh">, Paper 14 version 4</span></a></li>
 </ul>
 <p><a href="https://updates.tacklebx.com/read/series-versions.html">What changed: the versions page</a></p>
 </details>
