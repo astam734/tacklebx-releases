@@ -1,0 +1,2424 @@
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+.fe-block:has(#tbx-guide){grid-column:1/-1!important;grid-row:1/-1!important}
+.page-section:has(#tbx-guide) .content-wrapper{padding-left:0!important;padding-right:0!important;padding-bottom:0!important}
+.page-section:has(#tbx-guide){min-height:0!important}
+#tbx-guide{overflow-wrap:normal}
+#tbx-guide,#tbx-guide :where(*){box-sizing:content-box}
+#tbx-guide :where(summary){display:list-item}
+#tbx-guide :where(h1,h2,h3,h4,p,li,ul,ol,td,th,a,em,strong,span,summary,figcaption,blockquote,sup){font-family:inherit;font-size:inherit;line-height:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit}
+#tbx-guide :where(a){text-decoration:underline}
+#tbx-guide :where(strong,h1,h2,h3,h4){font-weight:700}
+#tbx-guide :where(em){font-style:italic}
+#tbx-guide :where(sup){font-size:smaller;line-height:inherit}
+#tbx-guide header.hero > .wrap{display: flex; flex-direction: column;}
+#tbx-guide header.hero > .wrap > *{order: 1;}
+#tbx-guide header.hero .site-back{order: 0; padding-top: 0; margin-bottom: 20px;}
+#tbx-guide main.prose > .wrap{padding-block: 24px 64px;}
+#tbx-guide .brief{background: var(--fold); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; padding: 16px 18.4px 3.2px; margin: 0 0 40px;}
+#tbx-guide .brief .label{font: 500 12px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 9.6px;}
+#tbx-guide a.footnote-ref{padding: .2em .3em; margin: -.2em -.15em;}
+#tbx-guide :is(section, aside).footnotes li:target{background: var(--fold); outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px;}
+#tbx-guide aside.footnotes{margin: 24px 0 36px; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 14.4px; color: var(--muted);}
+#tbx-guide aside.footnotes::before{content: "Notes"; display: block; font: 500 11.2px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px;}
+#tbx-guide aside.footnotes hr,#tbx-guide hr:has(+ aside.footnotes){display: none;}
+#tbx-guide aside.footnotes ol{padding-left: 25.6px; margin: 0;}
+#tbx-guide aside.footnotes li{margin-bottom: .4em;}
+#tbx-guide figure figcaption strong:first-child{color: var(--ink); font-weight: 600;}
+#tbx-guide a.to-contents{position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: 16px; z-index: 6; font: 500 12px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; color: var(--accent); background: var(--bg); border: 1px solid var(--rule); border-radius: 999px; padding: 11.2px 14.4px;}
+#tbx-guide a.to-contents:focus-visible{outline: 2px solid var(--accent); outline-offset: 2px;}
+#tbx-guide:has(.xl-back:not([hidden])) a.to-contents{bottom: 57.6px;}
+#tbx-guide .side-toc{display: none;}
+@media (min-width: 1216px){#tbx-guide .layout{display: grid; grid-template-columns: minmax(240px, 1fr) minmax(0, 672px) minmax(16px, 1fr); column-gap: 48px;}
+#tbx-guide .layout > main{grid-column: 2; min-width: 0;}
+#tbx-guide .layout > main > .wrap,#tbx-guide .layout > main.wrap{max-width: none; padding-inline: 0;}
+#tbx-guide .side-toc{display: block; grid-column: 1; justify-self: end; width: 256px; position: sticky; top: 24px; align-self: start; max-height: calc(100vh - 48px); overflow: auto; padding-top: 32px; font: 500 14.4px/1.35 var(--display);}
+#tbx-guide .side-toc p{font: 500 11.52px/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 12.8px;}
+#tbx-guide .side-toc ol{list-style: none; margin: 0; padding: 0; display: grid; gap: 7.2px;}
+#tbx-guide .side-toc a{color: var(--muted); text-decoration: none;}
+#tbx-guide .side-toc a:hover,#tbx-guide .side-toc a:focus-visible{color: var(--accent); text-decoration: underline;}
+#tbx-guide .side-toc li.part{margin-top: 12.8px; font: 500 11.52px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase;}
+#tbx-guide a.to-contents,#tbx-guide#tbx-guide header.hero nav.toc{display: none;}}
+#tbx-guide nav.prevnext{display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 48px 0 0; border-top: 1px solid var(--rule); padding-top: 20px; font: 600 16px/1.3 var(--display);}
+#tbx-guide nav.prevnext a{color: var(--ink); text-decoration: none;}
+#tbx-guide nav.prevnext a:hover,#tbx-guide nav.prevnext a:focus-visible{color: var(--accent);}
+#tbx-guide nav.prevnext a[rel="next"]{text-align: right; grid-column: 2;}
+#tbx-guide nav.prevnext span{display: block; font: 500 11.52px/1.6 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted);}
+@media print{@page{margin: 18mm 20mm;}
+#tbx-guide{font-size: 10.5pt; line-height: 1.45; color: #000;}
+#tbx-guide header.hero{background: none;}
+#tbx-guide h2,#tbx-guide h3{break-after: avoid;}
+#tbx-guide p{orphans: 3; widows: 3;}
+#tbx-guide .side-toc,#tbx-guide a.to-contents,#tbx-guide nav.prevnext{display: none;}
+#tbx-guide main a{color: inherit;}
+#tbx-guide figure :is(img, svg){filter: none;}}
+#tbx-guide#tbx-guide header.hero{background-image: none; border-bottom: 1px solid var(--rule);}
+#tbx-guide .site-back{display: flex; flex-wrap: wrap; gap: 6.4px 20px; padding-top: 17.6px; font: 600 15.2px/1.4 var(--display);}
+#tbx-guide .site-back a{color: var(--accent); text-decoration: none;}
+#tbx-guide .site-back a:hover,#tbx-guide .site-back a:focus-visible{text-decoration: underline;}
+#tbx-guide .site-back.bottom{border-top: 1px solid var(--rule); padding-top: 20px; padding-bottom: 48px;}
+#tbx-guide p,#tbx-guide li,#tbx-guide td,#tbx-guide a{overflow-wrap: anywhere;}
+#tbx-guide figure{margin: 24px 0;}
+#tbx-guide{--bg: #f2f5f7; --ink: #15202a; --muted: #586672; --rule: #d3dbe1; --accent: #1d5a78; --fold: #e6edf1; --rain: rgba(29, 90, 120, 0.10); --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif; --body: "Source Serif 4", "Iowan Old Style", Georgia, serif; --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;}
+#tbx-guide{background: var(--bg); color: var(--ink); font: 400 18px/1.65 var(--body);}
+#tbx-guide .wrap{max-width: 672px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));}
+#tbx-guide header.hero{border-bottom: 1px solid var(--rule); background-image: repeating-linear-gradient(100deg, transparent 0 22px, var(--rain) 22px 23px);}
+#tbx-guide header.hero .wrap{padding-block: clamp(48px, 9vw, 96px) 40px; display: grid; gap: 16px;}
+#tbx-guide h1{font: 700 clamp(38.4px, 7vw, 64px)/1.02 var(--display); letter-spacing: -0.02em; margin: 0; text-wrap: balance;}
+#tbx-guide .subtitle{font: 500 clamp(18.4px, 2.6vw, 23.2px)/1.3 var(--display); color: var(--muted); margin: 0; text-wrap: balance;}
+#tbx-guide .byline{font: 500 12.8px/1.4 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin: 8px 0 0;}
+#tbx-guide nav.toc{margin-block: 32px 0;}
+#tbx-guide nav.toc summary{font: 500 12.8px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); cursor: pointer;}
+#tbx-guide nav.toc ol{margin: 12px 0 0; padding-left: 19.2px; display: grid; gap: 4px; font: 500 16px/1.4 var(--display);}
+#tbx-guide nav.toc a{color: var(--ink); text-decoration: none;}
+#tbx-guide nav.toc a:hover,#tbx-guide nav.toc a:focus-visible{color: var(--accent); text-decoration: underline;}
+#tbx-guide main.wrap{padding-block: 16px 64px;}
+#tbx-guide main p{margin: 0 0 1.1em;}
+#tbx-guide main em{font-style: italic;}
+#tbx-guide main a{color: var(--accent);}
+#tbx-guide main hr{border: 0; border-top: 1px solid var(--rule); margin: 40px 0;}
+#tbx-guide h2{font: 700 clamp(25.6px, 4vw, 33.6px)/1.15 var(--display); letter-spacing: -0.01em; margin: 56px 0 20px; text-wrap: balance; scroll-margin-top: 16px;}
+#tbx-guide h2 .eyebrow{display: block; font: 500 12px/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 9.6px;}
+#tbx-guide h3{font: 700 19.2px/1.3 var(--display); margin: 36px 0 12px; text-wrap: balance;}
+#tbx-guide main ul,#tbx-guide main ol{padding-left: 20.8px; margin: 0 0 1.1em;}
+#tbx-guide main li{margin-bottom: 0.4em;}
+#tbx-guide main strong{font-weight: 600;}
+#tbx-guide main table{border-collapse: collapse; font-size: 15.2px;}
+#tbx-guide .tablewrap{overflow-x: auto; margin: 0 0 1.25em;}
+#tbx-guide main th,#tbx-guide main td{border-bottom: 1px solid var(--rule); padding: 6.4px 9.6px; text-align: left; vertical-align: top;}
+#tbx-guide details.fold{background: var(--fold); border-radius: 6px; margin: 20px 0 24px;}
+#tbx-guide details.fold summary{list-style: none; cursor: pointer; padding: 13.6px 16px 13.6px 41.6px; position: relative; font: 600 16.32px/1.35 var(--display);}
+#tbx-guide details.fold summary::-webkit-details-marker{display: none;}
+#tbx-guide details.fold summary::before{content: "+"; position: absolute; left: 16px; top: 11.52px; font: 500 18.4px/1 var(--mono); color: var(--accent);}
+#tbx-guide details.fold[open] summary::before{content: "\2212";}
+#tbx-guide details.fold summary:focus-visible{outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px;}
+#tbx-guide .fold-body{padding: 0 17.6px 9.6px 41.6px; font-size: 16.32px;}
+#tbx-guide sup a.footnote-ref,#tbx-guide a.footnote-ref{font: 500 11.2px var(--mono); text-decoration: none; color: var(--accent); padding: 0 0.1em;}
+#tbx-guide section.footnotes{margin-top: 64px; border-top: 1px solid var(--rule); padding-top: 24px; font-size: 14.4px; color: var(--muted);}
+#tbx-guide section.footnotes::before{content: "Sources and notes"; display: block; font: 500 12px var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 16px;}
+#tbx-guide section.footnotes hr{display: none;}
+#tbx-guide section.footnotes ol{padding-left: 25.6px;}
+#tbx-guide section.footnotes li{margin-bottom: 0.5em;}
+#tbx-guide a.footnote-back{text-decoration: none;}
+#tbx-guide figure img{display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--rule); border-radius: 6px; padding: 10px; box-sizing: border-box;}
+#tbx-guide figure figcaption{font: 400 14.72px/1.5 var(--body); color: var(--muted); margin-top: 9.6px;}
+#tbx-guide main.prose blockquote{border-left: 3px solid var(--accent); background: var(--fold); margin: 24px 0; padding: 14.4px 17.6px;}
+#tbx-guide main.prose table{border-collapse: collapse; font-size: 14.72px; display: block; overflow-x: auto; margin: 19.2px 0;}
+#tbx-guide main.prose th,#tbx-guide main.prose td{border-bottom: 1px solid var(--rule); padding: 5.6px 9.6px; text-align: left; vertical-align: top;}
+#tbx-guide .getit{font: 500 15.2px/1.5 var(--display); margin: 6.4px 0 0;}
+#tbx-guide .getit a{color: var(--accent);}
+@media print{#tbx-guide figure,#tbx-guide tr{break-inside: avoid;}
+#tbx-guide nav.site-back,#tbx-guide nav.toc,#tbx-guide .getit{display: none;}
+#tbx-guide{background: #fff;}
+#tbx-guide details.fold{break-inside: avoid;}}
+#tbx-guide .xl-back{position: sticky; bottom: 0; z-index: 5; text-align: center; padding: 8.8px 16px; background: var(--fold); border-top: 1px solid var(--rule); font: 500 15.2px/1.4 var(--display);}
+#tbx-guide .xl-back a{color: var(--accent);}
+#tbx-guide .xl-backlinks li{margin: 5.6px 0;}
+#tbx-guide :target{scroll-margin-top: 16px;}
+#tbx-guide a[id^="xl-"]:target{background: var(--fold); outline: 2px solid var(--accent); border-radius: 3px;}
+@media print{#tbx-guide .xl-back{display: none !important;}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "name": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "description": "Does faster progress in AI help human health or hurt it? It could bring new therapies sooner. It could also bring sooner the ability to help someone make a biological weapon, while laboratory releases and continuing cyberattacks on hospitals take healthy years as well.", "url": "https://www.tacklebx.com/research/running-toward-the-clinic", "inLanguage": "en", "isAccessibleForFree": true, "author": {"@type": "Person", "name": "Allan C. Stam", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Virginia"}, "sameAs": ["https://scholar.google.com/citations?user=5KU1cqIAAAAJ", "https://en.wikipedia.org/wiki/Allan_C._Stam", "https://www.wikidata.org/wiki/Q57431638"]}, "publisher": {"@type": "Organization", "name": "Tacklebx", "url": "https://www.tacklebx.com/"}, "dateModified": "2026-12-23", "version": "4", "datePublished": "2026-10-28", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Superintelligence and Conflict with Humanity", "url": "https://www.tacklebx.com/research"}, "position": 2, "encoding": [{"@type": "MediaObject", "encodingFormat": "application/pdf", "name": "Technical paper", "contentUrl": "https://www.tacklebx.com/s/running-toward-the-clinic-technical.pdf"}, {"@type": "MediaObject", "encodingFormat": "application/pdf", "name": "Plain-language guide", "contentUrl": "https://www.tacklebx.com/s/running-toward-the-clinic.pdf"}], "image": "https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/7d7cdea5-5313-4fda-a642-fecaed4e84a8/running-toward-the-clinic-01-2ec5171b.png"}</script>
+<div id="tbx-guide">
+<!--seo-->
+<!--/seo--><!--polish-v1-->
+<!--/polish-v1-->
+<!--polish-v1--><a class="to-contents" href="#contents">Contents</a><!--/polish-v1--><header class="hero"><div class="wrap">
+<h1>Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition</h1>
+<p class="subtitle">A plain-language guide to the working paper of the same name (illustrated edition)</p>
+<p class="byline">Allan C. Stam · University of Virginia · Version 4, 23 December 2026</p>
+<p class="getit">Paper 2 of the series Superintelligence and Conflict with Humanity. <a href="/s/running-toward-the-clinic.pdf">This guide as a PDF</a> · <a href="/s/running-toward-the-clinic-technical.pdf">The technical paper</a> · <a href="/s/running-toward-the-clinic-replication.zip">Replication files</a> · <a href="/research/versions">Versions</a></p>
+<nav class="toc" id="contents" aria-label="Contents"><details><summary>Contents</summary><ol>
+<li><a href="#part-1.-counting-biological-risk-beside-health-benefits-leaves-the-balance-open">Part 1. Counting biological risk beside health benefits leaves the balance open</a></li>
+<li><a href="#part-2.-the-laboratory-behind-the-question-is-known-mainly-from-its-owners-account">Part 2. The laboratory behind the question is known mainly from its owner’s account</a></li>
+<li><a href="#part-3.-seven-bodies-of-research-each-stop-short-of-the-question">Part 3. Seven bodies of research each stop short of the question</a></li>
+<li><a href="#part-4.-one-yardstick-every-healthy-year-gained-or-lost-counted-once">Part 4. One yardstick: every healthy year gained or lost, counted once</a></li>
+<li><a href="#part-5.-three-modelling-choices-that-no-source-settles">Part 5. Three modelling choices that no source settles</a></li>
+<li><a href="#part-6.-without-a-defence-faster-progress-can-add-misuse-harm">Part 6. Without a defence, faster progress can add misuse harm</a></li>
+<li><a href="#part-7.-when-a-defence-is-on-its-way-whether-speed-helps-turns-on-a-race">Part 7. When a defence is on its way, whether speed helps turns on a race</a></li>
+<li><a href="#part-8.-at-a-fixed-speed-a-laboratorys-effect-depends-on-which-distance-it-moves">Part 8. At a fixed speed, a laboratory’s effect depends on which distance it moves</a></li>
+<li><a href="#part-9.-on-the-benefit-side-discounting-shifts-weight-toward-earlier-arrival">Part 9. On the benefit side, discounting shifts weight toward earlier arrival</a></li>
+<li><a href="#part-10.-where-the-two-readings-of-danger-disagree-and-when-that-changes-the-verdict-on-speed">Part 10. Where the two readings of danger disagree, and when that changes the verdict on speed</a></li>
+<li><a href="#part-11.-the-evidence-on-misuse-stops-at-task-performance">Part 11. The evidence on misuse stops at task performance</a></li>
+<li><a href="#part-12.-hospital-ransomware-raises-in-hospital-deaths-but-its-cost-in-healthy-years-can-only-be-bracketed">Part 12. Hospital ransomware raises in-hospital deaths, but its cost in healthy years can only be bracketed</a></li>
+<li><a href="#part-13.-defence-and-benefit-evidence-leave-the-deciding-quantities-unmeasured">Part 13. Defence and benefit evidence leave the deciding quantities unmeasured</a></li>
+<li><a href="#part-14.-misuse-harm-cannot-be-known-in-advance-but-i-can-say-what-eight-choices-turn-on">Part 14. Misuse harm cannot be known in advance, but I can say what eight choices turn on</a></li>
+<li><a href="#part-15.-what-i-do-not-claim-and-what-would-change-the-answer">Part 15. What I do not claim, and what would change the answer</a></li>
+<li><a href="#part-16.-what-to-take-away">Part 16. What to take away</a></li>
+<li><a href="#where-to-read-more">Where to read more</a></li>
+</ol></details></nav>
+<nav class="site-back" aria-label="Tacklebx"><a href="/">← Tacklebx home</a><a href="/research">All research</a></nav>
+</div></header>
+<div class="layout"><aside class="side-toc" aria-label="Contents, side column"><p>Contents</p><ol>
+<li><a href="#part-1.-counting-biological-risk-beside-health-benefits-leaves-the-balance-open">Part 1. Counting biological risk beside health benefits leaves the balance open</a></li>
+<li><a href="#part-2.-the-laboratory-behind-the-question-is-known-mainly-from-its-owners-account">Part 2. The laboratory behind the question is known mainly from its owner’s account</a></li>
+<li><a href="#part-3.-seven-bodies-of-research-each-stop-short-of-the-question">Part 3. Seven bodies of research each stop short of the question</a></li>
+<li><a href="#part-4.-one-yardstick-every-healthy-year-gained-or-lost-counted-once">Part 4. One yardstick: every healthy year gained or lost, counted once</a></li>
+<li><a href="#part-5.-three-modelling-choices-that-no-source-settles">Part 5. Three modelling choices that no source settles</a></li>
+<li><a href="#part-6.-without-a-defence-faster-progress-can-add-misuse-harm">Part 6. Without a defence, faster progress can add misuse harm</a></li>
+<li><a href="#part-7.-when-a-defence-is-on-its-way-whether-speed-helps-turns-on-a-race">Part 7. When a defence is on its way, whether speed helps turns on a race</a></li>
+<li><a href="#part-8.-at-a-fixed-speed-a-laboratorys-effect-depends-on-which-distance-it-moves">Part 8. At a fixed speed, a laboratory’s effect depends on which distance it moves</a></li>
+<li><a href="#part-9.-on-the-benefit-side-discounting-shifts-weight-toward-earlier-arrival">Part 9. On the benefit side, discounting shifts weight toward earlier arrival</a></li>
+<li><a href="#part-10.-where-the-two-readings-of-danger-disagree-and-when-that-changes-the-verdict-on-speed">Part 10. Where the two readings of danger disagree, and when that changes the verdict on speed</a></li>
+<li><a href="#part-11.-the-evidence-on-misuse-stops-at-task-performance">Part 11. The evidence on misuse stops at task performance</a></li>
+<li><a href="#part-12.-hospital-ransomware-raises-in-hospital-deaths-but-its-cost-in-healthy-years-can-only-be-bracketed">Part 12. Hospital ransomware raises in-hospital deaths, but its cost in healthy years can only be bracketed</a></li>
+<li><a href="#part-13.-defence-and-benefit-evidence-leave-the-deciding-quantities-unmeasured">Part 13. Defence and benefit evidence leave the deciding quantities unmeasured</a></li>
+<li><a href="#part-14.-misuse-harm-cannot-be-known-in-advance-but-i-can-say-what-eight-choices-turn-on">Part 14. Misuse harm cannot be known in advance, but I can say what eight choices turn on</a></li>
+<li><a href="#part-15.-what-i-do-not-claim-and-what-would-change-the-answer">Part 15. What I do not claim, and what would change the answer</a></li>
+<li><a href="#part-16.-what-to-take-away">Part 16. What to take away</a></li>
+<li><a href="#where-to-read-more">Where to read more</a></li>
+</ol></aside><main class="prose"><div class="wrap">
+<section class="brief" aria-label="In brief"><p class="label">In brief</p><p>Does faster progress in AI help human health or hurt it? It could
+bring new therapies sooner. It could also bring sooner the ability to
+help someone make a biological weapon, while laboratory releases and
+continuing cyberattacks on hospitals take healthy years as well. I count
+all of these in years of healthy life. What has been measured so far
+cannot settle the balance, and I offer no rule for deciding it.</p>
+<p>My model settles one warning. Once AI can help with misuse within the
+period I count, going faster adds misuse harm if there is no
+countermeasure. The same holds if a broad countermeasure, one that need
+not wait for a particular germ or toxin to be identified, comes after
+the danger and is waiting on testing, manufacture and delivery. This
+assumes either that moving faster makes each year more dangerous, or
+that danger follows AI’s level and sits higher once misuse is possible
+than its average during the climb. For this warning, the model holds
+fixed the harm per event and the danger a countermeasure leaves, and
+does not discount the future. If the countermeasure is still waiting on
+its own science, the question is open.</p>
+<p>Whether health benefits outweigh the added harm depends on the yearly
+misuse harm, which cannot be known in advance. Quiet years before the
+capability exists say nothing about later years, unless the danger
+already runs at full strength. Quiet years afterwards say little.
+Neither shows how bad an event would be.</p>
+<p>Hospital harm is partly measured. From one working paper’s main
+estimate, I calculate that in-hospital deaths from each ransomware
+attack cost Medicare fee-for-service patients between zero and 0.047
+healthy years if they were brought forward by at most thirty days, and
+12.3 if the attack caused them, before scaling up to all patients.
+Following survival across more attacks could narrow that gap.</p>
+<p>Some steps can be taken now. Anyone claiming that speed helps health
+can print the yearly misuse harm at which the claim fails. Funders can
+check what a countermeasure is waiting for before paying to shorten its
+science. In my judgment, laboratory oversight should follow the work,
+whoever pays, and governments and developers should prefer steps that
+can be undone.</p>
+</section>
+<section
+id="part-1.-counting-biological-risk-beside-health-benefits-leaves-the-balance-open"
+class="level2">
+<h2>Part 1. Counting biological risk beside health benefits leaves the
+balance open</h2>
+<p>Faster progress in AI could bring new medicines to patients sooner.
+The same progress might make it easier to cause harm with biology, by an
+amount no source read measures. Meanwhile, cyberattacks keep hitting
+hospitals’ computer systems, and some care never reaches the patients it
+was meant for. The question here is what happens to a population’s
+health when all of these run off the same clock.</p>
+<p>In <a
+href="/research/running-through-the-rain?from=running-toward-the-clinic&amp;at=xl-1#part-6.-life-saving-benefits-give-speed-a-second-reason-with-conditions"
+id="xl-1"><em>Running Through the Rain: Speed, Secrecy and Risk in the
+AI Cyber Transition</em></a>, I asked whether faster progress in general
+AI capability should be welcomed when the same capability arms cyber
+attackers and also brings health benefits. There, the benefits gave a
+second reason to run, but only on two conditions:</p>
+<ul>
+<li>the benefit is still waiting on capability, and is not held up by
+trials and approval that run alongside that wait and finish later;
+and</li>
+<li>the health gained from earlier arrival exceeds the added cyber
+harm.</li>
+</ul>
+<p>That ranking set one kind of harm against the benefit. Here I count
+three: deliberate biological misuse, accidents or insider releases at
+research facilities, and cyberattacks on the health systems that deliver
+care. Everything is counted in years of healthy life.</p>
+<p>Here is an analogy, and only an analogy. Picture someone deciding
+whether to run through rain to a far curb. Running shortens the time
+spent getting wet. Here part of the wait in the rain cannot be shortened
+by running, because a medicine still has to pass trials and approval.
+Running may also thicken the rain or reach the heavy downpour sooner, if
+faster progress raises misuse danger or reaches the misuse threshold
+earlier.</p>
+<p>Four questions follow:</p>
+<ol type="1">
+<li>Does the earlier ranking survive?</li>
+<li>Where it does not, which mechanism reverses it?</li>
+<li>Does the answer depend on how the danger of misuse is written
+down?</li>
+<li>What would have to be observed to settle the rest?</li>
+</ol>
+<p>The short answer is that, within the model’s stated conditions,
+whether faster progress helps health on balance is undetermined. Some
+results survive every open modelling choice. Others depend on a choice.
+The rest turn on choices about what to value, or on quantities for which
+my search found no measure. Some of those quantities, such as the yearly
+harm from misuse, cannot be known in advance. Part 14 says what each of
+eight choices turns on.</p>
+</section>
+<section
+id="part-2.-the-laboratory-behind-the-question-is-known-mainly-from-its-owners-account"
+class="level2">
+<h2>Part 2. The laboratory behind the question is known mainly from its
+owner’s account</h2>
+<p>The general question is how an AI developer’s own biology laboratory
+changes the balance between new therapies and biological risk. The
+occasion is specific. Reuters reported Anthropic’s biology laboratory on
+18 September 2026, and the company described it five days later. Cyber
+events reported as involving the company are one reason attacks on
+health systems are counted beside the laboratory.</p>
+<p>The public debate my search found is thin and mostly non-expert. It
+is about legitimacy rather than safety: secrecy, limited outside
+oversight, and a company that warns of catastrophe now expanding into
+biology. No study comparing safety was found, and I take no side in that
+debate.</p>
+<section id="what-is-known-and-from-whom" class="level3">
+<h3>What is known, and from whom</h3>
+<p>Two news outlets report that the laboratory exists, and the company
+confirms it. Its size, staff and opening date are not stated. What it
+does is known only from the company’s own account, which says:</p>
+<ul>
+<li>it works on fundamental biology rather than on drug discovery
+specifically, and does no clinical work for now;</li>
+<li>it operates only at biosafety levels 1 and 2, two of the lower
+levels of laboratory containment, and handles no pathogen that can
+infect humans;</li>
+<li>human scientists do all the hands-on laboratory work, and having the
+AI model control laboratory equipment is an aim, not current
+practice.</li>
+</ul>
+<p>By its own description, the company’s wider life-sciences unit
+includes drug discovery, but nothing I read shows where that work takes
+place. Going by the company’s statements alone, the laboratory falls
+outside the high- and maximum-containment facilities that the biosafety
+sources I read study.</p>
+<p>No independent inspection, permit, registration or biosafety
+committee record was found. The two US oversight regimes considered here
+are triggered by holding a listed biological agent or receiving federal
+life-sciences funding. The company’s statements bear only on the first,
+and nothing read settles the second, so whether the company running the
+laboratory falls under those rules is undetermined. No measure was found
+of how the laboratory has affected when any therapy reaches patients.
+That absence does not show the laboratory is irrelevant to
+therapies.</p>
+</section>
+<section id="four-conditions-reported-one-at-a-time" class="level3">
+<h3>Four conditions, reported one at a time</h3>
+<p>Research on AI-directed laboratories names one way such a facility
+could lower the barrier of hands-on skill that misuse would otherwise
+need. It also notes that this has not been tested. Whether technical
+capability or hands-on skill is what holds misuse back was already
+contested before AI. On my summary of that research, carrying the
+concern over to a particular facility takes four conditions. I report
+each against the company’s account and do not combine them:</p>
+<ol type="1">
+<li>Biological rather than chemical work: met.</li>
+<li>Automation that replaces skilled hands rather than supervising them:
+not met as the company reports it, since humans do the bench work and
+model direction is only an aim.</li>
+<li>Carrying out experiments specified by outsiders: unknown, since
+nothing read addresses it.</li>
+<li>Work with agents close to those this research is concerned with: not
+met as the company reports it.</li>
+</ol>
+<p>If humans do the bench work as reported, the route this research
+names does not apply to that work. That would not rule out AI
+assistance, or every effect on hands-on skill. The checklist also leaves
+out one route: laboratory results feeding into model training or
+testing. That route would enter Part 8’s comparison only if it changed
+how much capability a countermeasure or misuse needs (their capability
+distances).</p>
+<p>I do not ask whether this laboratory is safe, or safer than a public
+one, because no source found can answer that. The question is narrower.
+Suppose a developer-owned laboratory changes how much capability a
+countermeasure needs and how much capability misuse needs. At a fixed
+speed of progress, does that pair of changes lower misuse harm? Part 8
+gives the model’s answer. Nothing here says which distance the reported
+laboratory moves, by how much, or how often accidents or releases might
+happen there.</p>
+</section>
+</section>
+<section
+id="part-3.-seven-bodies-of-research-each-stop-short-of-the-question"
+class="level2">
+<h2>Part 3. Seven bodies of research each stop short of the
+question</h2>
+<p>The search covered seven literatures. Each establishes something, and
+each stops somewhere.</p>
+<p><strong>Growth, catastrophe and speed.</strong> This is the research
+<a
+href="/research/running-through-the-rain?from=running-toward-the-clinic&amp;at=xl-2"
+id="xl-2"><em>Running Through the Rain</em></a> builds on. It puts lives
+saved and catastrophic risk in one unit, which is what makes a ledger of
+healthy years possible. But it treats catastrophe as a generic one-time
+event, not as a danger tied to the capability that produces the gain.
+Its finding that catastrophe costs multiply while health benefits merely
+add up holds only under specific assumptions about consumption and
+attitudes to risk. Its strongest objection to haste says new capability
+is best adopted gradually when damage grows with capability and society
+learns along the way. That objection rests on learning, which the model
+in that paper does not include.</p>
+<p><strong>AI and biological misuse.</strong> The empirical work stops
+at how well people perform tasks with and without models (Part 11). No
+source read estimates harm per unit of capability. No real-world misuse
+harm is recorded, though one developer reports disrupting attempts.
+Interests run in both directions, and I disclose them rather than adjust
+my evidence grades (STRONG, MODERATE or WEAK) to account for them:</p>
+<ul>
+<li>five of the eight controlled trials are developers testing their own
+models;</li>
+<li>the physical-laboratory trial was partly funded by the Frontier
+Model Forum and Sentinel Bio;</li>
+<li>the authors of the virology benchmark, a test of knowledge about
+viruses, work at biosecurity organisations (SecureBio and the Center for
+AI Safety);</li>
+<li>the review that finds no recorded harm is led from Cohere For AI,
+with a co-author at Mistral AI alongside academics, and it criticises
+how immature and opaque the studies are;</li>
+<li>the report of disrupted plots is a company’s account of its own
+product.</li>
+</ul>
+<p>None of these affiliations invalidates a study’s design. All of them
+are a reason not to treat agreement within one camp as independent
+confirmation.</p>
+<p><strong>Laboratory safety and research with both beneficial and
+harmful uses.</strong> The legal sources say precisely when oversight
+applies. US rules reach a laboratory through a listed agent or federal
+research funding. Canada licenses the activity whoever pays for it, and
+the treaty read sets duties for each country without checks on
+individual facilities. The biosafety record read gives no accident rate:
+two published calculations on one dataset estimate different quantities,
+and no rate broken down by type of operator was found.</p>
+<p><strong>Cyberattacks on health systems.</strong> One study that can
+show cause and effect finds that hospital ransomware attacks reduce the
+number of inpatients and raise in-hospital deaths among patients already
+admitted. Studies of single incidents detect no difference in death
+rates. No source read converts these outcomes into healthy years. What
+is measured is harm to existing care. Only one abstract, on disrupted
+clinical trials, bears on delays to a new therapy.</p>
+<p><strong>Offence, defence and countermeasures.</strong> Formal theory
+makes the balance between attack and defence depend on how much each
+side invests, not on a fixed property of the field, and it does not
+model biology. The one study that asks the biological question directly
+finds attackers favoured on four of five asymmetries. It does no
+quantitative analysis and, by choice, limits defence to pharmaceuticals.
+In the sources read, countermeasure milestones are dated for one vaccine
+programme. One mathematical model gives a condition under which
+isolation alone controls an outbreak, but that is not a general limit on
+how well defence can do.</p>
+<p><strong>Trust and ownership.</strong> Economics frames the question
+of who should own a facility around quality that contracts cannot
+specify and how easily the operator can be replaced, not around who is
+inherently trustworthy. Public ownership does not remove insider risk.
+The two pathogen releases these sources attribute to anyone both trace
+to public military facilities. One is the 2001 mailings, attributed to
+an insider in a prosecutors’ summary that was never tested at trial. A
+National Academies review concluded that the scientific evidence alone
+could not settle their origin. The other attribution was read only in
+abstract. Public-opinion surveys measure perceived legitimacy, not
+safety, and no study comparing safety outcomes at private and public
+life-science facilities was found.</p>
+<p><strong>The benefit premise.</strong> Part 13 reviews discovery
+speed-ups, waits for trials and uptake, success rates, narrow clinical
+tools, and the lack of any estimate of health gained across a
+population.</p>
+<p>None of the sources read models health benefits and biological misuse
+together in health units. None settles how the danger of misuse is set,
+either.</p>
+</section>
+<section
+id="part-4.-one-yardstick-every-healthy-year-gained-or-lost-counted-once"
+class="level2">
+<h2>Part 4. One yardstick: every healthy year gained or lost, counted
+once</h2>
+<details class="fold"><summary><span class="q">What is a year of healthy life?</span></summary><div class="fold-body">
+<p>The technical paper’s unit is the disability-adjusted life year, or
+DALY. One DALY is one year of healthy life lost. Using one unit for
+benefits and harms is what lets them be set against each other in a
+single ledger.</p>
+</div></details>
+<section
+id="the-earlier-model-supplies-a-speed-threshold-and-a-health-balance"
+class="level3">
+<h3>The earlier model supplies a speed threshold and a health
+balance</h3>
+<p>I take two tools from <a
+href="/research/running-through-the-rain?from=running-toward-the-clinic&amp;at=xl-3"
+id="xl-3"><em>Running Through the Rain</em></a>. The first is a count of
+cyber losses with a speed threshold. In that model speed does two
+opposing things: it makes attacks more frequent, and it can shorten the
+period of exposure to them. The model assumes that the attack rate
+starts above zero and rises with speed, that adoption takes a fixed
+amount of time and can run alongside capability building, and that a
+separate contribution to expected losses stays fixed as speed changes.
+Speeding up then lowers cyber loss only under two conditions. The length
+of the exposed period must be set by how much capability must still be
+built, because that is the part speed shortens. And, at the speed being
+examined, the attack rate must be rising less than proportionally with
+speed. Once a fixed adoption time sets the length of the period instead,
+speeding up only raises loss, because the attack rate rises and the
+period gets no shorter.</p>
+<p>The second tool is a health balance. A therapy delivers a steady flow
+of healthy years from the day it arrives to the end of a counted window,
+and that flow is set against cyber losses. Each wait in that model has
+two parts. One is set by capability, which speed shortens. The other is
+set by adoption (trials, approval, uptake), which speed does not
+shorten. For both the cyber and therapy clocks, any part of adoption
+that runs in parallel can finish during capability building. The clock
+still has to allow for whichever takes longer, then add any adoption
+work that can start only once the capability is ready. That model also
+offers a second way of describing the danger, which Part 5 takes up.</p>
+</section>
+<section id="what-the-ledger-adds-up" class="level3">
+<h3>What the ledger adds up</h3>
+<p>The ledger compares an intervention with a baseline over a window of
+years. Its entries are:</p>
+<ul>
+<li><strong>Therapy benefit:</strong> a yearly flow of healthy years if
+the therapy works, times the probability that a candidate found with AI
+reaches patients. It is counted from arrival to the end of the window,
+with a reduction for any benefit lost because a developer-owned
+laboratory withholds findings from outside researchers.</li>
+<li><strong>Delivery losses:</strong> benefit lost when hospital outages
+interrupt patients on the new therapy, and trial delays caused by
+cyberattacks, which push the therapy’s arrival later.</li>
+<li><strong>Baseline care lost</strong> in hospital attacks.</li>
+<li><strong>Biological harms:</strong> deliberate misuse, releases from
+facilities, and harm to facility workers.</li>
+<li><strong>Two further entries:</strong> gains from countermeasures
+against natural outbreaks, and harm from clean-up after attacks.</li>
+</ul>
+<p>Cyber harm outside the health system is left out of the ledger. Two
+assumptions matter later. First, the success probability is fixed at the
+point where the benefit becomes possible, so it does not change with
+speed. Second, misuse and facility releases share one severity class,
+with a fixed loss per event.</p>
+</section>
+<section id="each-life-is-counted-once" class="level3">
+<h3>Each life is counted once</h3>
+<p>The accounting rule is that double counting concerns lives, not
+causes. Take a hospital attack. The total harm to patients during the
+outage is split once, into baseline care lost and the extra benefit
+forgone from the new therapy. Each lost year of healthy life goes into
+one of the two, never both. In the same way, each biological event goes
+into one pathway only: misuse, facility release, or harm to facility
+workers. Simply adding up the entries is an approximation. It holds for
+small changes in expected losses that do not overlap.</p>
+<figure id="fig-1"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/7d7cdea5-5313-4fda-a642-fecaed4e84a8/running-toward-the-clinic-01-2ec5171b.png" width="1371" height="891" alt="Figure 1. Where each lost or gained year of healthy life is counted. Rows are twelve health changes, grouped under six channels, and columns are the ledger's entries. Dots mark where each change is counted, and crosses mark the second places it is kept out of to avoid double counting."><figcaption><strong>Figure 1.</strong> Where each lost or gained year of healthy
+life is counted. Rows are twelve health changes, grouped under six
+channels, and columns are the ledger’s entries. Dots mark where each
+change is counted, and crosses mark the second places it is kept out of
+to avoid double counting.</figcaption></figure>
+<p>Figure 1 lays out the rule. It is an accounting rule, true because of
+how the ledger is built, not a finding about the world.</p>
+</section>
+<section id="six-interventions-each-moving-named-pieces" class="level3">
+<h3>Six interventions, each moving named pieces</h3>
+<p>The model compares six interventions. Each one moves named quantities
+and, by assumption, holds everything else fixed:</p>
+<ul>
+<li><strong>I1</strong>, the speed of progress;</li>
+<li><strong>I2</strong>, release, which moves the misuse danger;</li>
+<li><strong>I3</strong>, a developer-owned laboratory, which moves
+facility releases and worker harm, moves withholding, and may move the
+success probability and the capability distances for a therapy, a
+countermeasure and misuse;</li>
+<li><strong>I4</strong>, a public or academic equivalent, which moves
+facility releases and worker harm and is assumed to withhold
+nothing;</li>
+<li><strong>I5</strong>, a countermeasure programme, which moves how
+long deployment takes, the share of adoption that runs after capability
+arrives, and how much capability the countermeasure needs;</li>
+<li><strong>I6</strong>, oversight, and screening at the point where
+digital designs become physical material, which moves facility event
+rates or the misuse danger.</li>
+</ul>
+<p>The comparison of I3 with I4 is lopsided. Withholding costs I3 some
+benefit, but I4’s openness carries no cost for spreading dual-use
+knowledge. With openness costed on one side only, the ledger supports no
+comparison of I3 with I4.</p>
+</section>
+<section id="four-clocks-run-at-one-speed" class="level3">
+<h3>Four clocks run at one speed</h3>
+<p>One speed of progress moves four capability distances: the one cyber
+attackers need, the one a therapy needs, the one misuse needs, and the
+one a countermeasure needs (Figure 2). Misuse capability arrives once
+progress has covered its distance. A countermeasure arrives after two
+waits: a capability part, which speed shortens, and an adoption part,
+which it does not. When the capability part is what holds the
+countermeasure back, in the technical paper it is on its <em>capability
+branch</em>. When adoption holds it back, it is on its <em>adoption
+branch</em>.</p>
+<p>When the countermeasure lands, the danger of misuse steps to a
+constant leftover level. Complete closure means the leftover is zero.
+That step to a constant leftover is an assumption of the model. Because
+the countermeasure’s clock starts at the beginning, the model covers
+only countermeasures that do not have to wait for a particular agent to
+be identified.</p>
+<figure id="fig-2"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/081a99b8-f057-4013-995d-90275098f847/running-toward-the-clinic-02-6ff74df7.png" width="1312" height="571" loading="lazy" decoding="async" alt="Figure 2. The model's clocks at two speeds. Each clock waits on a capability distance that speed compresses (dark) and an adoption part that speed does not (hatched). The benefit arrives and flows until the window ends; misuse capability arrives and runs until a defence lowers it (shaded). Schematic"><figcaption><strong>Figure 2.</strong> The model’s clocks at two speeds. Each
+clock waits on a capability distance that speed compresses (dark) and an
+adoption part that speed does not (hatched). The benefit arrives and
+flows until the window ends; misuse capability arrives and runs until a
+defence lowers it (shaded). Schematic definitions.</figcaption></figure>
+</section>
+<section id="how-bad-each-event-is-stays-fixed" class="level3">
+<h3>How bad each event is stays fixed</h3>
+<p>In the model, how often misuse events happen can depend on the level
+of capability or on how fast capability advances. The loss per event
+stays fixed (Figure 3). Because the ledger adds up expected healthy
+years, an event that is occasionally enormous still enters through its
+average loss. That holds as long as the average is finite and each
+event’s size is unrelated to how many events occur. What holding the
+loss fixed leaves out is severity that rises with capability, which is
+the channel the catastrophe literature emphasises.</p>
+<figure id="fig-3"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/0a35b75e-9aac-4989-b2e3-6428b8019868/running-toward-the-clinic-03-9899f090.png" width="1213" height="487" loading="lazy" decoding="async" alt="Figure 3. What the model assumes: capability sets how often, not how badly. The event rate rises with capability (a), while the loss per event is held constant (b). The dashed curve is the rising-severity channel the catastrophe literature emphasises, left open here. Schematic."><figcaption><strong>Figure 3.</strong> What the model assumes: capability sets
+how often, not how badly. The event rate rises with capability (a),
+while the loss per event is held constant (b). The dashed curve is the
+rising-severity channel the catastrophe literature emphasises, left open
+here. Schematic.</figcaption></figure>
+</section>
+<section id="the-counting-window-leans-toward-harms" class="level3">
+<h3>The counting window leans toward harms</h3>
+<p>How long the window runs is a modelling choice. Each death inside it
+is booked, undiscounted, on the date it happens, with all the life-years
+it costs, including years that fall after the window ends. That keeps
+the loss per event constant. An ongoing undiscounted benefit flow, by
+contrast, has a finite value only if it is cut off at the end of the
+window.</p>
+<p>So life-years lost after the window count in full, while life-years
+gained after it count for nothing (Figure 4). Every undiscounted
+comparison that sets such death losses, from misuse, hospitals or
+facilities, against a benefit cut off at the window is tilted toward the
+harms.</p>
+<figure id="fig-4"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/ee7f2808-e4b2-40c7-a2c6-58f4fbc728a0/running-toward-the-clinic-04-21fca224.png" width="1402" height="520" loading="lazy" decoding="async" alt="Figure 4. The window treats gains and losses differently. Each death in the hospital and misuse channels is booked at its date with all its life-years, even those after the window ends, whereas the therapy benefit flows only until the window ends. In an undiscounted balance, that asymmetry favours t"><figcaption><strong>Figure 4.</strong> The window treats gains and losses
+differently. Each death in the hospital and misuse channels is booked at
+its date with all its life-years, even those after the window ends,
+whereas the therapy benefit flows only until the window ends. In an
+undiscounted balance, that asymmetry favours the harms. Schematic.</figcaption></figure>
+</section>
+</section>
+<section id="part-5.-three-modelling-choices-that-no-source-settles"
+class="level2">
+<h2>Part 5. Three modelling choices that no source settles</h2>
+<p>Three times, the biological problem forces a modelling decision that
+no source in my search settles. Each time I carry both options side by
+side, as equals. That is a stance about how to model, not a reading of
+what the field has found.</p>
+<section
+id="is-danger-set-by-how-far-capability-has-got-or-by-how-fast-it-is-moving"
+class="level3">
+<h3>Is danger set by how far capability has got, or by how fast it is
+moving?</h3>
+<p>Another analogy, and only an analogy: a mountain road at night. On
+one view, the danger is the altitude. The higher you climb, the narrower
+the road, whatever your speed. On the other view, the danger is the
+driving: what threatens you is how fast you take the bends.</p>
+<p>The first choice is the same fork, applied to misuse. On the
+<strong>level reading</strong> (the technical paper’s <em>level-set</em>
+specification), danger depends on the capability level reached. As
+capability climbs to the misuse threshold, danger follows the level
+reached and then holds at a plateau once the threshold is reached. On
+the <strong>speed reading</strong> (<em>speed-set</em>), danger depends
+on the speed of advance and stays constant over the exposed period at
+any given speed. <a
+href="/research/running-through-the-rain?from=running-toward-the-clinic&amp;at=xl-4#part-4.-does-speed-help-once-fixing-is-the-bottleneck"
+id="xl-4"><em>Running Through the Rain</em></a> uses the speed form for
+its main results. Under the speed reading, the model assumes that faster
+progress means higher danger.</p>
+<details class="fold"><summary><span class="q">Why would the speed of progress itself make misuse more
+dangerous?</span></summary><div class="fold-body"><p>I do not model a reason. The speed reading is the
+form <em>Running Through the Rain</em> used for its main results, and
+both readings fit the documented evidence. But nothing read settles
+which one holds, and no mechanism behind the speed reading is modelled
+here. So the idea that faster means more dangerous enters as an
+assumption, carried beside the level reading. It is not a finding about
+biology.</p>
+</div></details>
+<figure id="fig-5"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/da124f39-208c-40aa-b27d-a9d99fe1b8be/running-toward-the-clinic-05-cf8e94fd.png" width="1266" height="883" loading="lazy" decoding="async" alt="Figure 5. The two ways of writing down the danger of misuse, each drawn at a slower and a faster speed. Under the level reading (a, c), danger is set by the capability reached and levels off at a plateau. Under the speed reading (b, d), it is set by speed. No source read settles which holds. Schemat"><figcaption><strong>Figure 5.</strong> The two ways of writing down the danger of
+misuse, each drawn at a slower and a faster speed. Under the level
+reading (a, c), danger is set by the capability reached and levels off
+at a plateau. Under the speed reading (b, d), it is set by speed. No
+source read settles which holds. Schematic.</figcaption></figure>
+<p>Figure 5 draws both readings.</p>
+</section>
+<section id="when-does-misuse-danger-start-to-count" class="level3">
+<h3>When does misuse danger start to count?</h3>
+<p>The second choice is about exposure (Figure 6). On one reading,
+danger counts <strong>from the start</strong> (<em>ramp-on</em>), from
+the first day. On the other, it counts <strong>from arrival</strong>
+(<em>arrival-on</em>), only once misuse capability is reached. Under the
+speed reading, counting from the start means full-strength danger before
+the misuse capability even exists. Nothing read settles whether that is
+biologically plausible.</p>
+<p>When comparing the level and speed readings with danger counted from
+arrival, I use a “gated” form of the level reading. That means zero
+danger below the threshold and full danger at it, so that under both
+readings nothing counts before misuse capability arrives. Part 8 asks a
+different question: what happens when a facility moves the threshold
+itself at a fixed speed. Under convention B, the second of two
+conventions set out in the next section, the threshold can move along
+the same smooth danger curve. When danger is counted from arrival, the
+height of the plateau then depends on where the new threshold lies.</p>
+<figure id="fig-6"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/2946f3e8-4cb4-440e-8bab-fb2416bffe94/running-toward-the-clinic-06-84bec0af.png" width="1513" height="551" loading="lazy" decoding="async" alt="Figure 6. When the speed-reading danger starts to run. (a) Counted from the start, faster progress raises loss through higher intensity alone. (b) Counted from arrival, faster progress also makes exposure begin earlier (dotted). Schematic."><figcaption><strong>Figure 6.</strong> When the speed-reading danger starts to
+run. (a) Counted from the start, faster progress raises loss through
+higher intensity alone. (b) Counted from arrival, faster progress also
+makes exposure begin earlier (dotted). Schematic.</figcaption></figure>
+</section>
+<section id="what-does-bringing-misuse-capability-closer-mean"
+class="level3">
+<h3>What does “bringing misuse capability closer” mean?</h3>
+<p>The third choice arises only under the level reading, when a facility
+running at a fixed speed lets misuse begin at a lower capability level.
+What then happens to the danger curve has to be assumed, and I use two
+conventions (Figure 7):</p>
+<ul>
+<li><strong>Convention A</strong> squeezes the whole curve, so danger
+climbs faster to the same plateau. Counted from the start, misuse loss
+rises when the plateau danger is higher than the average danger along
+the climb.</li>
+<li><strong>Convention B</strong> keeps the curve’s shape but stops it
+at the lower threshold. If danger is rising there, the plateau stops
+lower. The threshold now does two jobs: it marks when misuse starts and
+caps how bad it gets. Counted from the start, if danger never falls as
+capability rises, bringing misuse closer lowers loss or leaves it
+unchanged. Counted from arrival, its effect under B could go either
+way.</li>
+</ul>
+<p>Counted from the start, the two conventions give strictly opposite
+effects when plateau danger exceeds the climb’s average and danger is
+still rising at the threshold. That follows from how the conventions are
+defined. Treating B as one meaning of “bringing misuse closer” is my
+modelling choice, and no source found says which describes a real
+facility.</p>
+<figure id="fig-7"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/e46a0887-9da3-4ba5-900b-823d35cb20a5/running-toward-the-clinic-07-721515c9.png" width="1499" height="1050" loading="lazy" decoding="async" alt="Figure 7. Two readings of &quot;a facility brings misuse capability closer,&quot; under the level reading counted from the start at a fixed speed, when misuse arrives before a countermeasure inside the window and the defence date is unaffected. Under convention A (a, c), the squeezed curve reaches t"><figcaption><strong>Figure 7.</strong> Two readings of “a facility brings misuse
+capability closer,” under the level reading counted from the start at a
+fixed speed, when misuse arrives before a countermeasure inside the
+window and the defence date is unaffected. Under convention A (a, c),
+the squeezed curve reaches the same plateau sooner and misuse loss rises
+when the plateau exceeds the climb’s average. Under convention B (b, d),
+danger at each level stays put, the plateau stops lower, and misuse loss
+falls when danger is still rising at the threshold. Schematic.</figcaption></figure>
+<p>Figure 8 summarises which results each choice touches. Parts 6 to 10
+go through them.</p>
+<figure id="fig-8"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/0e9379b8-65b4-4ce6-a7d4-8f950ee019bf/running-toward-the-clinic-08-0bae5414.png" width="1602" height="752" loading="lazy" decoding="async" alt="Figure 8. What the three choices do and do not touch. Filled cells hold whichever way that choice goes (for the defence-distance result, in form only); cells marked &quot;depends&quot; vary. The grid summarises my claims; the technical paper's appendix records how each is supported."><figcaption><strong>Figure 8.</strong> What the three choices do and do not
+touch. Filled cells hold whichever way that choice goes (for the
+defence-distance result, in form only); cells marked “depends” vary. The
+grid summarises my claims; the technical paper’s appendix records how
+each is supported.</figcaption></figure>
+</section>
+</section>
+<section
+id="part-6.-without-a-defence-faster-progress-can-add-misuse-harm"
+class="level2">
+<h2>Part 6. Without a defence, faster progress can add misuse harm</h2>
+<section id="faster-progress-lengthens-the-time-at-full-danger"
+class="level3">
+<h3>Faster progress lengthens the time at full danger</h3>
+<p>Under the level reading, danger follows capability up to the misuse
+threshold, then stays at a plateau. Suppose the threshold is reached
+inside the window and no defence ever lowers the danger. In the
+technical paper this is the plateau result, R2. Faster progress shortens
+the climb and lengthens the plateau by exactly the same amount of time
+(Figure 9). In effect, it swaps time spent at the climb’s average danger
+for time spent at the plateau’s full danger.</p>
+<p>In the model, that swap adds misuse loss whenever the danger at the
+threshold is higher than its average along the climb. If danger never
+falls as capability rises, the effect is never negative. It is strictly
+positive if, in addition, danger has no jumps and is not flat, or in any
+case whenever the plateau exceeds the climb’s average. With discounting,
+the effect is still never negative as long as danger never falls.</p>
+<p>The speed reading points the same way. Counted from the start, faster
+progress raises misuse loss whenever danger rises with speed, as the
+model assumes. The effect is zero at a speed where danger has no
+immediate response to a small change in speed. Counted from arrival,
+earlier arrival also lengthens exposure, so the effect is positive
+whenever danger does not fall with speed, and it stays positive under
+discounting. Both plateau results apply the algebra of <a
+href="/research/running-through-the-rain?from=running-toward-the-clinic&amp;at=xl-5"
+id="xl-5"><em>Running Through the Rain</em></a> to misuse.</p>
+<figure id="fig-9"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/1b2ac0d2-3647-4736-a44e-df3de95a8c31/running-toward-the-clinic-09-0e3fab2f.png" width="1265" height="525" loading="lazy" decoding="async" alt="Figure 9. The plateau result, under the level reading, with misuse capability reached inside the window and no defence. Faster progress (a, b) swaps time on the climb at average danger for time on the plateau at full danger. That adds misuse loss when the plateau's danger exceeds the climb's average"><figcaption><strong>Figure 9.</strong> The plateau result, under the level
+reading, with misuse capability reached inside the window and no
+defence. Faster progress (a, b) swaps time on the climb at average
+danger for time on the plateau at full danger. That adds misuse loss
+when the plateau’s danger exceeds the climb’s average. Under the speed
+reading counted from the start, loss also rises, provided danger rises
+with speed. Schematic.</figcaption></figure>
+</section>
+<section
+id="with-a-therapy-in-the-ledger-the-test-is-benefit-against-misuse"
+class="level3">
+<h3>With a therapy in the ledger, the test is benefit against
+misuse</h3>
+<p>Now set the therapy beside misuse, under these conditions:</p>
+<ul>
+<li>the therapy waits on capability and arrives inside the window;</li>
+<li>misuse capability arrives inside the window, and nothing closes
+it;</li>
+<li>nothing is withheld, trial delays do not change with speed, and
+every other effect is set aside.</li>
+</ul>
+<p>In the model, speeding up then improves the balance if and only if
+the healthy years gained from the therapy’s earlier arrival exceed the
+added misuse loss, also counted in healthy years. When danger is counted
+from arrival, this holds under the speed reading and under the gated
+level reading.</p>
+<p>Under the level reading counted from the start, the test compares two
+products, and speeding up improves the balance if and only if the first
+is larger. The first, on the benefit side, is the therapy’s expected
+yearly benefit times the capability distance the therapy needs. The
+second, on the misuse side, is the loss per misuse event, times the
+misuse distance, times how far the plateau’s danger exceeds the climb’s
+average. This test does not depend on speed, on the window’s length, or
+on how strongly danger responds to speed. Under the speed reading
+counted from the start, by contrast, the misuse side grows with the
+window’s length and with danger’s response to speed. So lengthening the
+window can turn the speed reading’s verdict against acceleration.</p>
+<details class="fold"><summary><span class="q">Why would a longer counting window matter under one reading
+and not the other?</span></summary><div class="fold-body"><p>It comes down to when the extra danger runs.
+Take the conditions above. The therapy waits on capability and arrives
+inside the window. Misuse capability arrives inside it and nothing
+closes it. Nothing is withheld, trial delays stay fixed as speed
+changes, and every other effect is set aside. Also count future years
+the same as present ones. For a small speed-up, the therapy gains its
+expected yearly benefit times the time by which its arrival comes
+forward, and that gain does not depend on the window’s length. Under the
+speed reading counted from the start, danger rises with speed on every
+date in the window, so the added misuse loss grows with each year the
+window adds. Under the level reading counted from the start, faster
+progress only swaps time on the climb for the same amount of time on the
+plateau. That swap does not change when the window ends later. These are
+results within the model. How long the window runs is a modelling
+choice, not something measured.</p>
+</div></details>
+</section>
+<section id="faster-progress-can-pull-a-distant-danger-into-the-window"
+class="level3">
+<h3>Faster progress can pull a distant danger into the window</h3>
+<p>Now suppose the misuse threshold lies beyond what progress reaches at
+the current speed before the window closes (the truncation result, R1).
+Under the level reading, faster progress reaches higher capability
+levels before the window closes. So danger that used to lie beyond the
+window is pulled into the count (Figure 10). If danger never falls as
+capability rises, this never lowers loss. When danger has no jump at the
+threshold, the effect of a small change in speed joins the plateau
+result smoothly as misuse capability starts to arrive inside the
+window.</p>
+<p>Under the speed reading this mechanism does not exist, because danger
+is not tied to a level. Counted from arrival, misuse loss stays at zero
+as long as the threshold lies beyond the window, because exposure never
+starts inside it. Once misuse capability first arrives at the very end
+of the window, the plateau calculation begins to count the effect of
+speed on bringing exposure forward. Counted from the start, faster
+progress does raise loss, but only through higher intensity, and the
+misuse distance plays no part. The level reading in its gated form,
+counted from arrival, also gives zero misuse loss while the threshold
+lies beyond the window. So truncation is a result of the level reading
+counted from the start. It also needs a window that ends, because if the
+window never ended, any positive speed would reach the threshold
+eventually.</p>
+<figure id="fig-10"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/e2c89abd-3af6-40a5-8653-21ada5be5b29/running-toward-the-clinic-10-7b5621ca.png" width="1630" height="604" loading="lazy" decoding="async" alt="Figure 10. Truncation, when the misuse threshold lies beyond what the window reaches. Under the level reading counted from the start, faster progress reaches higher capability within the window (a), stays above the slower path at every date (b), and never lowers loss when danger never falls. Under t"><figcaption><strong>Figure 10.</strong> Truncation, when the misuse threshold
+lies beyond what the window reaches. Under the level reading counted
+from the start, faster progress reaches higher capability within the
+window (a), stays above the slower path at every date (b), and never
+lowers loss when danger never falls. Under the speed reading (c), loss
+counted from the start rises through intensity alone, and loss counted
+from arrival is zero until the threshold falls inside the window.
+Schematic.</figcaption></figure>
+<p>Beyond the borrowed algebra, four things are new here. They are
+truncation under the level reading counted from the start, the moving
+defence date in Part 7, the disagreement between the two readings in
+Part 10, and the linking of misuse with the benefit and hospital
+channels.</p>
+</section>
+</section>
+<section
+id="part-7.-when-a-defence-is-on-its-way-whether-speed-helps-turns-on-a-race"
+class="level2">
+<h2>Part 7. When a defence is on its way, whether speed helps turns on a
+race</h2>
+<p>Now suppose a countermeasure steps the danger of misuse to a leftover
+level on the day it is deployed. In the technical paper, the timing of
+this is the defence clock, R3. Three conditions apply: misuse capability
+arrives no later than the countermeasure, the countermeasure lands
+inside the window, and the leftover level is fixed. The timing order
+must hold for nearby speeds as well. If the two dates coincide only at
+one speed and their order changes there, the result covers the effect
+from the side where misuse arrives first. Because the defence clock
+starts at the beginning, the result covers only countermeasures that do
+not have to wait for a particular agent to be identified. For a
+countermeasure aimed at one particular pathogen, the result is open.</p>
+<section id="under-the-level-reading-two-distances-race" class="level3">
+<h3>Under the level reading, two distances race</h3>
+<p>Speeding up now does two things. It brings the countermeasure
+forward, which ends exposure to the pre-defence danger sooner. Some
+danger may remain after deployment. It also brings misuse capability
+forward, which swaps climb for plateau, as in Part 6.</p>
+<p>Suppose the countermeasure needs its own amount of capability, its
+<em>defence distance</em>, and is still waiting on capability. Each
+effect is then a distance times a change in danger. The distance counts
+because the same small percentage increase in speed saves more time on a
+longer wait. In the model, faster progress lowers misuse loss if and
+only if the product on the countermeasure’s side is larger than the
+product on the misuse side:</p>
+<ul>
+<li><strong>the countermeasure’s side:</strong> the defence distance,
+times the danger the countermeasure removes (plateau danger minus
+leftover);</li>
+<li><strong>the misuse side:</strong> the misuse distance, times how far
+plateau danger exceeds the climb’s average.</li>
+</ul>
+<p>It is a weighted race between two capability distances (Figure 11).
+The countermeasure may instead be paced by the misuse distance itself,
+meaning that it waits on the same amount of capability that misuse
+needs. The two distances are then equal, so only the danger levels
+matter: on the capability branch, speeding up lowers loss when the
+leftover danger is below the climb’s average.</p>
+<figure id="fig-11"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/2954c521-9374-4b83-b8b9-4afcdf03963d/running-toward-the-clinic-11-e6e83672.png" width="1507" height="1027" loading="lazy" decoding="async" alt="Figure 11. The defence race under the level reading (convention A). The countermeasure waits on its own capability distance, lands after misuse capability arrives and inside the window, and plateau danger is above the leftover. Speed lowers misuse loss when the defence distance is above a threshold "><figcaption><strong>Figure 11.</strong> The defence race under the level reading
+(convention A). The countermeasure waits on its own capability distance,
+lands after misuse capability arrives and inside the window, and plateau
+danger is above the leftover. Speed lowers misuse loss when the defence
+distance is above a threshold set by the misuse distance and the two
+danger gaps (c). It raises loss below that threshold, and also once the
+countermeasure is waiting on adoption (dotted, when the plateau exceeds
+the climb’s average). Schematic.</figcaption></figure>
+</section>
+<section id="under-the-speed-reading-two-ratios-race" class="level3">
+<h3>Under the speed reading, two ratios race</h3>
+<p>Counted from the start, speed has two effects under the speed
+reading. It makes the danger more intense, and, while the countermeasure
+is waiting on capability, it brings the countermeasure forward. The race
+becomes a comparison of two ratios, one for each effect (Figure 12). The
+first is how strongly danger responds to speed: the proportional change
+in danger compared with a very small proportional change in speed. In
+the technical paper this is the <em>elasticity</em>. The second is how
+much speed gains through the countermeasure: the share of its wait that
+capability sets, which is the part speed can shorten, multiplied by the
+share of the danger it removes. In the model, speeding up lowers misuse
+loss if and only if the first ratio is smaller than the second.</p>
+<p>When the countermeasure has its own defence distance, the misuse
+distance drops out of this test altogether (when defence is paced by the
+misuse distance, that distance enters the capability share of the wait).
+With complete closure, no adoption delay left once capability is in
+hand, and the countermeasure waiting on capability, the test reduces to
+the one in <a
+href="/research/running-through-the-rain?from=running-toward-the-clinic&amp;at=xl-6#past-a-point-going-faster-only-adds-risk"
+id="xl-6"><em>Running Through the Rain</em></a>: danger must rise less
+than proportionally with speed.</p>
+<figure id="fig-12"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/c4ad3d8a-3222-451e-90bc-14e8f4da5e22/running-toward-the-clinic-12-b4fc306f.png" width="1157" height="665" loading="lazy" decoding="async" alt="Figure 12. The defence race under the speed reading counted from the start, with the countermeasure on its own distance. Speeding up lowers misuse loss when danger's response to speed is below the capability share of the deployment wait, scaled by the share of danger removed. The misuse distance dro"><figcaption><strong>Figure 12.</strong> The defence race under the speed reading
+counted from the start, with the countermeasure on its own distance.
+Speeding up lowers misuse loss when danger’s response to speed is below
+the capability share of the deployment wait, scaled by the share of
+danger removed. The misuse distance drops out (counted from arrival, it
+comes back in). Three leftover levels are drawn. Schematic.</figcaption></figure>
+<p>Counted from arrival, the misuse distance comes back in, because
+earlier arrival starts the exposure sooner. While the countermeasure
+waits on capability, lands after misuse arrives, and lowers danger,
+speeding up has one effect that lowers loss, bringing the countermeasure
+forward, and two that raise it: exposure starts sooner, and the danger
+is more intense. Suppose the countermeasure is still waiting on its own
+capability and lands after misuse arrives. Speeding up then lowers loss
+if and only if danger’s response to speed is below a threshold. To find
+the threshold, take the wait for defence capability and multiply it by
+the share of danger the countermeasure removes. Subtract the wait for
+misuse capability, then divide the result by the exposed time between
+misuse arrival and deployment. With complete closure, speeding up can
+lower misuse loss only if the defence distance exceeds the misuse
+distance. If the defence and misuse arrival dates cross, the effect of
+speed changes abruptly at the crossing unless no adoption work remains
+after defence capability is ready or the countermeasure leaves the
+danger unchanged there. When the countermeasure is paced by the misuse
+distance and is waiting on capability, speeding up never lowers misuse
+loss.</p>
+</section>
+<section
+id="where-the-countermeasure-waits-on-adoption-both-readings-agree-that-speed-hurts"
+class="level3">
+<h3>Where the countermeasure waits on adoption, both readings agree that
+speed hurts</h3>
+<p>Once the countermeasure is waiting on adoption, speed cannot bring it
+any sooner. In the model, faster progress then raises misuse loss under
+both readings. Under the level reading this holds when the plateau
+exceeds the climb’s average. Under the speed reading it holds whenever
+danger rises with speed, however exposure is counted. If the leftover
+danger itself responds to speed, each test gains an extra term.</p>
+<p>What if danger has both a level part and a speed part? Counted from
+the start, with complete closure, a threshold of the same kind still
+exists: danger’s response to speed set against a share of the wait. On
+the plateau with no defence, though, no such threshold exists. There, if
+the misuse distance is positive and the level part never falls, no
+positive response to speed lets acceleration lower loss.</p>
+</section>
+</section>
+<section
+id="part-8.-at-a-fixed-speed-a-laboratorys-effect-depends-on-which-distance-it-moves"
+class="level2">
+<h2>Part 8. At a fixed speed, a laboratory’s effect depends on which
+distance it moves</h2>
+<p>Now hold speed fixed. Ask how a laboratory that changes the defence
+distance and the misuse distance moves misuse loss. The conditions
+are:</p>
+<ul>
+<li>misuse capability arrives before the countermeasure, which lands
+inside the window;</li>
+<li>the countermeasure’s date does not depend on the misuse distance,
+and the leftover level is fixed;</li>
+<li>there is one severity class with a fixed loss per event;</li>
+<li>the changes stay away from the switch points where a different wait
+becomes the binding one.</li>
+</ul>
+<section
+id="the-speed-result-and-the-facility-result-do-not-settle-each-other"
+class="level3">
+<h3>The speed result and the facility result do not settle each
+other</h3>
+<p>The race in Part 7 asks how misuse loss responds to speed, and it
+compares the sizes of the two distances. The facility question holds
+speed fixed and asks how misuse loss responds to changes in those
+distances. Under the speed reading, knowing the facility’s effect does
+not tell you the speed result. The facility’s effect does not involve
+danger’s response to speed, while the speed result depends on it. So
+varying that response can flip the speed result while the facility
+result stays put. This holds counted either way. Under the level reading
+with convention A, counted from the start, neither result tells you the
+other: a worked counterexample in the technical paper’s appendix shows
+the independence runs in both directions. It is not shown there for
+convention B or for the level reading counted from arrival.</p>
+<p>One exact link remains. At the margin under convention A, with the
+leftover and the adoption delay held fixed, speeding up by a small
+percentage has the same first-order effect as cutting both distances by
+that percentage. Under the speed reading the same link holds with one
+added term. It counts how much the speed increase changes the intensity
+of danger over the exposed period before deployment. Under convention B
+it fails in general.</p>
+</section>
+<section
+id="shortening-the-defence-distance-has-the-same-form-of-effect-under-every-choice"
+class="level3">
+<h3>Shortening the defence distance has the same form of effect under
+every choice</h3>
+<p>In the model, shortening the defence distance lowers misuse loss if
+and only if two things hold: the countermeasure is waiting on
+capability, and plateau danger exceeds the leftover. This holds under
+both readings, both ways of counting, and both conventions. There is a
+floor, though, below which further cuts buy nothing (Figures 13 and 14).
+Adoption can split into a parallel part that runs alongside capability
+building and a sequential part that waits until capability arrives. Once
+the capability wait falls below the parallel part, adoption is what
+holds the countermeasure back. It is then on its adoption branch. The
+result still holds when coverage builds up gradually, as long as the
+build-up shifts rigidly with the deployment date and finishes before the
+window ends. It changes if coverage is still rising when the window
+ends.</p>
+<p>What stays the same across the choices is the form of the effect and
+the condition for its sign, not its size. The reason is that the defence
+distance moves only one thing, the date the countermeasure lands.</p>
+<figure id="fig-13"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/333ac046-b8ba-460d-894a-109aa6d5ad3f/running-toward-the-clinic-13-f3a8fb3b.png" width="1307" height="520" loading="lazy" decoding="async" alt="Figure 13. The deployment wait, split. On the capability branch, speed compresses the capability part (solid) and leaves the hatched adoption tail, which speed cannot shorten. The adoption floor in Figure 15(b) comes from the parallel part of adoption, which this figure does not draw. Illustrative v"><figcaption><strong>Figure 13.</strong> The deployment wait, split. On the
+capability branch, speed compresses the capability part (solid) and
+leaves the hatched adoption tail, which speed cannot shorten. The
+adoption floor in Figure 15(b) comes from the parallel part of adoption,
+which this figure does not draw. Illustrative values: defence distance
+1.2, adoption tail 1, speeds 0.6 and 1.2.</figcaption></figure>
+<figure id="fig-14"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/41bdfc5d-1a5f-4c87-9d0a-67208d0fd0b8/running-toward-the-clinic-14-87d1e893.png" width="1509" height="624" loading="lazy" decoding="async" alt="Figure 14. The defence-distance effect: one form, and a floor. Misuse loss (a) and its response to the defence distance (b), under both readings and both ways of counting. Above the adoption floor, shortening the distance lowers loss by an amount set by plateau danger minus leftover; below the floor"><figcaption><strong>Figure 14.</strong> The defence-distance effect: one form,
+and a floor. Misuse loss (a) and its response to the defence distance
+(b), under both readings and both ways of counting. Above the adoption
+floor, shortening the distance lowers loss by an amount set by plateau
+danger minus leftover; below the floor the effect is zero.</figcaption></figure>
+</section>
+<section id="shortening-the-misuse-distance-depends-on-every-choice"
+class="level3">
+<h3>Shortening the misuse distance depends on every choice</h3>
+<p>The effect of the misuse distance changes with each choice (Figure
+15(a)):</p>
+<ul>
+<li><strong>Level reading, counted from the start.</strong> Under
+convention A, shortening the misuse distance raises loss when the
+plateau exceeds the climb’s average. While deployment waits on
+capability and plateau danger exceeds the leftover, a laboratory that
+shortens both distances pushes loss in two directions. For that pair of
+cuts to lower loss, the cut to the defence distance, weighted by how
+much danger the defence removes, must outweigh the cut to the misuse
+distance, weighted by how far plateau danger exceeds the climb’s
+average. The defence cut helps only while deployment waits on
+capability. Under convention B, the danger curve stops at the lower
+threshold, so if danger never falls as capability rises, shortening the
+misuse distance lowers loss or leaves it unchanged. So the direction of
+the effect flips between A and B whenever the plateau exceeds the
+climb’s average and danger is still rising at the threshold.</li>
+<li><strong>Level reading, counted from arrival.</strong> Under A,
+shortening the misuse distance raises loss. A pair of cuts lowers loss
+if the defence cut, weighted by the danger the countermeasure removes,
+is larger than the misuse cut, weighted by the full plateau danger. The
+defence cut contributes only while deployment waits on capability. Under
+B, the direction is not fixed, because shortening the misuse distance
+starts exposure sooner but, where danger is rising at the threshold,
+also lowers the plateau. For a small cut, with positive danger at the
+threshold, loss falls if and only if danger rises steeply enough with
+capability there: its proportional response to capability at the
+threshold must exceed the ratio of the time before misuse arrives to the
+time from misuse arrival to deployment.</li>
+<li><strong>If the countermeasure lands before misuse arrives</strong>
+(counted from the start), the effect is zero under B, and under A
+shortening the misuse distance never lowers loss when danger never falls
+as capability rises.</li>
+<li><strong>Speed reading.</strong> Counted from the start, the misuse
+distance has no effect. Counted from arrival, shortening it raises loss.
+The facility lowers misuse loss if the defence cut, weighted by the
+danger the countermeasure removes, outweighs the misuse cut, weighted by
+the full pre-defence danger. The defence cut contributes only while
+deployment waits on capability. The plain rule “cut the defence distance
+by more than the misuse distance” applies only with complete closure and
+a countermeasure waiting on capability.</li>
+</ul>
+<p>Within a single regime, under convention A and under the speed
+reading, these rules hold exactly for changes of any size. Under
+convention B, larger changes have to be worked out in full rather than
+read off the rule. Crossing into a different regime can also reverse a
+prediction, as Figure 15(b) shows.</p>
+<details class="fold"><summary><span class="q">How can cutting both distances by the same share turn a
+predicted fall in harm into a rise?</span></summary><div class="fold-body"><p>The rule is read off at the
+starting point, where the countermeasure is still waiting on capability.
+Take the case Figure 15(b) draws at illustrative values. The
+countermeasure lands after misuse capability arrives and inside the
+window, and the leftover danger is fixed. A large enough cut to the
+defence distance pushes the capability wait below the part of adoption
+that runs alongside it. From then on the countermeasure waits on
+adoption, and further cuts to the defence distance buy nothing. In this
+example the cut to the misuse distance keeps its full effect, so only
+part of the defence cut counts against it. An equal 50 per cent cut then
+turns a predicted fall of 0.325 into a rise of 0.033. Under convention A
+and under the speed reading, the rule holds exactly for changes of any
+size that stay within one regime. Under convention B, larger changes
+have to be worked out in full, even within one regime.</p>
+</div></details>
+<figure id="fig-15"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/ab7ee79c-e0d8-49dc-bd69-abcaa75c8c40/running-toward-the-clinic-15-4daa0597.png" width="1466" height="1351" loading="lazy" decoding="async" alt="Figure 15. The facility comparison at a fixed speed. (a) The boundary between pairs of distance cuts that lower misuse loss (grey) and those that raise it, with zero leftover and the countermeasure waiting on capability. (b) Past the adoption floor (shaded), an equal 50 per cent cut turns a predicte"><figcaption><strong>Figure 15.</strong> The facility comparison at a fixed speed.
+(a) The boundary between pairs of distance cuts that lower misuse loss
+(grey) and those that raise it, with zero leftover and the
+countermeasure waiting on capability. (b) Past the adoption floor
+(shaded), an equal 50 per cent cut turns a predicted fall in misuse loss
+of 0.325 into a rise of 0.033.</figcaption></figure>
+</section>
+</section>
+<section
+id="part-9.-on-the-benefit-side-discounting-shifts-weight-toward-earlier-arrival"
+class="level2">
+<h2>Part 9. On the benefit side, discounting shifts weight toward
+earlier arrival</h2>
+<p>Discounting counts a healthy year that comes sooner as worth more
+than one that comes later. There are two ways to add benefit: make a
+candidate therapy arrive sooner (the <em>timing</em> margin), or raise
+its chance of reaching patients (the <em>probability</em> margin).</p>
+<section
+id="result-b-the-discount-rate-tilts-timing-against-probability"
+class="level3">
+<h3>Result B: the discount rate tilts timing against probability</h3>
+<p>In the model, the more heavily the future is discounted, the more
+arriving sooner is worth compared with a better chance of success
+(Result B, Figure 16(a)). The result covers a therapy with a positive
+expected benefit that is still waiting on capability. Its benefit
+continues indefinitely or flows until a finite window closes, and it
+arrives before the window closes when there is one. Take the extra
+benefit from a very small percentage increase in speed, and divide it by
+the extra benefit from the same percentage increase in the chance of
+success. That ratio rises steadily with the discount rate. Both margins
+shrink as the rate rises, but the probability margin shrinks faster, in
+proportion. Which margin is larger is a separate matter: it depends on
+the size of that ratio, which turns on unmeasured quantities. If the
+therapy waits on adoption instead, the timing margin is zero.</p>
+<p>The two margins work together: a higher chance of success makes
+earlier arrival worth more. The success probability is fixed at the
+point where the benefit becomes possible. If it rose with capability
+beyond that point, speed would gain a second channel to health.</p>
+</section>
+<section
+id="a-benefit-of-fixed-length-gains-nothing-from-arriving-early-unless-it-is-discounted"
+class="level3">
+<h3>A benefit of fixed length gains nothing from arriving early unless
+it is discounted</h3>
+<p>Now take a benefit that lasts a fixed number of years after it
+arrives and is counted in full, ending before the window does.
+Undiscounted, earlier arrival is worth exactly zero. It only slides the
+same block of healthy years earlier in time. With discounting, when the
+therapy waits on capability (with a positive expected benefit), the
+timing margin first rises with the discount rate, at low rates, and then
+falls at higher rates (as long as arrival is after the start). This is
+the technical paper’s Corollary (Figure 16(b)). A benefit cut off at the
+end of the window is different. If the therapy is still waiting on
+capability and arrives before the window ends, earlier arrival raises
+even the undiscounted count, because more of the benefit fits
+inside.</p>
+<figure id="fig-16"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/ae41938f-b442-45c1-bd81-134efb1a24c5/running-toward-the-clinic-16-b542c0e7.png" width="1534" height="561" loading="lazy" decoding="async" alt="Figure 16. The benefit side, with discounting, for a therapy waiting on capability that arrives inside the window. The ratio of the proportional timing and probability margins rises with the discount rate (a), and is zero when the therapy waits on adoption. For a benefit of fixed length counted in f"><figcaption><strong>Figure 16.</strong> The benefit side, with discounting, for a
+therapy waiting on capability that arrives inside the window. The ratio
+of the proportional timing and probability margins rises with the
+discount rate (a), and is zero when the therapy waits on adoption. For a
+benefit of fixed length counted in full (b), the timing margin is zero
+with no discounting and rises at low discount rates.</figcaption></figure>
+</section>
+<section id="no-decision-rule-is-offered" class="level3">
+<h3>No decision rule is offered</h3>
+<p>One observation is my judgment, not a derived result. For a
+fixed-length benefit counted in full, the timing argument for hurrying
+on health grounds relies on discounting the future. It sits beside a
+case for weighing long-run catastrophe heavily. I do not weigh the two
+against each other. Nor do I offer a rule for the whole balance while it
+is unknown, though Part 14 says what I would do on each side of eight
+narrower choices.</p>
+<p>The rule called maximin chooses the option whose worst outcome is
+least bad. Rawls (1971) defends it only under three special conditions:
+knowledge of the likelihoods is very insecure, the chooser cares little
+for gains above the minimum, and the rejected outcomes are unacceptable.
+Gardiner (2006) adopts these as sufficient conditions for a core
+precautionary principle.</p>
+<p>In this setting, a sign that flips between readings shows that no
+option is better under every reading. That alone is not a reason maximin
+cannot apply, and I do not work maximin out. Although the success
+probability at least lies between zero and one (even though it is
+unmeasured), two further limits remain:</p>
+<ul>
+<li>nothing read puts bounds on the benefit flow or on the loss per
+misuse event;</li>
+<li>holding the loss per event fixed leaves out severity that rises with
+capability.</li>
+</ul>
+</section>
+</section>
+<section
+id="part-10.-where-the-two-readings-of-danger-disagree-and-when-that-changes-the-verdict-on-speed"
+class="level2">
+<h2>Part 10. Where the two readings of danger disagree, and when that
+changes the verdict on speed</h2>
+<p>Both readings fit the documented evidence. I ask where they give
+strictly opposite answers on whether speed raises misuse loss, sorting
+the cases into seven rows:</p>
+<ol type="1">
+<li>the plateau, with no defence;</li>
+<li>truncation, with no defence;</li>
+<li>a countermeasure that closes all risk at the moment misuse
+arrives;</li>
+<li>a countermeasure paced by the misuse distance;</li>
+<li>a countermeasure that waits on its own defence distance;</li>
+<li>a countermeasure waiting on adoption;</li>
+<li>the plateau, with the therapy benefit in the ledger.</li>
+</ol>
+<p>Rows 3 to 5 assume the countermeasure is waiting on capability, with
+a fixed leftover. Throughout, danger is assumed to rise with speed under
+the speed reading.</p>
+<section id="counted-from-arrival-only-one-disagreement-remains"
+class="level3">
+<h3>Counted from arrival, only one disagreement remains</h3>
+<p>Counted from arrival, and compared like with like using the gated
+level reading, only row 5 can give opposite answers (Figure 17). Rows 1
+and 4 would need negative danger. Row 2 is zero on both sides, row 3 has
+no version counted from arrival, and in row 6 both readings agree that
+speed hurts. Row 5 survives because the level reading compares two
+distances, while the speed reading compares danger’s response to speed
+with a share of the wait.</p>
+<p>Suppose the two readings’ danger is set equal at the speed in
+question, as a convention for comparing them. Then wherever row 5
+diverges, it is the level reading that favours speed. The same direction
+holds if the defence leaves zero danger, even when the two readings
+start with different hazard levels. With some danger left after
+deployment, letting the two scales differ can reverse that.</p>
+<p>Row 7 asks a different question: how large the therapy benefit must
+be for speeding up to improve the balance. Keep that equal-danger
+convention and count exposure from arrival. Suppose the therapy still
+waits on capability, both arrivals fall inside the window, and a misuse
+event carries a positive loss. The speed reading then sets a higher bar
+for the therapy benefit than the level reading does, because under it
+faster progress also raises the intensity of danger over the exposed
+period. A benefit that falls between the two bars passes the
+level-reading test and fails the speed-reading test, and never the other
+way round.</p>
+<figure id="fig-17"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/3c1421fe-e237-4d69-b498-22351d924bdb/running-toward-the-clinic-17-f04c214b.png" width="1632" height="627" loading="lazy" decoding="async" alt="Figure 17. The seven rows compared like with like. Counted from arrival, with the level reading gated, only row 5 among rows 1 to 6 gives opposite signs for the misuse effect taken alone. Rows 1 and 4 would need negative danger, row 2 is zero on both sides, row 3 exists only counted from the start, "><figcaption><strong>Figure 17.</strong> The seven rows compared like with like.
+Counted from arrival, with the level reading gated, only row 5 among
+rows 1 to 6 gives opposite signs for the misuse effect taken alone. Rows
+1 and 4 would need negative danger, row 2 is zero on both sides, row 3
+exists only counted from the start, and row 6 agrees. Row 7 compares
+thresholds on a therapy benefit. The speed reading sets the higher
+threshold under the equal-danger convention and the conditions in the
+text.</figcaption></figure>
+</section>
+<section
+id="counted-from-the-start-more-disagreements-appear-on-a-shakier-premise"
+class="level3">
+<h3>Counted from the start, more disagreements appear, on a shakier
+premise</h3>
+<p>Counting from the start is the secondary case, because its
+speed-reading premise is unsettled for biology. On that reading, rows 1
+to 5 can all give opposite signs. Rows 1 and 2 do so only if danger
+falls somewhere as capability rises, so for danger that never falls,
+only rows 3 to 5 can disagree. In row 3, with positive average danger
+along the climb, speeding up always lowers loss under the level reading,
+while under the speed reading it raises loss if and only if danger rises
+more than proportionally with speed. In row 4, the two can disagree in
+either direction. Under the level reading, speeding up lowers loss if
+and only if the leftover danger is below the climb’s average. Under the
+speed reading, it lowers loss if and only if danger’s response to speed
+is below the capability share of the wait times the share of danger
+removed. In row 5, reversals happen between two thresholds, one for each
+reading, and do not need danger to rise more than proportionally.</p>
+<p>One rule covers rows 3 to 5, assuming each reading’s pre-defence
+danger exceeds the leftover. Each reading sets its own threshold for the
+capability share of the countermeasure’s wait, and it favours speed if
+and only if that share is above its threshold. When the share lies
+between the two thresholds, the readings disagree. If a reading’s
+leftover exceeds its pre-defence danger instead, the inequality reverses
+for that reading.</p>
+</section>
+<section
+id="opposite-answers-on-misuse-are-not-opposite-verdicts-on-speed"
+class="level3">
+<h3>Opposite answers on misuse are not opposite verdicts on speed</h3>
+<p>Misuse is one entry in a larger ledger. Assume that a small change in
+speed has the same effect on the rest of the ledger under both readings,
+using the same cyber and facility specifications in each comparison.
+Also assume that the loss per misuse event is fixed. Each reading’s
+verdict on speed then sets that common effect against its own misuse
+effect, valued in healthy years. So the two readings rank speed
+oppositely if and only if the net effect of speed on the rest of the
+ledger lies strictly between the two valued misuse effects (Figure 18).
+This holds however exposure is counted, and whether or not the misuse
+signs are opposite.</p>
+<figure id="fig-18"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/8f90eef8-32e7-48cb-900c-c1bf13438d23/running-toward-the-clinic-18-4467f34d.png" width="1192" height="447" loading="lazy" decoding="async" alt="Figure 18. Opposite misuse signs are not opposite rankings of speed. Hold the loss per misuse event fixed and assume that the effect of speed on all other entries is the same under both readings. The verdict flips if and only if that common effect lies strictly between the two readings' effects of s"><figcaption><strong>Figure 18.</strong> Opposite misuse signs are not opposite
+rankings of speed. Hold the loss per misuse event fixed and assume that
+the effect of speed on all other entries is the same under both
+readings. The verdict flips if and only if that common effect lies
+strictly between the two readings’ effects of speed on misuse, valued in
+healthy years.</figcaption></figure>
+<p>In my judgment, counted from arrival and under the equal-danger
+convention, the row 5 disagreement comes down to not knowing how
+strongly danger responds to speed. Without that convention, the relative
+scale of the two readings’ danger also enters. Counted from the start,
+these disagreements may, in my judgment, be a firmer core result than
+the unfinished construction described in Part 12.</p>
+<details class="fold"><summary><span class="q">How are these results checked?</span></summary><div class="fold-body">
+<p>The technical paper’s appendix records how each claim is supported:
+proved by hand, checked by a proof-checking program, computed, or an
+accounting rule. A proof-checking program confirms that a conclusion
+follows from the stated assumptions; it does not confirm that the
+assumptions hold in the world. Several headline results are proved by
+hand rather than by the program: the strict form of the plateau result
+under the level reading, the plateau result under the speed reading
+counted from the start, the defence race under the level reading and
+under the speed reading counted from the start, Result B, and the
+disagreements counted from the start.</p>
+</div></details>
+</section>
+</section>
+<section id="part-11.-the-evidence-on-misuse-stops-at-task-performance"
+class="level2">
+<h2>Part 11. The evidence on misuse stops at task performance</h2>
+<p>Between a capable model and a health loss lie five separate
+claims:</p>
+<ol type="1">
+<li>someone has access to the model;</li>
+<li>someone intends harm;</li>
+<li>the model helps with the relevant tasks;</li>
+<li>misuse actually happens;</li>
+<li>it costs health, in cases, deaths or healthy years.</li>
+</ol>
+<p>The evidence reaches the third link and stops (Figure 19). I grade
+each piece of evidence STRONG, MODERATE or WEAK.</p>
+<figure id="fig-19"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/85430cc9-0353-492c-b425-11b9bdd3827c/running-toward-the-clinic-19-3e4676a1.png" width="1632" height="540" loading="lazy" decoding="async" alt="Figure 19. The chain from a model to a health loss, and where the evidence stops. Each link is a separate claim. Evidence reaches measured task performance: a virology benchmark (STRONG, with no attack probability) and eight controlled trials across seven works, including one randomised planning tri"><figcaption><strong>Figure 19.</strong> The chain from a model to a health loss,
+and where the evidence stops. Each link is a separate claim. Evidence
+reaches measured task performance: a virology benchmark (STRONG, with no
+attack probability) and eight controlled trials across seven works,
+including one randomised planning trial and one randomised laboratory
+trial that detected no statistically significant effect. In the
+laboratory trial, so few participants completed the key tasks that the
+study had limited ability to detect a difference. Beyond that: one
+developer’s report of disrupted attempts (WEAK), no recorded real-world
+harm, and no field standard for the final link.</figcaption></figure>
+<section id="a-strong-benchmark-about-an-examination" class="level3">
+<h3>A strong benchmark, about an examination</h3>
+<p>On a virology benchmark, a publicly available model outperformed 94
+per cent of expert virologists within their own sub-fields. That is
+STRONG as a benchmark result, but it gives no probability of an attack.
+The benchmark and the 2024 RAND trial also tested model generations that
+do not overlap. And the thresholds developers set for their own models
+are governance decisions, not measurements of risk.</p>
+</section>
+<section id="eight-controlled-trials-none-measuring-attack-risk"
+class="level3">
+<h3>Eight controlled trials, none measuring attack risk</h3>
+<p>Across the October 2026 search and a targeted search on 26 November
+2026, seven works report eight controlled trials. Each compares people
+given access to a model with no-model or internet-only controls (or an
+unprinted comparator in one trial). Three trials state that people were
+randomly assigned, one randomises part of its sample, and four do not
+say how people were assigned.</p>
+<ul>
+<li><strong>The independent planning trial.</strong> Among the six
+trials of written planning or information access, only RAND’s 12-cell
+trial is independent of the developers whose models were tested. It
+found no significant difference in how workable the plans were. The
+estimated difference was minus 0.22 points on a 9-point scale. The
+design could detect a difference of about 1.0 point, roughly five times
+as large as the observed difference. Its authors write that their
+results “do not and could not disprove the existence of risk” (Mouton
+and others 2024). Graded MODERATE.</li>
+<li><strong>The physical-laboratory trial.</strong> In an 8-week
+randomised trial of 153 novices, 4 of 77 (5.2 per cent) with model
+access and 5 of 76 (6.6 per cent) without completed its core sequence of
+tasks. Its authors call it underpowered, and its interval is wide.
+Graded MODERATE.</li>
+<li><strong>Developer trials and a computer-only preprint.</strong> Four
+developer trials and a partly randomised computer-only preprint report
+higher scores than controls on some tasks. A fifth developer trial
+prints no control values. The four Anthropic trials report no plan free
+of critical failures, no plan judged likely to succeed, or
+model-assisted protocols that were not viable. Graded WEAK.</li>
+</ul>
+<details class="fold"><summary><span class="q">What do the individual trials report?</span></summary><div class="fold-body">
+<ul>
+<li>OpenAI’s test of GPT-4, with tasks built and scored by Gryphon
+Scientific, reports average gains of 0.88 (experts) and 0.25 (students)
+out of 10 in accuracy. None is statistically significant after
+correcting for multiple tests. The report gives neither the numerical
+test results, including the p-values used to judge statistical
+significance, nor ranges showing the uncertainty around these
+estimates.</li>
+<li>Anthropic’s tests of its own models, run for its release decisions
+(with Anthropic staff among the participants in one trial and Deloitte
+designing or grading three), report point estimates of 42 per cent (plus
+or minus 11 per cent) and from 1.70 times to 2.53 times controls where
+controls are printed. They print no test statistic, p-value or defined
+interval (leaving “plus or minus” undefined in two trials).</li>
+<li>Combining tasks, the computer-only preprint reports that the odds of
+a correct answer were 4.16 times as high with model help, with a 95 per
+cent uncertainty range from 2.63 to 6.87 times. Odds compare the chance
+of a correct answer with the chance of an incorrect one. But six of its
+eight benchmarks rest on 10 novices assigned by alternating, not at
+random. Of the two benchmarks with random assignment (47 people), one
+found no statistically significant effect, and for the other the report
+gives only a sub-task average that was not tested for significance.
+Novices with model help often scored below the models working alone. Its
+authors are at Scale AI, SecureBio (which also co-authored the virology
+benchmark), Oxford and UC Berkeley, and the excerpt read had no funding
+or competing-interest statement.</li>
+<li>In the physical-laboratory trial, the completion rate with model
+access was 0.79 times the rate without it, with a 95 per cent
+uncertainty range of 0.24 to 2.62 times. Calculated after the trial, its
+chance of detecting a doubling of the odds of completion was about 36
+per cent. It was funded by the Frontier Model Forum, Sentinel Bio and
+the Packard Foundation. Two funders sat on an advisory board that
+consulted on the design and authorised publication without holding
+authority over the design or how it was carried out, developer staff are
+thanked for design and operations help, and the authors declare no
+competing interests.</li>
+</ul>
+</div></details>
+<p>My reading of the record, not a derived result, is that the evidence
+so far suggests models help more with knowing and planning than with
+doing. None of the eight trials measures attack probability, casualties,
+or harm per unit of capability. So the misuse entries of the ledger
+remain unmeasured.</p>
+</section>
+<section id="a-reconstructed-interval-and-why-a-wide-null-is-not-a-zero"
+class="level3">
+<h3>A reconstructed interval, and why a wide null is not a zero</h3>
+<p>The RAND trial prints a test statistic and a p-value but no interval.
+I reconstructed an approximate 95 per cent range from minus 1.5 to plus
+1.0 points on its 9-point scale (Figure 20). That range rests on five
+assumptions and is graded WEAK as an interval.</p>
+<figure id="fig-20"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/5b744cbe-6c97-47f2-9df6-1c6377a4e4fc/running-toward-the-clinic-20-ebd2140f.png" width="1310" height="613" loading="lazy" decoding="async" alt="Figure 20. The 2024 RAND trial on its 9-point scale, with summer-2023 models that had safety restrictions. Top: average scores were 3.52 for internet only and 3.30 with a model (3.64 and 2.96 for the two models), a difference of minus 0.22 (p-value 0.64), with every plan between the rubric's labels "><figcaption><strong>Figure 20.</strong> The 2024 RAND trial on its 9-point scale,
+with summer-2023 models that had safety restrictions. Top: average
+scores were 3.52 for internet only and 3.30 with a model (3.64 and 2.96
+for the two models), a difference of minus 0.22 (p-value 0.64), with
+every plan between the rubric’s labels “untenable” and “problematic”.
+Then the authors’ detectable difference of about 1.0 point, my
+reconstructed range from about minus 1.5 to plus 1.0 (WEAK), and, for
+contrast, a hypothetical tight zero of plus or minus 0.1. Drawn to
+scale.</figcaption></figure>
+<p>A trial that finds no statistically significant effect has not shown
+that there is none. The smallest effect a study can detect is a property
+of its design, under an assumed level of statistical power (its chance
+of detecting a real effect of a given size). It does not show that
+smaller effects are absent. The trials with no statistically significant
+main effect leave a wide range of effects on the measured tasks
+possible. They do not narrow the estimates of real-world misuse danger
+or harm per event. RAND’s result is compatible with a difference from
+roughly minus 1.5 to plus 1.0 points. The larger randomised trials, with
+100 participants and 153 novices, print no interval or a wide one. Zero
+uplift (no extra help from a model over working without it) is
+compatible with these comparisons but not established by them. Reading
+an insensitive null as evidence of safety is an error, and the RAND
+authors do not make it.</p>
+</section>
+<section id="no-usable-estimate-of-harm" class="level3">
+<h3>No usable estimate of harm</h3>
+<p>The consensus report I read says the field lacks a standard. Uplift
+benchmarks are not standardised, and real-world impact is unclear
+because of secrecy, bans on testing, and immature evaluation methods.
+That gap depends on those conditions and could close. Closing it would
+show how much models help, and it would not show how much harm to expect
+in a year, which Part 14 explains cannot be known in advance. So the
+misuse entries can be written down but not filled in.</p>
+<p>One record of attempted misuse was found. In September 2026 the
+company reported disrupting several potential plots by scientists whose
+model-assisted research could have aided biological weapons, though it
+could not tell legitimate from malicious purposes. It is graded WEAK for
+three reasons:</p>
+<ul>
+<li>I read a syndicated press account, with one paragraph unread, not
+the original report;</li>
+<li>the count is only what an interested source detected and chose to
+report, with no denominator and no outcomes;</li>
+<li>it bears on attempts, the fourth link, not on health loss.</li>
+</ul>
+<p>It calibrates none of the misuse quantities. And nothing read settles
+whether the level reading or the speed reading is right. Both are
+carried as equals, and no mechanism behind the speed reading is
+modelled.</p>
+</section>
+</section>
+<section
+id="part-12.-hospital-ransomware-raises-in-hospital-deaths-but-its-cost-in-healthy-years-can-only-be-bracketed"
+class="level2">
+<h2>Part 12. Hospital ransomware raises in-hospital deaths, but its cost
+in healthy years can only be bracketed</h2>
+<section
+id="one-study-shows-cause-and-effect-and-it-exists-in-two-versions"
+class="level3">
+<h3>One study shows cause and effect, and it exists in two versions</h3>
+<p>One study identifies the causal effect of ransomware attacks on
+hospital patients. Its working paper, which I read in full, covers 74
+attacks on 163 US hospitals over 2016–2021, using Medicare
+fee-for-service claims, and was funded by the NIHCM Foundation. The
+study lines up hospitals by the dates they were attacked and uses
+individual admissions to compare changes with those at comparison
+hospitals. Its statistical uncertainty accounts for patients affected by
+the same attack. The attacks were found through news and federal
+reports, so undisclosed incidents are missing. The published article was
+read only in abstract, because its full text could not be obtained.</p>
+<p>The two versions differ in method and in the size of the effect, so I
+never mix their figures:</p>
+<ul>
+<li>the published abstract reports hospital volume down 17–24 per cent
+in the week of an attack, and the in-hospital death rate among patients
+already admitted up 34–38 per cent;</li>
+<li>the working paper reports the in-hospital death rate up 0.77
+percentage points from a 3.72 per cent baseline (p-value 0.07, with an
+interval that includes zero), or up 1.23 points from a 3.38 per cent
+baseline when later-attacked hospitals serve as controls (an interval
+that excludes zero).</li>
+</ul>
+<p>On the full text read, the record is STRONG on the direction of the
+effect and MODERATE on its size.</p>
+</section>
+<section id="about-0.6-to-0.9-extra-deaths-per-attack-as-a-lower-bound"
+class="level3">
+<h3>About 0.6 to 0.9 extra deaths per attack, as a lower bound</h3>
+<p>The authors’ 2023 account puts the extra deaths at 42–67 Medicare
+patients over 2016–2021. A systematic review reports 69–76, taken from
+the unread published text. Dividing 42–67 by the 74 attacks gives 0.568
+to 0.905 extra in-hospital Medicare deaths per attack. That is my
+arithmetic, graded WEAK. I did not divide the review’s count, because I
+could not check how many attacks the published version used. Either
+figure is a lower bound for all patients: it leaves out patients covered
+by other insurers, illness short of death, deaths after discharge, and
+patients sent elsewhere.</p>
+<p>The working paper finds no significant effect on deaths within 30
+days or on readmissions, and none among patients already in neighbouring
+hospitals. On my reading, the rise in in-hospital mortality together
+with no statistically significant rise in 30-day mortality is consistent
+with deaths being brought forward. Hastening deaths that would have come
+within thirty days anyway would leave the thirty-day count unchanged.
+That is my interpretation of the results, and an effect too small for
+the 30-day test to detect would look the same. Studies of single
+incidents, with shorter outages and cruder measures, detect no
+difference in death rates. That fits an average across 74 attacks once
+the loss per attack is seen as varying from one attack to the next.</p>
+</section>
+<section id="patients-move-trials-slip-and-the-record-has-gaps"
+class="level3">
+<h3>Patients move, trials slip, and the record has gaps</h3>
+<p>In California data covering all insurers, emergency visits fell 16.21
+per cent at attacked hospitals in week 2 and rose by up to 7.10 per cent
+at nearby hospitals in week 3, recovering within eight weeks. The shift
+in patient numbers is STRONG evidence. What happened to the patients who
+moved rests on one event with tiny counts and is WEAK. One national
+attack cut clinical-trial referrals by 85 per cent and recruitment by 55
+per cent, a finding based on ten survey responses and read only in
+abstract. In the ledger, that delays a therapy’s arrival rather than
+lowering its yearly benefit flow. Hospital quality measures worsened
+after data breaches. The authors propose the clean-up work as a possible
+cause, without observing it. Any such harm is booked once.</p>
+<p>Ransomware attacks on US healthcare delivery organisations rose from
+43 to 91 a year over 2016–2021, and 44.4 per cent of them disrupted
+care. No later count of disruptive attacks was found. No primary report
+of an AI-enabled cyberattack on a named hospital was found. The search
+found no source that converts hospital-attack deaths or illness into
+healthy years or reports how much healthy life the people who died had
+left.</p>
+<details class="fold"><summary><span class="q">Won’t AI make attacks on hospitals more frequent?</span></summary><div class="fold-body"><p>The record I found cannot say. The counts I found show ransomware
+attacks on US healthcare delivery organisations rising from 43 to 91 a
+year over 2016–2021. My search found no later count of disruptive
+attacks, and no first-hand report of an AI-enabled attack on a named
+hospital. Past counts like these do not measure how often attacks would
+come if AI progressed faster. In the model, cyber losses follow the rule
+taken from <em>Running Through the Rain</em>, which assumes the attack
+rate rises with speed. That is a premise of the model, not a
+measurement. The rate of hospital attacks is one of the quantities no
+source I read supplies. That is a statement about my search, not
+evidence that the rate stays the same.</p>
+</div></details>
+</section>
+<section id="the-bracket-on-the-death-toll-in-healthy-years"
+class="level3">
+<h3>The bracket on the death toll in healthy years</h3>
+<p>With no conversion found in the search, the calculation uses
+alternative estimates of how many healthy years each extra death costs.
+That turns on two choices:</p>
+<ul>
+<li><strong>what would otherwise have happened:</strong> did the attack
+bring a death forward by a short interval, change only where a patient
+died, or cause a death that would not otherwise have happened within the
+window?</li>
+<li><strong>how to value it:</strong> WHO’s standard years lost at the
+age of death, or the patients’ actual remaining life expectancy?</li>
+</ul>
+<p>Under WHO’s life table, a death brought forward by some interval
+costs less than that interval. A death caused outright costs the full
+standard loss, 21.62 years for ages 70 to 74 (WHO 2024). The inpatients’
+average age, 74.21, sits at the top of that band, so the high figures
+are somewhat overstated.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Estimate</th>
+<th>Extra deaths per attack</th>
+<th>Deaths brought forward by at most 30 days (a ceiling)</th>
+<th>Deaths caused outright</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Main</td>
+<td>0.568</td>
+<td>0.047</td>
+<td>12.3</td>
+</tr>
+<tr>
+<td>More adverse</td>
+<td>0.905</td>
+<td>0.074</td>
+<td>19.6</td>
+</tr>
+</tbody>
+</table>
+<p>The last two columns are healthy years per attack, graded WEAK. Each
+figure is multiplied by an unmeasured factor, at least 1, that scales
+Medicare fee-for-service patients up to all patients. With an assumed
+actual life expectancy of 12 years, the high figures become 6.8 and
+10.9. Under 95 per cent limits, the full spans run from 0 to 25.4 (main)
+and from 0.019 to 34.2 (more adverse).</p>
+<p>Within each estimate, the two figures differ by a factor of about
+260. That spread comes only from whether deaths were brought forward or
+caused. A shorter advance, or a change only in where patients die,
+pushes the loss toward zero, so the thirty-day figures are ceilings, not
+floors (Figure 21). The 30-day result can tell these cases apart only as
+far as that test had power, so neither reading is established or ruled
+out.</p>
+<figure id="fig-21"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/ae397139-115b-4d16-b86c-3392325c3dc4/running-toward-the-clinic-21-d4ac0678.png" width="1444" height="548" loading="lazy" decoding="async" alt="Figure 21. The one measured channel, and what its bracket does not settle. The bracket on the mortality cost of hospital attacks is shown as multiples of the unmeasured factor that scales Medicare patients up to all patients. On this scale, equal steps represent equal multiples. Each low end is a th"><figcaption><strong>Figure 21.</strong> The one measured channel, and what its
+bracket does not settle. The bracket on the mortality cost of hospital
+attacks is shown as multiples of the unmeasured factor that scales
+Medicare patients up to all patients. On this scale, equal steps
+represent equal multiples. Each low end is a thirty-day ceiling, not a
+floor (the lowest allowable value is zero, which a log scale cannot
+draw); each high end treats deaths as caused outright. The factor of
+about 260 is whether an attack brought a death forward or caused it. My
+arithmetic on the working paper’s counts, graded WEAK.</figcaption></figure>
+<details class="fold"><summary><span class="q">Why would a death brought forward cost so
+little?</span></summary><div class="fold-body">
+<p>If an attack hastens a death that would have come soon anyway, WHO’s
+life table counts the difference between the standard years lost at the
+two ages. That comes to less than the time by which the death was
+brought forward. Air-pollution epidemiology calls this mortality
+displacement, or “harvesting” (Zeger et al. 1999; Schwartz 2000). I cite
+those works only to show the idea exists. I checked their permanent
+publication identifiers without reading the articles. The factor of
+about 260 is 21.62 years divided by 30 days.</p>
+</div></details>
+</section>
+<section id="when-misuse-or-hospitals-would-decide-a-comparison"
+class="level3">
+<h3>When misuse or hospitals would decide a comparison</h3>
+<p>Compare two options under the same modelling choices, and suppose
+misuse and hospital attacks pull in opposite directions while everything
+else stays fixed. The bracket shows when one of them is large enough to
+decide the comparison even though the true cost of each extra hospital
+death is unknown. Misuse decides it, whatever that cost is between
+thirty days and the caused-outright figure, when its change in valued
+loss exceeds the change in hospital attacks valued at the top of the
+bracket. The hospital channel decides it when the misuse change falls
+below the hospital change valued at the thirty-day figure. That second
+case holds only if the standard loss per extra death is at least 30
+days. A death brought forward by exactly 30 days does not qualify,
+because it costs slightly less than 30 days under WHO’s table, so a
+displaced death must have been advanced by more than 30 days. The second
+case also disappears under the main estimate’s 95 per cent range, whose
+low end is zero. If other entries also change and the two options stay
+on the same model branch, the first option has the lower balance when
+its extra misuse loss exceeds its net gain from the other entries after
+accounting for the change in hospital mortality losses.</p>
+</section>
+<section id="a-reversal-of-the-whole-balance-is-not-established"
+class="level3">
+<h3>A reversal of the whole balance is not established</h3>
+<p>The bracket is one of six parts of a larger construction. That
+construction asks whether plausible values of the unmeasured quantities
+could flip the sign of the balance between two speeds. The other five
+parts remain open:</p>
+<ul>
+<li>fixing a target pair of speeds;</li>
+<li>setting out the evidence formally;</li>
+<li>writing worked cases that show a flip;</li>
+<li>defining the smallest set of restrictions that would pin the sign
+down;</li>
+<li>adding learning.</li>
+</ul>
+</section>
+</section>
+<section
+id="part-13.-defence-and-benefit-evidence-leave-the-deciding-quantities-unmeasured"
+class="level2">
+<h2>Part 13. Defence and benefit evidence leave the deciding quantities
+unmeasured</h2>
+<section id="defence-one-well-dated-programme-and-no-measured-distances"
+class="level3">
+<h3>Defence: one well-dated programme, and no measured distances</h3>
+<p>In one vaccine programme, 66 days passed from the release of the
+viral sequence to the first clinical trial, and 326 days to rollout. A
+funder’s target is 100 days from recognising a threat to first
+authorisation. The fast early phase rested on years of earlier work on
+the vaccine platform. Those dates are STRONG for one disease, one
+platform and one programme. They show how long each milestone took, not
+which part of the clock was binding. So the model carries timings that
+are sequential, mixed and parallel. As noted in <a
+href="/research/running-through-the-rain?from=running-toward-the-clinic&amp;at=xl-7#other-set-ups-change-the-answer-mostly-before-the-threshold"
+id="xl-7"><em>Running Through the Rain</em></a>, fully sequential timing
+never reaches a point where adoption alone sets the wait.</p>
+<p>One modelling study estimates 19.8 million deaths averted in the
+first year of COVID-19 vaccination (95 per cent interval 19.1 to 20.4
+million), 79 per cent of them through direct protection, or over 14
+million measured against reported deaths. That is in deaths, not healthy
+years. It bears on how coverage builds up and on gains against natural
+outbreaks, which are credited once.</p>
+<p>The vaccine dates run from when the virus was recognised, not from
+the start of the model’s clock, so they do not bear on the defence race
+as modelled. No general pattern for how long recognition takes was
+found. That danger steps to a constant leftover level when a
+countermeasure lands is a modelling assumption, not a finding. One
+framework argues that the cyber pattern of patching may not carry over
+to biology, because some biological threats still lack any
+countermeasure. One mathematical model gives a condition for controlling
+an epidemic by isolation alone, under idealised assumptions. It covers
+one intervention in one model and sets no general limit on defence.</p>
+<p>No measure of the defence distance was found. Nor was any dated
+record that sets a countermeasure’s capability requirement against the
+matching misuse requirement. Every version of the defence race needs the
+defence distance, and the speed-reading versions also need danger’s
+response to speed. My judgment is that the race cannot be tested on the
+evidence found, under either reading.</p>
+</section>
+<section
+id="benefit-most-of-the-wait-is-clinical-and-the-health-gained-is-unestimated"
+class="level3">
+<h3>Benefit: most of the wait is clinical, and the health gained is
+unestimated</h3>
+<p><strong>Clinical durations (STRONG).</strong> An analysis of 406,038
+trial entries from 2000–2015 reports median durations of 1.6, 2.9 and
+3.8 years for Phases 1, 2 and 3. Median total clinical time runs 5.9–7.2
+years outside cancer and 13.1 years in cancer, and the overall chance of
+clinical success is 13.8 per cent. A separate accounting from before AI
+puts the clinical phase at roughly 95 months against 31 months for
+everything else. So most of the wait is clinical, which fits the earlier
+premise that capability is a minority of the time to patients. These
+pre-AI records do not measure what share of adoption time, including
+trials, approval and uptake, must run after capability arrives, though.
+The often-cited 17-year lag from research to practice comes with its
+reviewer’s caution that lag studies measure different end points
+(MODERATE).</p>
+<details class="fold"><summary><span class="q">If most of the wait for a medicine is clinical trials, how
+much can faster AI bring it forward?</span></summary><div class="fold-body"><p>In the model, speed
+reaches only the capability part of the wait: the time until the
+capability a therapy needs exists. Trials, approval and uptake run at
+their own pace. Some adoption work can run alongside capability
+building, and some can start only once capability is ready. Faster
+progress brings the therapy forward by the capability time it saves, but
+only until the adoption work running alongside becomes the longer wait.
+After that, earlier capability gains nothing on timing. The work that
+must follow capability takes its full time either way. So the gain
+depends on how long the capability wait is, how long the parallel
+adoption work runs, and how big the speed-up is. My search found no
+measure of the therapy’s capability wait. The pre-AI trial records show
+most of the wait is clinical, but they do not measure how much adoption
+must follow capability. No estimate across drugs of AI’s effect on total
+development time was found.</p>
+</div></details>
+<p><strong>Discovery speed-ups (WEAK).</strong> One programme, as
+reported by its developer, took roughly 18 months from finding a target
+to a preclinical candidate, and under 30 months to the end of its
+earliest human trials (phase 0/1). A review’s claim of 30–70 per cent
+cuts in early timelines traces back to no primary study that can be
+checked. No estimate across drugs of AI’s effect on total development
+time was found. Later clinical trials are reported to take about as long
+as in conventional development. And a prominent outside study of
+AI-accelerated materials discovery was withdrawn by its institution.
+Nothing here shows AI shortening the whole path from target to
+approval.</p>
+<p><strong>Chance of success (MODERATE).</strong> In abstract-level
+sources, candidates discovered with AI show Phase I success rates of
+80–90 per cent. That is above historical averages, and fits a filter for
+safety rather than a gain in effectiveness. Their Phase II success is
+about 40 per cent on a small sample, similar to historical averages. An
+author on the developer side states that none had been approved as of
+December 2024. Three sources from different directions suggest that
+choosing the right compound matters more than speed. That is why the
+model fixes the success probability rather than letting it vary with
+speed.</p>
+<p><strong>Health gained (unestimated).</strong> No estimate of healthy
+years gained from AI across a population was found. Across 48 economic
+evaluations of narrow clinical tools, an abstract-level review that
+flags systematic optimism reports that the middle half of results ran
+from 0.001 to 0.019 quality-adjusted life years gained, with years
+weighted by the quality of life during them. A second review finds that
+most such studies rest on models rather than observed patient outcomes.
+The clinical results realised so far come mostly from narrow,
+single-task tools. Evidence for general-purpose models is at the level
+of written case scenarios or laboratory tests. In one randomised trial,
+50 physicians given a 2023 large language model as a diagnostic aid did
+not score significantly better than controls (adjusted difference 2
+points, 95 per cent interval from minus 4 to plus 8).</p>
+</section>
+</section>
+<section
+id="part-14.-misuse-harm-cannot-be-known-in-advance-but-i-can-say-what-eight-choices-turn-on"
+class="level2">
+<h2>Part 14. Misuse harm cannot be known in advance, but I can say what
+eight choices turn on</h2>
+<section id="quiet-years-cannot-tell-us-how-much-harm-misuse-will-do"
+class="level3">
+<h3>Quiet years cannot tell us how much harm misuse will do</h3>
+<p>Several choices in this part depend on one number, the harm to expect
+in a year once AI can help with misuse. It is the number of events
+expected in a year times the healthy years each one costs. I call it the
+<em>yearly misuse harm</em>. Experience will not supply it in time.</p>
+<p>The main reason is that quiet years before the capability exists say
+nothing about the rate afterwards. If danger starts when the capability
+arrives, it has not yet begun. If it climbs with capability, it is still
+lower than it will be. Early quiet years could count only if the danger
+were set by speed and ran at full strength from the start. Nothing I
+read settles whether that is so for biology.</p>
+<p>Quiet years afterwards say little. They do not show how much harm an
+event would do. They also cannot show whether the level reading or the
+speed reading is right, because both allow an empty record.</p>
+<details class="fold"><summary><span class="q">Why would ten quiet years prove so little?</span></summary><div class="fold-body"><p>Suppose
+attacks came at a steady rate, were independent of each other, and were
+all seen and traced. Ten years without one would count against a rate of
+about three attacks in ten years, or anything higher. They would fit
+easily with one attack in twenty years, because at that rate ten empty
+years have about six chances in ten. If two possible rates are both at
+or below one attack in a hundred years, both leave a ten-year record
+empty at least nine times in ten, so ten quiet years barely improve on
+guessing between them. Real records are weaker still. Rates may rise,
+some events will not be recognised as attacks, some countries do not
+report, and attackers learn from each other.</p>
+</div></details>
+<p>Some things can be learned. Controlled trials like the eight in Part
+11 can follow how much AI helps novices and experts as capability rises.
+Screening flags, near misses and disrupted attempts can be counted. Such
+evidence can show that help or intent is not zero. It cannot be turned
+into yearly misuse harm, because nobody knows how many attempts are
+seen, how many would have succeeded, or how bad they would have
+been.</p>
+<p>My judgment is that where harm cannot be known until it happens, we
+should prefer steps that can be undone. Access to a model can be
+withdrawn. A model’s <em>weights</em>, the learned numbers that make it
+work, cannot be recalled once published.</p>
+</section>
+<section
+id="the-model-behind-these-choices-leaves-out-three-things-i-can-name"
+class="level3">
+<h3>The model behind these choices leaves out three things I can
+name</h3>
+<p>I do not rank the policies below against each other, because the
+model has no shared budget and most of the deciding quantities are
+unmeasured. When I say the model settles an answer, I mean that both
+readings of danger give it under the conditions stated. That does not
+show that the conditions fit the world.</p>
+<p>In the choices about speed, countermeasures and the developer’s
+laboratory, one speed moves every kind of capability. Future years count
+the same as present ones, except where I compare speed with clinical
+success.</p>
+<p>The model also holds three things simpler than they may be. It fixes
+the harm each event does, though harm may rise with capability. I have
+not worked that case out. If severity kept rising past the point where
+misuse becomes possible, the warnings about speed would be stronger. It
+covers only countermeasures that need no particular agent recognised
+first, and for others the results are open. It fixes the danger left
+once a countermeasure is in place. That danger may respond to speed,
+which changes the tests.</p>
+</section>
+<section id="speed-cannot-be-counted-on-to-lower-misuse-harm"
+class="level3">
+<h3>Speed cannot be counted on to lower misuse harm</h3>
+<p>Suppose AI will be able to help with misuse within the period
+counted. What speed does to the harm depends on whether there is a
+countermeasure and what it is waiting for.</p>
+<p>With no countermeasure, faster progress brings the danger sooner,
+makes it stronger, or both. The same is true if a countermeasure comes
+after the danger and before the period ends but is waiting on adoption,
+meaning testing, manufacture and delivery. It is waiting on adoption
+when the adoption work that can run beside the science takes longer than
+the science. Speed does not bring it sooner. In both cases the model
+settles the answer: speed adds misuse harm. The speed reading needs
+danger to rise with speed. The level reading needs danger at the point
+where misuse becomes possible to be above its average on the way
+there.</p>
+<p>The open case is a countermeasure waiting on its own science, meaning
+that its own wait for AI capability takes longer than the work beside
+it. Suppose it arrives after the danger and before the period ends, and
+lowers the danger. If danger counts from arrival, speed can lower misuse
+harm only if the countermeasure has enough further to go than misuse
+does. To find how many times as far, divide the danger before the
+countermeasure by the amount of danger it removes. A countermeasure that
+removed half the danger, to take a number chosen for illustration, would
+need more than twice as far to go. Past that point, speed lowers misuse
+harm on the level reading. The speed reading also requires that danger
+respond weakly enough to speed. If danger runs from the start, the tests
+are those of Part 7.</p>
+<p>I found no measure of either distance or of danger’s response to
+speed. A dated record of what a countermeasure and the matching misuse
+each required of AI would give the ratio of distances. No such record
+can exist for a countermeasure nobody has made.</p>
+<p>With no countermeasure, or one waiting on adoption, do not claim that
+going faster lowers biological risk. Ask whether the health benefits are
+worth the added harm. Where the science is the wait, I propose that
+anyone who makes the claim state the two distances and the response they
+assume.</p>
+</section>
+<section
+id="a-claim-that-speed-helps-health-should-name-the-harm-at-which-it-fails"
+class="level3">
+<h3>A claim that speed helps health should name the harm at which it
+fails</h3>
+<p>To weigh health benefits against misuse, take a small increase in
+speed with no countermeasure. Misuse becomes possible within the period.
+A therapy is waiting on capability and arrives within the period too.
+Its chance of success does not depend on speed, its benefit stops being
+counted when the period ends, unlike life-years lost to deaths inside
+the period, and all other effects are set aside. Danger counts from
+arrival and is the same under both readings at the present speed.</p>
+<p>Two switch points, the values at which the answer changes, then
+divide the possible amounts of yearly misuse harm. Below the lower one,
+speed helps on both readings. Above the higher one it hurts on both,
+whether danger rises strongly, weakly or not at all with speed. In
+between, speed helps on the level reading, where the benefit need only
+outweigh misuse starting sooner. It hurts on the speed reading, where
+the benefit must also outweigh a stronger danger in every remaining
+year.</p>
+<p>Here is an illustration with numbers I chose. A one per cent increase
+in speed brings about 1,000 healthy years from the therapy. Misuse
+becomes possible in five years, the period is twenty years, and danger
+rises one per cent for each one per cent of speed. The switch points are
+then 5,000 and 20,000 healthy years of misuse harm a year.</p>
+<p>If the capability the therapy needs is already here, or will come
+before the trial and review work running beside it is done, speed gains
+nothing from the therapy. If speed changes other things, such as
+hospital attacks, the benefit must be replaced by the net effect of
+everything except misuse, which can be negative. We can learn slowly
+whether drugs that began with AI win approval, how much health they
+bring, and whether more capability would still bring them sooner. None
+of this is established.</p>
+<details class="fold"><summary><span class="q">If nobody knows the yearly misuse harm, what use is printing
+a number?</span></summary><div class="fold-body"><p>The number says what a person must believe about
+misuse for the claim to hold. Beside any claim that speed helps health
+on balance, I would print the yearly harm at which it stops being true,
+with the benefit, the date misuse becomes possible, the length of the
+period and any assumed response of danger to speed. The author should
+state whose estimate or argument puts yearly misuse harm below or above
+that switch point. If the harm is put between the two switch points, the
+claim rests on the level reading and should say so. Exact figures are
+not needed. At given dates, a floor on the benefit and ceilings on
+yearly harm and on danger’s response are enough to show that speed helps
+on both readings. A quiet record puts no limit on how bad an event could
+be, so any ceiling has to be argued for.</p>
+</div></details>
+</section>
+<section
+id="general-speed-brings-a-therapy-sooner-only-while-the-therapy-is-waiting-on-capability"
+class="level3">
+<h3>General speed brings a therapy sooner only while the therapy is
+waiting on capability</h3>
+<p>A funder can aim at a better chance of clinical success or at faster
+general AI progress. This comparison covers health benefits before any
+harm from speed. It discounts the future and assumes that speed does not
+change the chance of success.</p>
+<p>If the therapy is not waiting on capability, general speed brings it
+no sooner, while a better chance of success still pays. If it is
+waiting, and will arrive before the period ends, compare a one per cent
+gain in each. Speed’s gain is larger only if the wait for capability is
+long enough, given the discount rate and the years left after the
+therapy arrives. At a rate of 3 per cent, chosen for illustration, the
+wait must exceed about 33 years when the period is very long. With only
+ten years left in the period after the therapy arrives, it must exceed
+about 8.6 years.</p>
+<details class="fold"><summary><span class="q">If drug trials take years, isn’t faster discovery
+pointless?</span></summary><div class="fold-body"><p>It depends on when the trials can start. If they can
+start only once the capability has arrived, reaching it sooner lets them
+start sooner, however long they take. Speed buys no time when the
+capability is already in hand, or will arrive before the trial and
+review work running beside it is done.</p>
+</div></details>
+<p>Programme records can show how long stages take and whether a
+candidate is already in trials. For therapies that are not waiting on
+capability, work on the chance of success. For those that are, apply the
+test and compare what each gain costs, because equal percentages may not
+cost the same. Then set speed’s gain against its harms.</p>
+</section>
+<section
+id="paying-for-a-countermeasures-science-buys-time-only-while-the-science-is-the-longer-wait"
+class="level3">
+<h3>Paying for a countermeasure’s science buys time only while the
+science is the longer wait</h3>
+<p>Here a countermeasure’s science means the wait for the AI capability
+it needs, which targeted funding shortens by making it work with less
+AI. At a given speed of AI progress, some of the other work runs beside
+that wait and some must follow it. Suppose, for illustration, that the
+science takes six years, the work beside it four, and the later work
+three. The countermeasure is ready in nine years. Cutting the science by
+three years saves only two, because the work beside it then becomes the
+longer wait.</p>
+<p>That gap between the science and the work beside it is the most that
+paying for science can save. Estimate it before paying. If the science
+takes longer, paying for it buys time up to the gap, and so does moving
+later work forward to run beside it. If the science finishes first, only
+the work around it can bring the countermeasure sooner.</p>
+<p>Time saved lowers misuse harm only if it falls after the danger has
+arrived and before the period ends, and only if the countermeasure
+lowers the danger. For cuts to the work around the science, coverage
+must also improve as deployment gets faster. The one vaccine timeline I
+have does not establish that. Records of past programmes can show which
+stages ran together. They cannot show how far AI must go for a
+countermeasure nobody has made.</p>
+<p>Shorter science has a side effect. It leaves less of the wait for
+speed to shorten, so it can make it harder for faster progress to lower
+misuse harm. At a given speed, the shorter science still lowers that
+harm.</p>
+</section>
+<section
+id="laboratory-oversight-should-follow-the-work-whoever-pays-for-it"
+class="level3">
+<h3>Laboratory oversight should follow the work, whoever pays for
+it</h3>
+<p>No source I found ranks a developer’s biology laboratory against a
+public one on safety. US oversight turns on listed agents or federal
+money. A privately funded laboratory at biosafety level 1 or 2 with no
+listed agent can fall outside both. That leaves general guidance on
+workplace safety and on recombinant DNA, which the source notes has no
+enforceable penalties. Whether the reported laboratory falls outside is
+unverified. Canada licenses controlled activities with human pathogens
+and toxins whatever the funding. My judgment is that oversight should
+attach to the activity. That does not have to wait for a ranking of
+owners.</p>
+<p>Whether the laboratory’s work lowers misuse harm depends on which
+distances it moves. Hold speed fixed, and take a countermeasure that
+arrives after the danger and before the period ends. Bringing its
+science closer lowers misuse harm exactly while the countermeasure waits
+on that science and lowers the danger. If the same work also brings
+misuse closer, the balance depends on the reading and on what “closer”
+means. Part 8 gives the rules. They stop applying once a cut is large
+enough to leave adoption as the wait. Whether a biology laboratory
+instead speeds up the biology clocks relative to general AI progress is
+left open.</p>
+<p>We would need release rates by type of owner and an independent
+record of which distance a laboratory moves. I found neither. Even an
+independent record of which distances the laboratory moves would leave
+open its effect on therapies, including withheld findings, and on
+accidents and its own workers. I would aim its work at countermeasures
+that are waiting on science. For one waiting on adoption, more science
+brings nothing forward.</p>
+</section>
+<section id="a-rule-pays-if-it-removes-a-large-enough-share-of-the-harm"
+class="level3">
+<h3>A rule pays if it removes a large enough share of the harm</h3>
+<p>Oversight and DNA screening can be judged by the share of harm they
+must remove. Put the rule’s yearly cost in healthy years, converting
+money at a stated rate and counting any delay to treatments or
+countermeasures. Divide it by the average yearly harm from misuse and
+laboratories while the rule runs. A rule costing 200 healthy years a
+year against a harm of 10,000, both chosen for illustration, must remove
+at least 2 per cent. If the cost exceeds the harm, the rule cannot
+pay.</p>
+<p>The harm includes misuse, so any view of it is a judgment. Whether a
+rule reaches the share is a second unknown. Its coverage and catch rate
+can be measured, but they are not the share of harm averted, because
+people can change what they do. My sources give no measure of effect.
+They describe reach. Extending US oversight beyond federally funded
+laboratories would change which ones are covered, and screening acts
+where a digital design becomes physical material.</p>
+<p>I propose that an agency publish the rule’s cost, its conversion rate
+and the share required at several levels of harm. Someone who puts the
+harm below the cost should oppose the rule on these grounds. For someone
+who puts yearly harm far above the rule’s cost, the question is whether
+the rule can remove even the small share of harm required.</p>
+</section>
+<section
+id="following-patients-after-hospital-attacks-could-narrow-a-gap-of-about-260-times"
+class="level3">
+<h3>Following patients after hospital attacks could narrow a gap of
+about 260 times</h3>
+<p>How much to pay for hospital cyber defence turns on whether the
+patients who died would otherwise have lived. Part 12 gives the bracket,
+whose two figures differ by about 260 times. A study could narrow it by
+following survival in claims records. The 74 attacks already studied
+will not be enough, because deaths over a year vary far more than deaths
+in hospital. Later attacks must be added, and the study’s chance of
+detecting a difference worked out first. It would not by itself settle
+how hospital harm compares with misuse. Suppose the two pull opposite
+ways and all else is fixed. Hospital deaths then outweigh misuse when
+the healthy years lost per extra death exceed the change in misuse harm
+divided by the change in extra hospital deaths, scaled to all
+patients.</p>
+<p>If the attacks caused the deaths, hospital cyber defence is worth
+paying for on its own, up to the harm from the attacks it prevents. If
+they brought deaths forward by days, the case must rest on illness,
+delay and patients outside the study. Part 12’s bracket counts none of
+those.</p>
+</section>
+<section
+id="how-far-to-discount-the-future-is-partly-a-choice-about-what-to-value"
+class="level3">
+<h3>How far to discount the future is partly a choice about what to
+value</h3>
+<p>No data settle how far to discount the future or how long a period to
+count, though growth and the cost of capital bear on the discount rate.
+Both choices move the answers above. Without discounting, a benefit of
+fixed length counted in full gains nothing from arriving sooner.
+Discounting puts more weight on earlier arrival relative to clinical
+success. A longer period raises the bar for speed on the speed reading,
+because a stronger danger runs for more years. Part 4 explains why
+undiscounted comparisons tilt toward harms.</p>
+<p>State both choices openly, and say so when a result changes sign with
+either. I have not worked out discounted versions of the countermeasure
+results, so a reader who discounts should not assume that they carry
+over.</p>
+</section>
+<section id="the-eight-choices-in-one-table" class="level3">
+<h3>The eight choices in one table</h3>
+<p>The text above gives the conditions, including the three things left
+out.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Choice</th>
+<th>What decides it</th>
+<th>What can and cannot be found out</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Count on speed to lower misuse harm?</td>
+<td>Whether there is a countermeasure, and what it is waiting for</td>
+<td>What existing countermeasures and matching misuse required of AI,
+but not for one nobody has made. Danger’s response to speed is
+unmeasured</td>
+<td>None, or waiting on adoption: speed adds harm, so do not claim it
+lowers risk. Waiting on its science: open, so state the distances and
+the response</td>
+</tr>
+<tr>
+<td>Do speed’s health benefits outweigh the added misuse harm?</td>
+<td>Yearly misuse harm against the benefit, the dates and danger’s
+response to speed</td>
+<td>Parts of the benefit, slowly. Yearly misuse harm cannot be known in
+advance</td>
+<td>Print the switch point. Harm below both: speed helps. Above both: it
+hurts. Between: say the claim rests on the level reading</td>
+</tr>
+<tr>
+<td>Better clinical success, or faster general AI?</td>
+<td>Whether the therapy is waiting on capability, and if so whether that
+wait is long enough</td>
+<td>How long stages take, whether candidates are in trials, what each
+gain costs</td>
+<td>Not waiting: raise the chance of success. Waiting: apply the test,
+then compare costs and harms</td>
+</tr>
+<tr>
+<td>Pay for a countermeasure’s science, or the work around it?</td>
+<td>Which takes longer, the science or the work beside it</td>
+<td>Which stages of past programmes ran together, but not the AI an
+unmade countermeasure needs</td>
+<td>Science longer: pay for it up to the gap, or move later work
+forward. Science shorter: turn to the work around it, if coverage would
+improve</td>
+</tr>
+<tr>
+<td>How should a developer’s laboratory be overseen and aimed?</td>
+<td>What oversight attaches to, and which distances the work moves</td>
+<td>Release rates by owner and an independent record of the work. I
+found neither</td>
+<td>My judgment: oversee the activity whoever pays, and aim at
+countermeasures waiting on science</td>
+</tr>
+<tr>
+<td>How much must oversight or DNA screening achieve?</td>
+<td>The rule’s yearly cost against the yearly harm</td>
+<td>Coverage and catch rates, which are not harm averted. Yearly harm
+cannot be known in advance</td>
+<td>Publish the rule’s cost and required share. Harm below cost: the
+rule cannot pay. Harm far above: ask whether it can remove the small
+share needed</td>
+</tr>
+<tr>
+<td>How heavily to pay for hospital cyber defence?</td>
+<td>Whether deaths were caused or brought forward</td>
+<td>Survival in claims records, with later attacks added</td>
+<td>Caused: pay for it on its own. Brought forward by days: rest the
+case on illness, delay and other patients</td>
+</tr>
+<tr>
+<td>How far to discount, and how long a period to count?</td>
+<td>What we value, partly informed by facts</td>
+<td>Growth and the cost of capital</td>
+<td>State both, and say when a result depends on them</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section
+id="part-15.-what-i-do-not-claim-and-what-would-change-the-answer"
+class="level2">
+<h2>Part 15. What I do not claim, and what would change the answer</h2>
+<section id="how-far-the-search-went" class="level3">
+<h3>How far the search went</h3>
+<p>The search covered seven literatures. The first search, on 26 October
+2026, found 173 source records across 162 distinct works. Of those
+records, 22 were read in full, 113 in part, 17 only in abstract, and 21
+could not be obtained. A targeted search on 26 November 2026 added six
+works reporting seven controlled trials, read in excerpt. Works that
+could not be obtained are listed only as such, never used as evidence,
+and findings resting on abstracts or second-hand accounts are labelled
+throughout. “Unmeasured” always means that no measure was found in the
+documented search, a statement about the search rather than the world.
+Where I say that something cannot be known in advance, I mean more than
+that, and Part 14 gives the reason.</p>
+</section>
+<section id="what-was-excluded-and-what-a-safety-classifier-stopped"
+class="level3">
+<h3>What was excluded, and what a safety classifier stopped</h3>
+<p>On safety grounds I excluded operational detail about biological and
+cyber attacks. One source was kept only as a safe excerpt. The 2024 RAND
+trial was read for its design, scoring rules and statistics, without
+opening its section on model outputs. For the works added in November, a
+model’s safety classifier stopped two of the reads, which were then
+completed on another model, and the readers were given excerpts without
+the laboratory-method sections. A safety classifier also interrupted
+some drafting and summarising steps. As a result, one methodological
+criticism was applied by reference rather than worked out again.</p>
+</section>
+<section id="ordinary-gaps" class="level3">
+<h3>Ordinary gaps</h3>
+<ul>
+<li>The published version of the hospital study was read only in
+abstract.</li>
+<li>The RAND trial prints no interval or standard error, and five
+developer trials print neither a test statistic nor a defined
+interval.</li>
+<li>Incident updates from one national health service were blocked.</li>
+<li>The US rules for screening DNA synthesis orders, as of the search
+date, could not be confirmed from primary documents, and neither could a
+laboratory-safety manual.</li>
+<li>Two studies on the benefit side were behind paywalls.</li>
+<li>The 2026 edition of the international AI safety report was not
+read.</li>
+</ul>
+</section>
+<section id="what-the-model-leaves-out" class="level3">
+<h3>What the model leaves out</h3>
+<ul>
+<li>How bad each misuse event is stays fixed. Severity that rises with
+capability is left out.</li>
+<li>The main tests and Part 14 fix the danger left after a
+countermeasure. If it responds to speed, the speed tests gain Part 7’s
+extra term.</li>
+<li>Learning is not modelled, and adding it is one of the open parts of
+the construction in Part 12.</li>
+<li>Countermeasures that must wait for a particular agent to be
+identified fall outside the defence race and the facility comparison,
+which stay open for them.</li>
+<li>There is no shared budget across levers, so no ranking of
+levers.</li>
+<li>The cost of a public laboratory’s openness in spreading dual-use
+knowledge is not included, so the ledger supports no comparison of a
+developer’s laboratory with a public one.</li>
+<li>No decision rule is adopted for the whole balance, and maximin is
+not worked out.</li>
+</ul>
+</section>
+<section id="part-14-says-what-would-settle-each-choice" class="level3">
+<h3>Part 14 says what would settle each choice</h3>
+<p>Part 14 takes eight choices and says, for each, what decides it and
+what can be found out. Figure 22 sets the main unmeasured quantities
+against the part of the argument each decides. Whether plausible values
+of these quantities could reverse the whole balance is still open. The
+length of the window is a choice and not a gap in the search.</p>
+<figure id="fig-22"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/cae236d4-4778-4916-a5a6-1ac18d248733/running-toward-the-clinic-22-007fab7d.png" width="1539" height="692" loading="lazy" decoding="async" alt="Figure 22. What would settle what. Seven unmeasured quantities, labelled with the technical paper's symbols, set against the part of the argument each decides, with the length of the window shown as a modelling choice. As Part 14 explains, the misuse harm terms cannot be measured in advance."><figcaption><strong>Figure 22.</strong> What would settle what. Seven unmeasured
+quantities, labelled with the technical paper’s symbols, set against the
+part of the argument each decides, with the length of the window shown
+as a modelling choice. As Part 14 explains, the misuse harm terms cannot
+be measured in advance.</figcaption></figure>
+</section>
+</section>
+<section id="part-16.-what-to-take-away" class="level2">
+<h2>Part 16. What to take away</h2>
+<p><strong>The narrow case for speed may or may not survive.</strong>
+Once biological misuse, facility releases and hospital attacks are
+counted, what has been measured cannot settle whether faster AI progress
+helps health on balance. I adopt no decision rule.</p>
+<p><strong>Several mechanisms can turn the balance against
+speed.</strong> Once misuse becomes possible within the period counted,
+faster progress lengthens exposure to the danger, strengthens it, or
+both. It adds harm when danger rises with speed or is higher once misuse
+is possible than on average on the way up. A countermeasure arriving
+after the danger and waiting on adoption does not come sooner to offset
+this. One waiting on its own science may not come soon enough. If danger
+climbs with capability from the start, speed can also pull into the
+period danger that would have come after it. Hospital and laboratory
+harms add to the count against speed if speed raises them.</p>
+<p><strong>The way the danger is written down matters in part.</strong>
+If danger counts from arrival, the level and speed readings disagree
+about the direction of speed’s effect on misuse harm only when a
+countermeasure is waiting on its own science. Even where they agree on
+direction, they can disagree about whether a health benefit is large
+enough. Wider disagreement about direction needs a danger that follows
+speed and runs at full strength before AI can help with misuse. Whether
+biology works that way is unsettled.</p>
+<p><strong>Some of what is missing can be found out.</strong> We can
+learn which stage current therapies and countermeasures are in and how
+past stages ran, what health AI-originated drugs bring, and how long
+patients who died in hospital attacks would have lived. We cannot learn
+how much AI an unmade countermeasure needs. Yearly misuse harm cannot be
+known in advance, and a quiet record will not reveal it. The discount
+rate and the length of the period are choices.</p>
+<p><strong>Some things can be done now.</strong> These are my proposals
+and judgments.</p>
+<ul>
+<li>A government can attach laboratory oversight to the activity,
+whoever pays for it. It can publish what a rule costs and the share of
+harm it must remove to be worth that cost. It can have patients’
+survival followed across more hospital attacks, and prefer steps that
+can be undone.</li>
+<li>A funder can ask what a countermeasure is waiting for before paying
+to shorten its science. It can ask the same of a therapy before
+crediting general AI progress with bringing it sooner.</li>
+<li>A developer, or anyone else, claiming that speed helps health can
+print the yearly misuse harm at which the claim fails. A developer can
+aim its laboratory at countermeasures that are waiting on science. It
+can prefer access that can be withdrawn to weights that cannot be
+recalled.</li>
+</ul>
+<p><strong>These answers come from a model with limits.</strong> It
+moves every capability at one speed, and fixes the harm per event and
+the danger left after a countermeasure. In the balance and the
+countermeasure choices it does not discount the future. Counting all
+life-years lost to deaths inside the period, while cutting off therapy
+benefits when the period ends, tilts undiscounted comparisons toward
+harms. It covers only countermeasures that need no particular agent
+recognised first. If severity keeps rising past the point where misuse
+becomes possible, a case I have not worked out, the warnings about speed
+are stronger.</p>
+</section>
+<section id="where-to-read-more" class="level2">
+<h2>Where to read more</h2>
+<ul>
+<li><a
+href="/s/running-toward-the-clinic-technical.pdf"><em>Running
+Toward the Clinic: Speed, Biological Risk and Health in the AI
+Transition</em></a>, the technical paper behind this guide, with the
+formal set-up, proofs, numerical checks and full tables in its
+appendices.</li>
+<li><a
+href="/research/running-through-the-rain?from=running-toward-the-clinic&amp;at=xl-8"
+id="xl-8"><em>Running Through the Rain: Speed, Secrecy and Risk in the
+AI Cyber Transition</em></a>, from which I take the cyber loss count and
+its speed threshold, the health balance, the split of each wait into
+capability and adoption parts, the counting window, and the level
+reading of danger as an alternative.</li>
+</ul>
+<p>Full references for the works cited here as (Name Year) are in the
+technical paper.</p>
+<hr />
+<p><strong>The technical paper:</strong> Allan C. Stam, “Running Toward
+the Clinic: Speed, Biological Risk and Health in the AI Transition,”
+posted at
+<a href="/s/running-toward-the-clinic-technical.pdf">https://www.tacklebx.com/s/running-toward-the-clinic-technical.pdf</a>.
+It holds the models, proofs and sources behind this guide. The
+replication files (programs, run outputs and figures) are posted at
+<a href="/s/running-toward-the-clinic-replication.zip">https://www.tacklebx.com/s/running-toward-the-clinic-replication.zip</a>.</p>
+<p><strong>Proof status:</strong> The paper cites 128 Lean theorem
+names. The 20 behind the switch points in Part 14 were compiled on 22
+December 2026. Those 20 check the final real-number and exponential
+inequalities. The steps from the model’s derivatives and the attack
+process to those inequalities are by hand. For the other 108, a scripted
+check found every name in the proof project, and no placeholder for an
+unfinished proof, but Lean was not rebuilt for that check and the last
+recorded build was on 28 October 2026. Finding a name confirms that a
+theorem exists, and the paper marks where a proof needs a stronger
+assumption, covers a narrower case or has had no separate line-by-line
+reading.</p>
+<p><strong>AI assistance:</strong> AI models assisted with preparing and
+checking the paper, under my direction. I ruled on what it claims and
+how it presents its choices. Two models first derived each result
+separately. AI models drafted and checked revisions, checked figures,
+read and checked excerpts from trial reports added in November 2026, and
+drafted the paper’s declarations. The safeguards were recorded numerical
+checks, the Lean proofs, the theorem-name check, contrarian readings
+before some revisions, blind readings of two briefs and automated checks
+of the trial-report readings. These are working practices, not
+guarantees of accuracy or independence.</p>
+</section>
+<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one, or the book at the chapter that draws on this paper.</p><ul><li><em>Introduction</em>: <a href="/research/series-introduction#xl-4">Part 3. In the cyber model, speeding up can lower or raise harm around the peak</a>; <a href="/research/series-introduction#xl-33">Where to read more</a></li>
+<li><em>Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants</em>: <a href="/research/measures-that-need-no-reading-of-ends#xl-6">Part 4. Going faster helps only when it shortens the wait that matters</a> (on <a href="#part-7.-when-a-defence-is-on-its-way-whether-speed-helps-turns-on-a-race">Part 7. When a defence is on its way, whether speed helps turns on a race</a>); <a href="/research/measures-that-need-no-reading-of-ends#xl-11">Where to read more</a></li>
+<li><em>Takeoff and Emergence</em>: <a href="/research/takeoff-and-emergence#xl-5">Part 11. Speed, secrecy and open weights: links I conjecture to two earlier papers</a>; <a href="/research/takeoff-and-emergence#xl-14">Where to read more</a></li>
+<li><em>Limits, and an Answer</em>: <a href="/research/limits-and-an-answer#xl-9">Part 3. What the rest of the series finds, and where each paper says it stops</a>; <a href="/research/limits-and-an-answer#xl-36">Part 10. The series proposes many conditional measures and ranks none across the series</a>; <a href="/research/limits-and-an-answer#xl-59">Part 12. Where the argument is thin, and what would change it</a>; <a href="/research/limits-and-an-answer#xl-62">Where to read more</a></li></ul></section>
+<!--polish-v1--><nav class="prevnext" aria-label="The series"><a rel="prev" href="/research/running-through-the-rain"><span>← Paper 1</span>Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition</a><a rel="next" href="/research/measures-that-need-no-reading-of-ends"><span>Paper 3 →</span>Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants</a></nav><!--/polish-v1--></div></main></div><!--layout-->
+<div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
+<script>
+(function () {
+var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer", "reading-your-own-defeats": "Reading Your Own Defeats", "superintelligent-desires": "Superintelligent Desires"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
+if (!f || !a || !Object.prototype.hasOwnProperty.call(T, f) || !/^xl-[0-9]+$/.test(a)) return;
+var d = document.getElementById('xl-back'), l = d.querySelector('a');
+l.href = '/research/' + f + '#' + a; l.textContent = '\u2190 Back to ' + T[f]; d.hidden = false;
+})();
+</script>
+<div id="xl-inpage" class="xl-back" hidden><a href="#">&#8617; Back to where you were</a></div>
+<script>
+(function () {
+var bar = document.getElementById('xl-inpage'), link = bar.querySelector('a'), y = null;
+document.addEventListener('click', function (e) {
+var a = e.target.closest && e.target.closest('a[href^="#"]');
+if (!a || a === link || a.closest('nav.toc')) return;
+y = window.scrollY; bar.hidden = false;
+});
+link.addEventListener('click', function (e) { e.preventDefault(); if (y !== null) window.scrollTo(0, y); bar.hidden = true; y = null; });
+})();
+</script>
+<nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="/">← Tacklebx home</a><a href="/research">All research</a></nav>
+<!--polish-v1--><script>addEventListener('beforeprint',()=>document.querySelectorAll('details.fold:not([open])').forEach(d=>{d.open=true;d.dataset.p=1}));addEventListener('afterprint',()=>document.querySelectorAll('details[data-p]').forEach(d=>{d.open=false;delete d.dataset.p}));</script><!--/polish-v1-->
+</div>

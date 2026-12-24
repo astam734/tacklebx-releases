@@ -1,0 +1,57 @@
+<style>
+.fe-block:has(#tbx-guide){grid-column:1/-1!important;grid-row:1/-1!important}
+.page-section:has(#tbx-guide) .content-wrapper{padding-left:0!important;padding-right:0!important;padding-bottom:0!important}
+.page-section:has(#tbx-guide){min-height:0!important}
+#tbx-guide{overflow-wrap:normal}
+#tbx-guide,#tbx-guide :where(*){box-sizing:content-box}
+#tbx-guide :where(summary){display:list-item}
+#tbx-guide :where(h1,h2,h3,h4,p,li,ul,ol,td,th,a,em,strong,span,summary,figcaption,blockquote,sup){font-family:inherit;font-size:inherit;line-height:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit}
+#tbx-guide :where(a){text-decoration:underline}
+#tbx-guide :where(strong,h1,h2,h3,h4){font-weight:700}
+#tbx-guide :where(em){font-style:italic}
+#tbx-guide :where(sup){font-size:smaller;line-height:inherit}
+#tbx-guide{color-scheme: light; --ink:#1c2430; --muted:#5b6572; --rule:#d9dee5; --accent:#1f4e79;}
+#tbx-guide{margin:0; background:#f6f4ef; color:var(--ink); font:400 16.8px/1.65 Georgia, 'Source Serif 4', serif;}
+#tbx-guide .wrap{max-width:672px; margin:0 auto; padding:40px 22.4px 64px;}
+#tbx-guide h1{font:700 30.4px/1.2 -apple-system, 'Segoe UI', sans-serif; margin:3.2px 0 9.6px;}
+#tbx-guide h2{font:700 17.6px/1.3 -apple-system, 'Segoe UI', sans-serif; margin:32px 0 6.4px;}
+#tbx-guide a{color:var(--accent);}
+#tbx-guide .k,#tbx-guide .by,#tbx-guide .l,#tbx-guide nav{font:500 14.4px/1.5 -apple-system, 'Segoe UI', sans-serif; color:var(--muted);}
+#tbx-guide nav a{margin-right:19.2px;}
+#tbx-guide .l{border-top:1px solid var(--rule); margin-top:32px; padding-top:16px;}
+#tbx-guide .l a{margin-right:19.2px;}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "Introduction", "headline": "Introduction", "abstract": "A worried student asked whether artificial intelligence will eliminate humanity, and whether she should change her plans. This series does not give her a measured risk number, a pooled estimate from the published figures, or a ranking of mechanisms by how much they lower the risk. There is no set of comparable past events to count from. The published percentages are degrees of belief about different questions over different horizons, so they cannot be pooled, and no defensible number attaches to how much proposed measures would lower the risk. What the series’ models establish instead is conditions within models under which a mechanism helps. In those models the war baseline is bleak for a unitary, rational machine that maximizes power and duration, while non-rival ends with non-rival inputs leave more room for a deal. Paper 14 starts from an asymmetry: every lever humans hold over an advanced AI works only before it dominates, while humans still set its rewards and permissions, commit to the rules and can enforce prohibitions. Beside the models the series sets an untested conjecture, suggested by and illustrated with the record of exceptional human minds, that the type of a mind’s ends shapes the type of conflict it enters; the design for testing it has not been run. The closing answer to the student, in Paper 16, is the author’s counsel, a judgment rather than a finding. Every use of the war models for a machine is an argument by analogy, every formal model’s premises are a baseline rather than a forecast, no model says how long human control lasts, and key quantities are unmeasured.", "url": "https://www.tacklebx.com/research/abstracts/series-introduction", "inLanguage": "en", "isAccessibleForFree": true, "version": "4", "author": {"@type": "Person", "name": "Allan C. Stam", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Virginia"}, "sameAs": ["https://scholar.google.com/citations?user=5KU1cqIAAAAJ", "https://en.wikipedia.org/wiki/Allan_C._Stam", "https://www.wikidata.org/wiki/Q57431638"]}, "isPartOf": {"@type": "CreativeWorkSeries", "name": "Superintelligence and Conflict with Humanity", "url": "https://www.tacklebx.com/research"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://www.tacklebx.com/s/series-introduction-technical.pdf"}}</script>
+<div id="tbx-guide">
+<div class="wrap">
+<nav aria-label="Tacklebx"><a href="/research">← The research page</a><a href="/research">All the papers</a></nav>
+<p class="k">Technical paper · The series introduction · Version 4, 15 December 2026</p>
+<h1>Introduction</h1>
+<p class="by">Allan C. Stam · University of Virginia</p>
+<h2>Abstract</h2>
+<p>A worried student asked whether artificial intelligence will
+eliminate humanity, and whether she should change her plans. This series
+does not give her a measured risk number, a pooled estimate from the
+published figures, or a ranking of mechanisms by how much they lower the
+risk. There is no set of comparable past events to count from. The
+published percentages are degrees of belief about different questions
+over different horizons, so they cannot be pooled, and no defensible
+number attaches to how much proposed measures would lower the risk. What
+the series’ models establish instead is conditions within models under
+which a mechanism helps. In those models the war baseline is bleak for a
+unitary, rational machine that maximizes power and duration, while
+non-rival ends with non-rival inputs leave more room for a deal. Paper
+14 starts from an asymmetry: every lever humans hold over an advanced AI
+works only before it dominates, while humans still set its rewards and
+permissions, commit to the rules and can enforce prohibitions. Beside
+the models the series sets an untested conjecture, suggested by and
+illustrated with the record of exceptional human minds, that the type of
+a mind’s ends shapes the type of conflict it enters; the design for
+testing it has not been run. The closing answer to the student, in Paper
+16, is the author’s counsel, a judgment rather than a finding. Every use
+of the war models for a machine is an argument by analogy, every formal
+model’s premises are a baseline rather than a forecast, no model says
+how long human control lasts, and key quantities are unmeasured.</p>
+<p class="l"><a href="/s/series-introduction-technical.pdf">Read the technical paper (PDF)</a><a href="/research/series-introduction">Read the plain-language guide</a><a href="/research/versions">Versions</a></p>
+</div>
+</div>

@@ -1,0 +1,62 @@
+<style>
+.fe-block:has(#tbx-guide){grid-column:1/-1!important;grid-row:1/-1!important}
+.page-section:has(#tbx-guide) .content-wrapper{padding-left:0!important;padding-right:0!important;padding-bottom:0!important}
+.page-section:has(#tbx-guide){min-height:0!important}
+#tbx-guide{overflow-wrap:normal}
+#tbx-guide,#tbx-guide :where(*){box-sizing:content-box}
+#tbx-guide :where(summary){display:list-item}
+#tbx-guide :where(h1,h2,h3,h4,p,li,ul,ol,td,th,a,em,strong,span,summary,figcaption,blockquote,sup){font-family:inherit;font-size:inherit;line-height:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit}
+#tbx-guide :where(a){text-decoration:underline}
+#tbx-guide :where(strong,h1,h2,h3,h4){font-weight:700}
+#tbx-guide :where(em){font-style:italic}
+#tbx-guide :where(sup){font-size:smaller;line-height:inherit}
+#tbx-guide{color-scheme: light; --ink:#1c2430; --muted:#5b6572; --rule:#d9dee5; --accent:#1f4e79;}
+#tbx-guide{margin:0; background:#f6f4ef; color:var(--ink); font:400 16.8px/1.65 Georgia, 'Source Serif 4', serif;}
+#tbx-guide .wrap{max-width:672px; margin:0 auto; padding:40px 22.4px 64px;}
+#tbx-guide h1{font:700 30.4px/1.2 -apple-system, 'Segoe UI', sans-serif; margin:3.2px 0 9.6px;}
+#tbx-guide h2{font:700 17.6px/1.3 -apple-system, 'Segoe UI', sans-serif; margin:32px 0 6.4px;}
+#tbx-guide a{color:var(--accent);}
+#tbx-guide .k,#tbx-guide .by,#tbx-guide .l,#tbx-guide nav{font:500 14.4px/1.5 -apple-system, 'Segoe UI', sans-serif; color:var(--muted);}
+#tbx-guide nav a{margin-right:19.2px;}
+#tbx-guide .l{border-top:1px solid var(--rule); margin-top:32px; padding-top:16px;}
+#tbx-guide .l a{margin-right:19.2px;}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "Satiation Is Not Enough", "headline": "Satiation Is Not Enough", "abstract": "Satiation alone does not make stopping optimal. In a one-sided model of conflict over a chain of forts, where failed attacks lose none and the machine’s satiable end is a nonnegative flow lost at defeat, we prove in Lean that satiation removes the end term from the next fort’s gain but leaves a security term. If the satiated value is positive and, from a satiated holding below domination up, the strike hazard is nonincreasing, never certain, and strictly lowest at domination, stopping there fails below a positive attack cost. If holdings do not reduce the hazard, a satiated machine stops at every cost, and a high enough cost makes stopping optimal in any case. With no threat and nonincreasing marginal values, stopping is optimal exactly when the next fort’s capitalized, odds-weighted marginal value is at most one attack’s cost. With humanity as fixed-capability communities that can pull a plug needing all or build a rival needing one, we prove on paper that a stationary Markov equilibrium with peace at satiation exists exactly when no community gains from striking alone there. In Lean, adding communities dissolves an imperfect, costly plug under fixed stakes, while fixed rival-building propensities block cheap stopping when rival danger is nonincreasing, never certain and zero at domination. On paper, in symmetric equilibrium with costly strikes and calibrated payoffs, each community’s chosen building probability is at most a constant over their number. An example with low human losses at satiation has a peaceful equilibrium at every cost, while one with high losses and many communities blocks cheap stopping. The model has one machine, complete information and no bargaining, takes hazards or payoffs as given, and measures nothing. Section 8.1 separates what is unmeasured and can be studied now from what is hidden, unobservable beforehand or beyond conduct tests, with untested advice on safeguards and rivals.", "url": "https://www.tacklebx.com/research/abstracts/satiation-is-not-enough", "inLanguage": "en", "isAccessibleForFree": true, "version": "4", "author": {"@type": "Person", "name": "Allan C. Stam", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Virginia"}, "sameAs": ["https://scholar.google.com/citations?user=5KU1cqIAAAAJ", "https://en.wikipedia.org/wiki/Allan_C._Stam", "https://www.wikidata.org/wiki/Q57431638"]}, "isPartOf": {"@type": "CreativeWorkSeries", "name": "Superintelligence and Conflict with Humanity", "url": "https://www.tacklebx.com/research"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://www.tacklebx.com/s/satiation-is-not-enough-technical.pdf"}}</script>
+<div id="tbx-guide">
+<div class="wrap">
+<nav aria-label="Tacklebx"><a href="/research">← The research page</a><a href="/research">All the papers</a></nav>
+<p class="k">Technical paper · Paper 11 of the series Superintelligence and Conflict with Humanity · Version 4, 23 December 2026</p>
+<h1>Satiation Is Not Enough</h1>
+<p class="by">Allan C. Stam · University of Virginia</p>
+<h2>Abstract</h2>
+<p>Satiation alone does not make stopping optimal. In a one-sided model
+of conflict over a chain of forts, where failed attacks lose none and
+the machine’s satiable end is a nonnegative flow lost at defeat, we
+prove in Lean that satiation removes the end term from the next fort’s
+gain but leaves a security term. If the satiated value is positive and,
+from a satiated holding below domination up, the strike hazard is
+nonincreasing, never certain, and strictly lowest at domination,
+stopping there fails below a positive attack cost. If holdings do not
+reduce the hazard, a satiated machine stops at every cost, and a high
+enough cost makes stopping optimal in any case. With no threat and
+nonincreasing marginal values, stopping is optimal exactly when the next
+fort’s capitalized, odds-weighted marginal value is at most one attack’s
+cost. With humanity as fixed-capability communities that can pull a plug
+needing all or build a rival needing one, we prove on paper that a
+stationary Markov equilibrium with peace at satiation exists exactly
+when no community gains from striking alone there. In Lean, adding
+communities dissolves an imperfect, costly plug under fixed stakes,
+while fixed rival-building propensities block cheap stopping when rival
+danger is nonincreasing, never certain and zero at domination. On paper,
+in symmetric equilibrium with costly strikes and calibrated payoffs,
+each community’s chosen building probability is at most a constant over
+their number. An example with low human losses at satiation has a
+peaceful equilibrium at every cost, while one with high losses and many
+communities blocks cheap stopping. The model has one machine, complete
+information and no bargaining, takes hazards or payoffs as given, and
+measures nothing. Section 8.1 separates what is unmeasured and can be
+studied now from what is hidden, unobservable beforehand or beyond
+conduct tests, with untested advice on safeguards and rivals.</p>
+<p class="l"><a href="/s/satiation-is-not-enough-technical.pdf">Read the technical paper (PDF)</a><a href="/research/satiation-is-not-enough">Read the plain-language guide</a><a href="/research/versions">Versions</a></p>
+</div>
+</div>

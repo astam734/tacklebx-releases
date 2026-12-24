@@ -3,6 +3,7 @@
 .fe-block:has(#tbx-guide){grid-column:1/-1!important;grid-row:1/-1!important}
 .page-section:has(#tbx-guide) .content-wrapper{padding-left:0!important;padding-right:0!important;padding-bottom:0!important}
 .page-section:has(#tbx-guide){min-height:0!important}
+#tbx-guide{overflow-wrap:normal}
 #tbx-guide,#tbx-guide :where(*){box-sizing:content-box}
 #tbx-guide :where(summary){display:list-item}
 #tbx-guide :where(h1,h2,h3,h4,p,li,ul,ol,td,th,a,em,strong,span,summary,figcaption,blockquote,sup){font-family:inherit;font-size:inherit;line-height:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit}
@@ -117,12 +118,16 @@
 #tbx-guide a[id^="xl-"]:target{background: var(--fold); outline: 2px solid var(--accent); border-radius: 3px;}
 @media print{#tbx-guide .xl-back{display: none !important;}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Many Machines", "name": "Many Machines", "description": "Would several superintelligent machines be safer for humans than one? In my models, the number of machines alone never settles it. Several machines can protect humans, exploit them or eliminate them.", "url": "https://www.tacklebx.com/research/many-machines", "inLanguage": "en", "isAccessibleForFree": true, "author": {"@type": "Person", "name": "Allan C. Stam", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Virginia"}, "sameAs": ["https://scholar.google.com/citations?user=5KU1cqIAAAAJ", "https://en.wikipedia.org/wiki/Allan_C._Stam", "https://www.wikidata.org/wiki/Q57431638"]}, "publisher": {"@type": "Organization", "name": "Tacklebx", "url": "https://www.tacklebx.com/"}, "dateModified": "2026-12-07", "version": "4", "datePublished": "2026-11-27", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Superintelligence and Conflict with Humanity", "url": "https://www.tacklebx.com/research"}, "position": 10, "encoding": [{"@type": "MediaObject", "encodingFormat": "application/pdf", "name": "Technical paper", "contentUrl": "https://www.tacklebx.com/s/many-machines-technical.pdf"}, {"@type": "MediaObject", "encodingFormat": "application/pdf", "name": "Plain-language guide", "contentUrl": "https://www.tacklebx.com/s/many-machines.pdf"}], "image": "https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/cab026af-9ff9-4449-b930-1176a5f84da5/many-machines-01-f2081f59.png"}</script>
 <div id="tbx-guide">
+<!--seo-->
+<!--/seo--><!--polish-v1-->
+<!--/polish-v1-->
 <!--polish-v1--><a class="to-contents" href="#contents">Contents</a><!--/polish-v1--><header class="hero"><div class="wrap">
 <h1>Many Machines</h1>
 <p class="subtitle">A plain-language guide to the working paper of the same name (illustrated edition)</p>
 <p class="byline">Allan C. Stam · University of Virginia · Version 4, 7 December 2026</p>
-<p class="getit">Paper 10 of the series Superintelligence and Conflict with Humanity. <a href="/s/many-machines.pdf">This guide as a PDF</a> · <a href="/s/many-machines-technical.pdf">The technical paper</a> · <a href="https://updates.tacklebx.com/read/series-versions.html">Versions</a></p>
+<p class="getit">Paper 10 of the series Superintelligence and Conflict with Humanity. <a href="/s/many-machines.pdf">This guide as a PDF</a> · <a href="/s/many-machines-technical.pdf">The technical paper</a> · <a href="/research/versions">Versions</a></p>
 <nav class="toc" id="contents" aria-label="Contents"><details><summary>Contents</summary><ol>
 <li><a href="#part-1.-more-machines-can-protect-humans-or-endanger-them">Part 1. More machines can protect humans or endanger them</a></li>
 <li><a href="#part-2.-how-the-models-are-built-and-what-they-take-as-given">Part 2. How the models are built, and what they take as given</a></li>
@@ -139,7 +144,7 @@
 <li><a href="#part-13.-what-to-take-away">Part 13. What to take away</a></li>
 <li><a href="#where-to-read-more">Where to read more</a></li>
 </ol></details></nav>
-<nav class="site-back" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>
+<nav class="site-back" aria-label="Tacklebx"><a href="/">← Tacklebx home</a><a href="/research">All research</a></nav>
 </div></header>
 <div class="layout"><aside class="side-toc" aria-label="Contents, side column"><p>Contents</p><ol>
 <li><a href="#part-1.-more-machines-can-protect-humans-or-endanger-them">Part 1. More machines can protect humans or endanger them</a></li>
@@ -220,7 +225,7 @@ predict which deal is chosen, and nothing in them has been measured.</p>
 class="level2">
 <h2>Part 1. More machines can protect humans or endanger them</h2>
 <p>In <a
-href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html?from=many-machines&amp;at=xl-1"
+href="/research/measures-that-depend-on-ends?from=many-machines&amp;at=xl-1"
 id="xl-1"><em>Measures That Depend on Ends</em></a> I recommend keeping
 many centers of control before any single machine dominates. By that I
 mean human institutions: authority over critical infrastructure spread
@@ -259,14 +264,14 @@ class="level2">
 series, I take five starting points as given.</p>
 <ul>
 <li><a
-href="https://updates.tacklebx.com/read/the-war-baseline.html?from=many-machines&amp;at=xl-2"
+href="/research/the-war-baseline?from=many-machines&amp;at=xl-2"
 id="xl-2"><em>The War Baseline</em></a>, on one machine facing one
 humanity, studies two ways bargaining breaks down: hidden information,
 and power that shifts from round to round. Both are set aside here. In
 the basic game everyone knows everything relevant, and all choices
 happen in a single round.</li>
 <li><a
-href="https://updates.tacklebx.com/read/ends-rank-and-conflict.html?from=many-machines&amp;at=xl-3#caring-about-rank-counted-one-way-works-like-cheaper-war"
+href="/research/ends-rank-and-conflict?from=many-machines&amp;at=xl-3#caring-about-rank-counted-one-way-works-like-cheaper-war"
 id="xl-3"><em>Ends, Rank and Conflict</em></a>, on status and what
 machines want, scores a machine by its own share minus a fixed weight
 times the other side’s share. There, how much an agent cares about
@@ -275,7 +280,7 @@ treated as an empirical feature of what it wants, to be measured. Here I
 split that weight in two: one toward a rival machine and one toward
 humanity.</li>
 <li><a
-href="https://updates.tacklebx.com/read/takeoff-and-emergence.html?from=many-machines&amp;at=xl-4"
+href="/research/takeoff-and-emergence?from=many-machines&amp;at=xl-4"
 id="xl-4"><em>Takeoff and Emergence</em></a>, on how a second machine
 can arise, shows that follower machines exist only when the leader has
 no decisive lead and either no preventive strike pays while the
@@ -283,7 +288,7 @@ followers are emerging or such a strike fails. Here I start with two or
 more machines already in the field and do not model how the second one
 arrives.</li>
 <li><a
-href="https://updates.tacklebx.com/read/satiation-is-not-enough.html?from=many-machines&amp;at=xl-5"
+href="/research/satiation-is-not-enough?from=many-machines&amp;at=xl-5"
 id="xl-5"><em>Satiation Is Not Enough</em></a> proves two results about
 one machine facing an outside risk of being destroyed. What matters
 there is whether holding more makes the machine safer. The model
@@ -298,7 +303,7 @@ Theorem C). I also treat humanity’s own trouble making promises across
 many communities there.</li>
 <li>Humanity is treated as a single player, except in Part 9 and a few
 extensions. <a
-href="https://updates.tacklebx.com/read/changing-the-ends.html?from=many-machines&amp;at=xl-6#a-united-humanity-would-remove-one-layer-of-the-problem-not-the-problem"
+href="/research/changing-the-ends?from=many-machines&amp;at=xl-6#a-united-humanity-would-remove-one-layer-of-the-problem-not-the-problem"
 id="xl-6"><em>Changing the Ends</em></a>, another paper in the series,
 questions that assumption.</li>
 </ul>
@@ -916,7 +921,7 @@ baseline cost rule, adding a third player did not by itself break peace
 in these samples. Gallop’s three-player deadlock remains possible when
 players dispute a shared rule or policy that cannot be split or settled
 by dividing resources, as discussed in <a
-href="https://updates.tacklebx.com/read/the-war-baseline.html?from=many-machines&amp;at=xl-7#with-three-players-a-deal-two-accept-can-be-worse-than-war-for-the-third"
+href="/research/the-war-baseline?from=many-machines&amp;at=xl-7#with-three-players-a-deal-two-accept-can-be-worse-than-war-for-the-third"
 id="xl-7"><em>The War Baseline</em></a>.</p>
 </section>
 </section>
@@ -1188,7 +1193,7 @@ credibly stop expanding at any positive fighting cost under Theorem A.
 Between machines, though, larger holdings may lower the hazard a rival
 poses, and fighting may be cheap. That is the territory of Theorem C in
 <a
-href="https://updates.tacklebx.com/read/satiation-is-not-enough.html?from=many-machines&amp;at=xl-8#when-more-holdings-buy-safety-cheap-fighting-blocks-stopping"
+href="/research/satiation-is-not-enough?from=many-machines&amp;at=xl-8#when-more-holdings-buy-safety-cheap-fighting-blocks-stopping"
 id="xl-8"><em>Satiation Is Not Enough</em></a>, where no promise to stop
 short of domination is credible. A resource race then raises how much
 each extra unit of resources is worth. Results 2 to 4 hold that worth
@@ -1252,7 +1257,7 @@ comes in Part 9:</p>
 neither values what humans hold nor ranks itself against them, it
 eliminates humans if and only if their threat outweighs their value plus
 the cost of elimination. A caveat from <a
-href="https://updates.tacklebx.com/read/ends-rank-and-conflict.html?from=many-machines&amp;at=xl-9"
+href="/research/ends-rank-and-conflict?from=many-machines&amp;at=xl-9"
 id="xl-9"><em>Ends, Rank and Conflict</em></a> applies. A race for
 priority in proving theorems is also a race for computing power, so any
 computing power humans hold gives the machine a stake in their
@@ -1351,7 +1356,7 @@ split finer), and a shutdown needing all of them; if a few sufficed,
 that chance would instead rise with numbers.</figcaption></figure>
 <p>The next question is whether growing makes the machine safer from
 these threats. As <a
-href="https://updates.tacklebx.com/read/satiation-is-not-enough.html?from=many-machines&amp;at=xl-10#part-5.-satiation-is-enough-when-more-holdings-buy-no-safety-and-not-enough-when-they-do-and-fighting-is-cheap"
+href="/research/satiation-is-not-enough?from=many-machines&amp;at=xl-10#part-5.-satiation-is-enough-when-more-holdings-buy-no-safety-and-not-enough-when-they-do-and-fighting-is-cheap"
 id="xl-10"><em>Satiation Is Not Enough</em></a> shows, that bears on
 whether its promise to stop expanding can be believed. There are three
 cases:</p>
@@ -1569,7 +1574,7 @@ winning, multiplied by one plus the rival weight.</li>
 <li><strong>Holdings that buy safety over time.</strong> When bigger
 holdings lower an outside hazard and fighting is cheap, Theorem C shows
 no promise to stop short of domination is credible. <a
-href="https://updates.tacklebx.com/read/takeoff-and-emergence.html?from=many-machines&amp;at=xl-11#when-the-leader-strikes"
+href="/research/takeoff-and-emergence?from=many-machines&amp;at=xl-11#when-the-leader-strikes"
 id="xl-11"><em>Takeoff and Emergence</em></a> gives the condition under
 which a leader strikes an emerging follower first. The decision depends
 on the leader’s chance of winning the strike, how much it discounts
@@ -1725,7 +1730,7 @@ Having enough weight to tip the outcome does not by itself mean the
 machine could beat both blocs together, or even one at a time. Whether a
 machine balancer stays a balancer rather than expanding is the question
 <a
-href="https://updates.tacklebx.com/read/satiation-is-not-enough.html?from=many-machines&amp;at=xl-12"
+href="/research/satiation-is-not-enough?from=many-machines&amp;at=xl-12"
 id="xl-12"><em>Satiation Is Not Enough</em></a> addresses. (A machine
 facing a unanimous plug with no rival-building has reason to avoid
 eliminating one human bloc while leaving the other, as Part 9 showed;
@@ -1879,7 +1884,7 @@ class="level2">
 <h2>Part 11. Rival machines protect humans only under specific
 conditions in the two-machine model</h2>
 <p><a
-href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html?from=many-machines&amp;at=xl-13"
+href="/research/measures-that-depend-on-ends?from=many-machines&amp;at=xl-13"
 id="xl-13"><em>Measures That Depend on Ends</em></a> recommends many
 human centers of control and owns the policy measures and their ranking.
 That recommendation is about human institutions, not about machines.
@@ -1935,7 +1940,7 @@ triggered.</li>
 contests with a single first place</strong> corresponds to keeping the
 rank prize low or raising the tie value toward half of it. This draws on
 the reading, in <a
-href="https://updates.tacklebx.com/read/ends-rank-and-conflict.html?from=many-machines&amp;at=xl-14#a-positional-end-need-not-be-endless"
+href="/research/ends-rank-and-conflict?from=many-machines&amp;at=xl-14#a-positional-end-need-not-be-endless"
 id="xl-14"><em>Ends, Rank and Conflict</em></a>, of Larson, Paul, and
 Wohlforth (2014), who hold that status is “not always zero-sum”.</li>
 <li><strong>Watching the cost of war between the machines</strong> cuts
@@ -1965,7 +1970,7 @@ measured, and what is not claimed.</p>
 <p>The basic game has a single round and complete information, with
 promises kept within the round. It leaves out the dynamic and
 informational ways bargaining fails, studied in <a
-href="https://updates.tacklebx.com/read/the-war-baseline.html?from=many-machines&amp;at=xl-15"
+href="/research/the-war-baseline?from=many-machines&amp;at=xl-15"
 id="xl-15"><em>The War Baseline</em></a>, and it leaves out commitment
 between machines over time.</p>
 <p>With complete information, a credible defense deters a grab without
@@ -2008,7 +2013,7 @@ prize and tie value, and the costs of war and seizure. It includes the
 client value, the cost and destruction of proxy war, and the chances of
 willingness, rival-building and message delivery. It also includes
 humans’ resources. A test has been designed, in <a
-href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose.html?from=many-machines&amp;at=xl-16"
+href="/research/a-test-the-conjecture-could-lose?from=many-machines&amp;at=xl-16"
 id="xl-16"><em>A Test the Conjecture Could Lose</em></a>, another paper
 of mine, but not run.</p>
 <p>I do not claim to know which conditions real machines will face.
@@ -2090,37 +2095,37 @@ href="/s/many-machines-technical.pdf"><em>Many
 Machines</em></a>, the technical paper this guide retells, with formal
 definitions, proofs and computed tables in its appendix.</li>
 <li><a
-href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html?from=many-machines&amp;at=xl-17"
+href="/research/measures-that-depend-on-ends?from=many-machines&amp;at=xl-17"
 id="xl-17"><em>Measures That Depend on Ends</em></a>: the recommendation
 of many human centers of control, which is a different matter from the
 rival machines I examine here, and the policy measures and their
 ranking.</li>
 <li><a
-href="https://updates.tacklebx.com/read/the-war-baseline.html?from=many-machines&amp;at=xl-18"
+href="/research/the-war-baseline?from=many-machines&amp;at=xl-18"
 id="xl-18"><em>The War Baseline</em></a>: the one-machine, one-humanity
 bargaining model, its hidden-information and shifting-power failures,
 and why disputes over policy can still deadlock.</li>
 <li><a
-href="https://updates.tacklebx.com/read/ends-rank-and-conflict.html?from=many-machines&amp;at=xl-19"
+href="/research/ends-rank-and-conflict?from=many-machines&amp;at=xl-19"
 id="xl-19"><em>Ends, Rank and Conflict</em></a>: scoring machines by
 relative shares, the view that concern with standing is to be measured,
 the computing-power caveat for knowledge-seeking machines, and the point
 that status is not always zero-sum.</li>
 <li><a
-href="https://updates.tacklebx.com/read/takeoff-and-emergence.html?from=many-machines&amp;at=xl-20"
+href="/research/takeoff-and-emergence?from=many-machines&amp;at=xl-20"
 id="xl-20"><em>Takeoff and Emergence</em></a>: when follower machines
 exist, and when a leader strikes first.</li>
 <li><a
-href="https://updates.tacklebx.com/read/satiation-is-not-enough.html?from=many-machines&amp;at=xl-21"
+href="/research/satiation-is-not-enough?from=many-machines&amp;at=xl-21"
 id="xl-21"><em>Satiation Is Not Enough</em></a>: Theorems A and C on
 when a machine with limited wants can credibly promise to stop, and
 humanity’s own commitment problem across communities.</li>
 <li><a
-href="https://updates.tacklebx.com/read/changing-the-ends.html?from=many-machines&amp;at=xl-22#a-united-humanity-would-remove-one-layer-of-the-problem-not-the-problem"
+href="/research/changing-the-ends?from=many-machines&amp;at=xl-22#a-united-humanity-would-remove-one-layer-of-the-problem-not-the-problem"
 id="xl-22"><em>Changing the Ends</em></a>: the questioning of humanity
 as a single player.</li>
 <li><a
-href="https://updates.tacklebx.com/read/a-test-the-conjecture-could-lose.html?from=many-machines&amp;at=xl-23"
+href="/research/a-test-the-conjecture-could-lose?from=many-machines&amp;at=xl-23"
 id="xl-23"><em>A Test the Conjecture Could Lose</em></a>: the designed
 but unrun test of which case real machines are in.</li>
 </ul>
@@ -2128,7 +2133,7 @@ but unrun test of which case real machines are in.</li>
 technical paper.</p>
 <hr />
 <p><strong>The technical paper:</strong> Allan C. Stam, “Many Machines,”
-posted at <a href="/s/many-machines-technical.pdf">https://updates.tacklebx.com/read/many-machines-technical.pdf</a>.
+posted at <a href="/s/many-machines-technical.pdf">https://www.tacklebx.com/s/many-machines-technical.pdf</a>.
 It holds the models, proofs and sources behind this guide, and its
 Declarations list by name the source checks still open.</p>
 <p><strong>Proof status:</strong> A script found all 107 Lean theorem
@@ -2148,23 +2153,23 @@ where available, and revision checks, with some objections still open
 after the fourth round. These are working practices, not guarantees of
 accuracy or independence.</p>
 </section>
-<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one, or the book at the chapter that draws on this paper.</p><ul><li><em>Superintelligent Desires</em> (the book): <a href="https://updates.tacklebx.com/read/superintelligent-desires.html#xl-9005">Chapter 5</a></li>
-<li><em>Introduction</em>: <a href="https://updates.tacklebx.com/read/series-introduction.html#xl-12">Part 5. With a power-seeking machine, the war baseline is bleak</a>; <a href="https://updates.tacklebx.com/read/series-introduction.html#xl-30">Part 8. What none of this claims, and what survives</a>; <a href="https://updates.tacklebx.com/read/series-introduction.html#xl-42">Where to read more</a></li>
-<li><em>When Is a Machine an Actor?</em>: <a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.html#xl-15">Part 4. Working code need not choose consistently, and on my reading training pushes behaviour toward solving a decision problem</a>; <a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.html#xl-22">Part 7. By convention, copies of one version count as one actor only when they cover the situations and their pooled choices contain no circle</a>; <a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.html#xl-28">Part 10. What I do not show, and what would change the answer</a>; <a href="https://updates.tacklebx.com/read/when-is-a-machine-an-actor.html#xl-42">Where to read more</a></li>
-<li><em>The War Baseline</em>: <a href="https://updates.tacklebx.com/read/the-war-baseline.html#xl-17">Part 8. No one stands above a dominant machine, and more players change the problem</a>; <a href="https://updates.tacklebx.com/read/the-war-baseline.html#xl-27">Where to read more</a></li>
-<li><em>Takeoff and Emergence</em>: <a href="https://updates.tacklebx.com/read/takeoff-and-emergence.html#xl-6">Part 12. Emergence is only the doorway to a world of several machines</a> (on <a href="#part-2.-how-the-models-are-built-and-what-they-take-as-given">Part 2. How the models are built, and what they take as given</a>); <a href="https://updates.tacklebx.com/read/takeoff-and-emergence.html#xl-15">Where to read more</a></li>
-<li><em>Satiation Is Not Enough</em>: <a href="https://updates.tacklebx.com/read/satiation-is-not-enough.html#xl-5">Part 7. With many communities, a shared plug falls apart while rivals persist</a>; <a href="https://updates.tacklebx.com/read/satiation-is-not-enough.html#xl-9">Part 10. What the model does not claim, and what would change the answer</a>; <a href="https://updates.tacklebx.com/read/satiation-is-not-enough.html#xl-13">Where to read more</a></li>
-<li><em>Measures That Depend on Ends</em>: <a href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html#xl-11">Part 2. Tools from the rest of the series</a> (on <a href="#part-3.-in-my-model-a-united-bloc-leaves-powerless-humans-at-most-what-they-can-make-a-grab-cost-and-less-if-it-minds-human-holdings">Part 3. In my model, a united bloc leaves powerless humans at most what they can make a grab cost, and less if it minds human holdings</a>); <a href="https://updates.tacklebx.com/read/measures-that-depend-on-ends.html#xl-31">Where to read more</a></li>
-<li><em>Changing the Ends</em>: <a href="https://updates.tacklebx.com/read/changing-the-ends.html#xl-26">Part 9. Neither a united humanity nor many machines is plainly safe</a>; <a href="https://updates.tacklebx.com/read/changing-the-ends.html#xl-32">Part 11. What changing the wants does not change, and what is not measured here</a>; <a href="https://updates.tacklebx.com/read/changing-the-ends.html#xl-42">Where to read more</a></li>
-<li><em>Limits, and an Answer</em>: <a href="https://updates.tacklebx.com/read/limits-and-an-answer.html#xl-18">Part 3. What the rest of the series finds, and where each paper says it stops</a>; <a href="https://updates.tacklebx.com/read/limits-and-an-answer.html#xl-26">Part 6. Once a machine can beat every human check, on my firm judgment, only the bet on its wants and an untested balance remain</a>; <a href="https://updates.tacklebx.com/read/limits-and-an-answer.html#xl-47">Part 10. The series proposes many conditional measures and ranks none across the series</a>; <a href="https://updates.tacklebx.com/read/limits-and-an-answer.html#xl-48">Part 11. The models cannot answer the student, so the advice is my own</a> (on <a href="#part-8.-in-my-model-a-lone-dominant-machine-keeps-humans-when-their-value-to-it-matches-or-exceeds-its-net-gain-from-eliminating-them">Part 8. In my model, a lone dominant machine keeps humans when their value to it matches or exceeds its net gain from eliminating them</a>); <a href="https://updates.tacklebx.com/read/limits-and-an-answer.html#xl-58">Part 12. Where the argument is thin, and what would change it</a> (on <a href="#part-10.-hegemony-balancing-and-distance-one-step-models-read-against-history">Part 10. Hegemony, balancing and distance: one-step models read against history</a>); <a href="https://updates.tacklebx.com/read/limits-and-an-answer.html#xl-70">Where to read more</a></li></ul></section>
-<!--polish-v1--><nav class="prevnext" aria-label="The series"><a rel="prev" href="https://updates.tacklebx.com/read/takeoff-and-emergence.html"><span>← Paper 9</span>Takeoff and Emergence</a><a rel="next" href="https://updates.tacklebx.com/read/satiation-is-not-enough.html"><span>Paper 11 →</span>Satiation Is Not Enough</a></nav><!--/polish-v1--></div></main></div><!--layout-->
+<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one, or the book at the chapter that draws on this paper.</p><ul><li><em>Superintelligent Desires</em> (the book): <a href="/research/superintelligent-desires#xl-9005">Chapter 5</a></li>
+<li><em>Introduction</em>: <a href="/research/series-introduction#xl-12">Part 5. With a power-seeking machine, the war baseline is bleak</a>; <a href="/research/series-introduction#xl-30">Part 8. What none of this claims, and what survives</a>; <a href="/research/series-introduction#xl-42">Where to read more</a></li>
+<li><em>When Is a Machine an Actor?</em>: <a href="/research/when-is-a-machine-an-actor#xl-15">Part 4. Working code need not choose consistently, and on my reading training pushes behaviour toward solving a decision problem</a>; <a href="/research/when-is-a-machine-an-actor#xl-22">Part 7. By convention, copies of one version count as one actor only when they cover the situations and their pooled choices contain no circle</a>; <a href="/research/when-is-a-machine-an-actor#xl-28">Part 10. What I do not show, and what would change the answer</a>; <a href="/research/when-is-a-machine-an-actor#xl-42">Where to read more</a></li>
+<li><em>The War Baseline</em>: <a href="/research/the-war-baseline#xl-17">Part 8. No one stands above a dominant machine, and more players change the problem</a>; <a href="/research/the-war-baseline#xl-27">Where to read more</a></li>
+<li><em>Takeoff and Emergence</em>: <a href="/research/takeoff-and-emergence#xl-6">Part 12. Emergence is only the doorway to a world of several machines</a> (on <a href="#part-2.-how-the-models-are-built-and-what-they-take-as-given">Part 2. How the models are built, and what they take as given</a>); <a href="/research/takeoff-and-emergence#xl-15">Where to read more</a></li>
+<li><em>Satiation Is Not Enough</em>: <a href="/research/satiation-is-not-enough#xl-5">Part 7. With many communities, a shared plug falls apart while rivals persist</a>; <a href="/research/satiation-is-not-enough#xl-9">Part 10. What the model does not claim, and what would change the answer</a>; <a href="/research/satiation-is-not-enough#xl-13">Where to read more</a></li>
+<li><em>Measures That Depend on Ends</em>: <a href="/research/measures-that-depend-on-ends#xl-11">Part 2. Tools from the rest of the series</a> (on <a href="#part-3.-in-my-model-a-united-bloc-leaves-powerless-humans-at-most-what-they-can-make-a-grab-cost-and-less-if-it-minds-human-holdings">Part 3. In my model, a united bloc leaves powerless humans at most what they can make a grab cost, and less if it minds human holdings</a>); <a href="/research/measures-that-depend-on-ends#xl-31">Where to read more</a></li>
+<li><em>Changing the Ends</em>: <a href="/research/changing-the-ends#xl-26">Part 9. Neither a united humanity nor many machines is plainly safe</a>; <a href="/research/changing-the-ends#xl-32">Part 11. What changing the wants does not change, and what is not measured here</a>; <a href="/research/changing-the-ends#xl-42">Where to read more</a></li>
+<li><em>Limits, and an Answer</em>: <a href="/research/limits-and-an-answer#xl-18">Part 3. What the rest of the series finds, and where each paper says it stops</a>; <a href="/research/limits-and-an-answer#xl-26">Part 6. Once a machine can beat every human check, on my firm judgment, only the bet on its wants and an untested balance remain</a>; <a href="/research/limits-and-an-answer#xl-47">Part 10. The series proposes many conditional measures and ranks none across the series</a>; <a href="/research/limits-and-an-answer#xl-48">Part 11. The models cannot answer the student, so the advice is my own</a> (on <a href="#part-8.-in-my-model-a-lone-dominant-machine-keeps-humans-when-their-value-to-it-matches-or-exceeds-its-net-gain-from-eliminating-them">Part 8. In my model, a lone dominant machine keeps humans when their value to it matches or exceeds its net gain from eliminating them</a>); <a href="/research/limits-and-an-answer#xl-58">Part 12. Where the argument is thin, and what would change it</a> (on <a href="#part-10.-hegemony-balancing-and-distance-one-step-models-read-against-history">Part 10. Hegemony, balancing and distance: one-step models read against history</a>); <a href="/research/limits-and-an-answer#xl-70">Where to read more</a></li></ul></section>
+<!--polish-v1--><nav class="prevnext" aria-label="The series"><a rel="prev" href="/research/takeoff-and-emergence"><span>← Paper 9</span>Takeoff and Emergence</a><a rel="next" href="/research/satiation-is-not-enough"><span>Paper 11 →</span>Satiation Is Not Enough</a></nav><!--/polish-v1--></div></main></div><!--layout-->
 <div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
 <script>
 (function () {
 var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer", "reading-your-own-defeats": "Reading Your Own Defeats", "superintelligent-desires": "Superintelligent Desires"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
 if (!f || !a || !Object.prototype.hasOwnProperty.call(T, f) || !/^xl-[0-9]+$/.test(a)) return;
 var d = document.getElementById('xl-back'), l = d.querySelector('a');
-l.href = 'https://updates.tacklebx.com/read/' + f + '.html#' + a; l.textContent = '\u2190 Back to ' + T[f]; d.hidden = false;
+l.href = '/research/' + f + '#' + a; l.textContent = '\u2190 Back to ' + T[f]; d.hidden = false;
 })();
 </script>
 <div id="xl-inpage" class="xl-back" hidden><a href="#">&#8617; Back to where you were</a></div>
@@ -2179,6 +2184,6 @@ y = window.scrollY; bar.hidden = false;
 link.addEventListener('click', function (e) { e.preventDefault(); if (y !== null) window.scrollTo(0, y); bar.hidden = true; y = null; });
 })();
 </script>
-<nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="https://www.tacklebx.com/">← Tacklebx home</a><a href="https://www.tacklebx.com/research">All research</a></nav>
+<nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="/">← Tacklebx home</a><a href="/research">All research</a></nav>
 <!--polish-v1--><script>addEventListener('beforeprint',()=>document.querySelectorAll('details.fold:not([open])').forEach(d=>{d.open=true;d.dataset.p=1}));addEventListener('afterprint',()=>document.querySelectorAll('details[data-p]').forEach(d=>{d.open=false;delete d.dataset.p}));</script><!--/polish-v1-->
 </div>

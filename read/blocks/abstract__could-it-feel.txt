@@ -1,0 +1,56 @@
+<style>
+.fe-block:has(#tbx-guide){grid-column:1/-1!important;grid-row:1/-1!important}
+.page-section:has(#tbx-guide) .content-wrapper{padding-left:0!important;padding-right:0!important;padding-bottom:0!important}
+.page-section:has(#tbx-guide){min-height:0!important}
+#tbx-guide{overflow-wrap:normal}
+#tbx-guide,#tbx-guide :where(*){box-sizing:content-box}
+#tbx-guide :where(summary){display:list-item}
+#tbx-guide :where(h1,h2,h3,h4,p,li,ul,ol,td,th,a,em,strong,span,summary,figcaption,blockquote,sup){font-family:inherit;font-size:inherit;line-height:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit}
+#tbx-guide :where(a){text-decoration:underline}
+#tbx-guide :where(strong,h1,h2,h3,h4){font-weight:700}
+#tbx-guide :where(em){font-style:italic}
+#tbx-guide :where(sup){font-size:smaller;line-height:inherit}
+#tbx-guide{color-scheme: light; --ink:#1c2430; --muted:#5b6572; --rule:#d9dee5; --accent:#1f4e79;}
+#tbx-guide{margin:0; background:#f6f4ef; color:var(--ink); font:400 16.8px/1.65 Georgia, 'Source Serif 4', serif;}
+#tbx-guide .wrap{max-width:672px; margin:0 auto; padding:40px 22.4px 64px;}
+#tbx-guide h1{font:700 30.4px/1.2 -apple-system, 'Segoe UI', sans-serif; margin:3.2px 0 9.6px;}
+#tbx-guide h2{font:700 17.6px/1.3 -apple-system, 'Segoe UI', sans-serif; margin:32px 0 6.4px;}
+#tbx-guide a{color:var(--accent);}
+#tbx-guide .k,#tbx-guide .by,#tbx-guide .l,#tbx-guide nav{font:500 14.4px/1.5 -apple-system, 'Segoe UI', sans-serif; color:var(--muted);}
+#tbx-guide nav a{margin-right:19.2px;}
+#tbx-guide .l{border-top:1px solid var(--rule); margin-top:32px; padding-top:16px;}
+#tbx-guide .l a{margin-right:19.2px;}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "Could It Feel?", "headline": "Could It Feel?", "abstract": "In a replicator model of isolated selection on fixed hardware, for two AI lineages with fixed pressure weights, positive selection and intrinsic weight, and equal persistence, one fixes from any mixed start without mutation, and is the majority under symmetric positive mutation below one half, exactly when its weighted-benefit gain minus extra cost plus any change in direct consciousness contribution is positive, under further assumptions in Section 6. Between types below a theory’s threshold, consciousness adds nothing to the fitness difference. Between types differing only in valence, with no task payoff for valence, costly valence is selected away at equal persistence when its consciousness margin is below its extra cost, yet spreads for every non-negative consciousness weight within the fitness bound when its persistence ratio beats the zero-effect effective-fitness ratio. By the model’s commitments, when consciousness has no direct fitness effect, observed selection trajectories leave the prior over theories unchanged, under further assumptions in Section 9.2; under imitation collapse, constant self-report carries no evidence; and on any route, no static indicator reads a threshold. By construction of the roster, ten of seventeen theories, or six of thirteen without four provisional rows, exclude conventional digital hardware. These two-type, fixed-weight results do not establish outcomes for actual deployment, no named system is assessed, and whether any machine feels stays open.", "url": "https://www.tacklebx.com/research/abstracts/could-it-feel", "inLanguage": "en", "isAccessibleForFree": true, "version": "5", "author": {"@type": "Person", "name": "Allan C. Stam", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Virginia"}, "sameAs": ["https://scholar.google.com/citations?user=5KU1cqIAAAAJ", "https://en.wikipedia.org/wiki/Allan_C._Stam", "https://www.wikidata.org/wiki/Q57431638"]}, "isPartOf": {"@type": "CreativeWorkSeries", "name": "Superintelligence and Conflict with Humanity", "url": "https://www.tacklebx.com/research"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://www.tacklebx.com/s/could-it-feel-technical.pdf"}}</script>
+<div id="tbx-guide">
+<div class="wrap">
+<nav aria-label="Tacklebx"><a href="/research">← The research page</a><a href="/research">All the papers</a></nav>
+<p class="k">Technical paper · Paper 5 of the series Superintelligence and Conflict with Humanity · Version 5, 15 December 2026</p>
+<h1>Could It Feel?</h1>
+<p class="by">Allan C. Stam · University of Virginia</p>
+<h2>Abstract</h2>
+<p>In a replicator model of isolated selection on fixed hardware, for
+two AI lineages with fixed pressure weights, positive selection and
+intrinsic weight, and equal persistence, one fixes from any mixed start
+without mutation, and is the majority under symmetric positive mutation
+below one half, exactly when its weighted-benefit gain minus extra cost
+plus any change in direct consciousness contribution is positive, under
+further assumptions in Section 6. Between types below a theory’s
+threshold, consciousness adds nothing to the fitness difference. Between
+types differing only in valence, with no task payoff for valence, costly
+valence is selected away at equal persistence when its consciousness
+margin is below its extra cost, yet spreads for every non-negative
+consciousness weight within the fitness bound when its persistence ratio
+beats the zero-effect effective-fitness ratio. By the model’s
+commitments, when consciousness has no direct fitness effect, observed
+selection trajectories leave the prior over theories unchanged, under
+further assumptions in Section 9.2; under imitation collapse, constant
+self-report carries no evidence; and on any route, no static indicator
+reads a threshold. By construction of the roster, ten of seventeen
+theories, or six of thirteen without four provisional rows, exclude
+conventional digital hardware. These two-type, fixed-weight results do
+not establish outcomes for actual deployment, no named system is
+assessed, and whether any machine feels stays open.</p>
+<p class="l"><a href="/s/could-it-feel-technical.pdf">Read the technical paper (PDF)</a><a href="/research/could-it-feel">Read the plain-language guide</a><a href="/research/versions">Versions</a></p>
+</div>
+</div>

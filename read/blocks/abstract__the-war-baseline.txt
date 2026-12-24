@@ -1,0 +1,57 @@
+<style>
+.fe-block:has(#tbx-guide){grid-column:1/-1!important;grid-row:1/-1!important}
+.page-section:has(#tbx-guide) .content-wrapper{padding-left:0!important;padding-right:0!important;padding-bottom:0!important}
+.page-section:has(#tbx-guide){min-height:0!important}
+#tbx-guide{overflow-wrap:normal}
+#tbx-guide,#tbx-guide :where(*){box-sizing:content-box}
+#tbx-guide :where(summary){display:list-item}
+#tbx-guide :where(h1,h2,h3,h4,p,li,ul,ol,td,th,a,em,strong,span,summary,figcaption,blockquote,sup){font-family:inherit;font-size:inherit;line-height:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit}
+#tbx-guide :where(a){text-decoration:underline}
+#tbx-guide :where(strong,h1,h2,h3,h4){font-weight:700}
+#tbx-guide :where(em){font-style:italic}
+#tbx-guide :where(sup){font-size:smaller;line-height:inherit}
+#tbx-guide{color-scheme: light; --ink:#1c2430; --muted:#5b6572; --rule:#d9dee5; --accent:#1f4e79;}
+#tbx-guide{margin:0; background:#f6f4ef; color:var(--ink); font:400 16.8px/1.65 Georgia, 'Source Serif 4', serif;}
+#tbx-guide .wrap{max-width:672px; margin:0 auto; padding:40px 22.4px 64px;}
+#tbx-guide h1{font:700 30.4px/1.2 -apple-system, 'Segoe UI', sans-serif; margin:3.2px 0 9.6px;}
+#tbx-guide h2{font:700 17.6px/1.3 -apple-system, 'Segoe UI', sans-serif; margin:32px 0 6.4px;}
+#tbx-guide a{color:var(--accent);}
+#tbx-guide .k,#tbx-guide .by,#tbx-guide .l,#tbx-guide nav{font:500 14.4px/1.5 -apple-system, 'Segoe UI', sans-serif; color:var(--muted);}
+#tbx-guide nav a{margin-right:19.2px;}
+#tbx-guide .l{border-top:1px solid var(--rule); margin-top:32px; padding-top:16px;}
+#tbx-guide .l a{margin-right:19.2px;}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "The War Baseline", "headline": "The War Baseline", "abstract": "If a superintelligence is unitary and rational, maximizes power and duration, fights far more cheaply than humans once it can protect itself and its contested inputs are safe from substantial human damage, and wants divisible, transferable, cumulative compute, energy and matter, the bargaining theory of war suggests, without showing, a bleak baseline. Once dominant, the machine cannot credibly promise costly restraint, and humanity cannot credibly promise never to build a profitable rival. In Powell’s (2006) model, arrival triggers preventive war only if the discounted shift in fighting payoffs outruns what fighting destroys, which the premises leave undecided. Within the scope of Smith and Stam’s unpublished 2001 model, one-shot lump-sum concessions of power-conferring inputs fail because the receiver cannot commit to stop; in Fearon’s (1996) model, when the odds move smoothly, fine enough slices avoid war while dispossessing humans where small gains move the odds a lot, and lump versus sliced transfer stays open. By premise, non-power payments have no grip on a power maximizer, and no third party stands above a dominant machine. By definition, the arrival commitment problem holds beyond power maximization; in small models, so does a continuation-valuing end’s security motive when holdings raise survival, whereas examples show bargaining width, the heartland exit and satisfaction depend on power maximization. These are readings of mostly untested interstate models, not forecasts; we attach no probability to war or catastrophe.", "url": "https://www.tacklebx.com/research/abstracts/the-war-baseline", "inLanguage": "en", "isAccessibleForFree": true, "version": "3", "author": {"@type": "Person", "name": "Allan C. Stam", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Virginia"}, "sameAs": ["https://scholar.google.com/citations?user=5KU1cqIAAAAJ", "https://en.wikipedia.org/wiki/Allan_C._Stam", "https://www.wikidata.org/wiki/Q57431638"]}, "isPartOf": {"@type": "CreativeWorkSeries", "name": "Superintelligence and Conflict with Humanity", "url": "https://www.tacklebx.com/research"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://www.tacklebx.com/s/the-war-baseline-technical.pdf"}}</script>
+<div id="tbx-guide">
+<div class="wrap">
+<nav aria-label="Tacklebx"><a href="/research">← The research page</a><a href="/research">All the papers</a></nav>
+<p class="k">Technical paper · Paper 6 of the series Superintelligence and Conflict with Humanity · Version 3, 23 December 2026</p>
+<h1>The War Baseline</h1>
+<p class="by">Allan C. Stam · University of Virginia</p>
+<h2>Abstract</h2>
+<p>If a superintelligence is unitary and rational, maximizes power and
+duration, fights far more cheaply than humans once it can protect itself
+and its contested inputs are safe from substantial human damage, and
+wants divisible, transferable, cumulative compute, energy and matter,
+the bargaining theory of war suggests, without showing, a bleak
+baseline. Once dominant, the machine cannot credibly promise costly
+restraint, and humanity cannot credibly promise never to build a
+profitable rival. In Powell’s (2006) model, arrival triggers preventive
+war only if the discounted shift in fighting payoffs outruns what
+fighting destroys, which the premises leave undecided. Within the scope
+of Smith and Stam’s unpublished 2001 model, one-shot lump-sum
+concessions of power-conferring inputs fail because the receiver cannot
+commit to stop; in Fearon’s (1996) model, when the odds move smoothly,
+fine enough slices avoid war while dispossessing humans where small
+gains move the odds a lot, and lump versus sliced transfer stays open.
+By premise, non-power payments have no grip on a power maximizer, and no
+third party stands above a dominant machine. By definition, the arrival
+commitment problem holds beyond power maximization; in small models, so
+does a continuation-valuing end’s security motive when holdings raise
+survival, whereas examples show bargaining width, the heartland exit and
+satisfaction depend on power maximization. These are readings of mostly
+untested interstate models, not forecasts; we attach no probability to
+war or catastrophe.</p>
+<p class="l"><a href="/s/the-war-baseline-technical.pdf">Read the technical paper (PDF)</a><a href="/research/the-war-baseline">Read the plain-language guide</a><a href="/research/versions">Versions</a></p>
+</div>
+</div>

@@ -1,0 +1,60 @@
+<style>
+.fe-block:has(#tbx-guide){grid-column:1/-1!important;grid-row:1/-1!important}
+.page-section:has(#tbx-guide) .content-wrapper{padding-left:0!important;padding-right:0!important;padding-bottom:0!important}
+.page-section:has(#tbx-guide){min-height:0!important}
+#tbx-guide{overflow-wrap:normal}
+#tbx-guide,#tbx-guide :where(*){box-sizing:content-box}
+#tbx-guide :where(summary){display:list-item}
+#tbx-guide :where(h1,h2,h3,h4,p,li,ul,ol,td,th,a,em,strong,span,summary,figcaption,blockquote,sup){font-family:inherit;font-size:inherit;line-height:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit}
+#tbx-guide :where(a){text-decoration:underline}
+#tbx-guide :where(strong,h1,h2,h3,h4){font-weight:700}
+#tbx-guide :where(em){font-style:italic}
+#tbx-guide :where(sup){font-size:smaller;line-height:inherit}
+#tbx-guide{color-scheme: light; --ink:#1c2430; --muted:#5b6572; --rule:#d9dee5; --accent:#1f4e79;}
+#tbx-guide{margin:0; background:#f6f4ef; color:var(--ink); font:400 16.8px/1.65 Georgia, 'Source Serif 4', serif;}
+#tbx-guide .wrap{max-width:672px; margin:0 auto; padding:40px 22.4px 64px;}
+#tbx-guide h1{font:700 30.4px/1.2 -apple-system, 'Segoe UI', sans-serif; margin:3.2px 0 9.6px;}
+#tbx-guide h2{font:700 17.6px/1.3 -apple-system, 'Segoe UI', sans-serif; margin:32px 0 6.4px;}
+#tbx-guide a{color:var(--accent);}
+#tbx-guide .k,#tbx-guide .by,#tbx-guide .l,#tbx-guide nav{font:500 14.4px/1.5 -apple-system, 'Segoe UI', sans-serif; color:var(--muted);}
+#tbx-guide nav a{margin-right:19.2px;}
+#tbx-guide .l{border-top:1px solid var(--rule); margin-top:32px; padding-top:16px;}
+#tbx-guide .l a{margin-right:19.2px;}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "headline": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "abstract": "By definition, we separate assigned rank (a position in an ordering, given a comparison group and a criterion), positionality (a preference over rank) and rank competition (conduct). On our reading, the observational studies of states reviewed establish associations and case readings, not tested mechanisms, and their pathways to violence remain consistent with security and material motives. Eight dimensions of ends, inputs and convertibility frame an untested conjecture with four planks: standing ends not payable in recognition predict conquest and coercive killing; totalizing ends put expulsion, genocide or forced assimilation on the menu; demands for occupied sites, or for holdings or inputs beyond unoccupied supply, bring dispossession when exchange fails; and satiable ends with low input needs widen the set of beliefs under which a deal exists. Under relative-share utility in static models of a unit prize without side payments, partly Lean-checked, comparing prize shares under shared odds acts like lower war costs, while valuing rival losses can leave no feasible deal when a positional machine that fights free or cheaply is nearly sure to beat humans facing costly war. Under capped utility and winner-take-all war, satiation never narrows the feasible set and opens a deal only under differing beliefs. A companion paper’s dynamic model shows that under stated conditions security still blocks cheap stopping when conquest lowers a satiated machine’s defeat hazard; in our judgment, once input demand and security are counted, ends alone may change little for a machine that fights cheaply and needs large rival inputs. The biographies only illustrate the dimensions, the strategic account each plank must beat is not reviewed here, and the tests are owed.", "url": "https://www.tacklebx.com/research/abstracts/ends-rank-and-conflict", "inLanguage": "en", "isAccessibleForFree": true, "version": "4", "author": {"@type": "Person", "name": "Allan C. Stam", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Virginia"}, "sameAs": ["https://scholar.google.com/citations?user=5KU1cqIAAAAJ", "https://en.wikipedia.org/wiki/Allan_C._Stam", "https://www.wikidata.org/wiki/Q57431638"]}, "isPartOf": {"@type": "CreativeWorkSeries", "name": "Superintelligence and Conflict with Humanity", "url": "https://www.tacklebx.com/research"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://www.tacklebx.com/s/ends-rank-and-conflict-technical.pdf"}}</script>
+<div id="tbx-guide">
+<div class="wrap">
+<nav aria-label="Tacklebx"><a href="/research">← The research page</a><a href="/research">All the papers</a></nav>
+<p class="k">Technical paper · Paper 12 of the series Superintelligence and Conflict with Humanity · Version 4, 23 December 2026</p>
+<h1>Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict</h1>
+<p class="by">Allan C. Stam · University of Virginia</p>
+<h2>Abstract</h2>
+<p>By definition, we separate assigned rank (a position in an ordering,
+given a comparison group and a criterion), positionality (a preference
+over rank) and rank competition (conduct). On our reading, the
+observational studies of states reviewed establish associations and case
+readings, not tested mechanisms, and their pathways to violence remain
+consistent with security and material motives. Eight dimensions of ends,
+inputs and convertibility frame an untested conjecture with four planks:
+standing ends not payable in recognition predict conquest and coercive
+killing; totalizing ends put expulsion, genocide or forced assimilation
+on the menu; demands for occupied sites, or for holdings or inputs
+beyond unoccupied supply, bring dispossession when exchange fails; and
+satiable ends with low input needs widen the set of beliefs under which
+a deal exists. Under relative-share utility in static models of a unit
+prize without side payments, partly Lean-checked, comparing prize shares
+under shared odds acts like lower war costs, while valuing rival losses
+can leave no feasible deal when a positional machine that fights free or
+cheaply is nearly sure to beat humans facing costly war. Under capped
+utility and winner-take-all war, satiation never narrows the feasible
+set and opens a deal only under differing beliefs. A companion paper’s
+dynamic model shows that under stated conditions security still blocks
+cheap stopping when conquest lowers a satiated machine’s defeat hazard;
+in our judgment, once input demand and security are counted, ends alone
+may change little for a machine that fights cheaply and needs large
+rival inputs. The biographies only illustrate the dimensions, the
+strategic account each plank must beat is not reviewed here, and the
+tests are owed.</p>
+<p class="l"><a href="/s/ends-rank-and-conflict-technical.pdf">Read the technical paper (PDF)</a><a href="/research/ends-rank-and-conflict">Read the plain-language guide</a><a href="/research/versions">Versions</a></p>
+</div>
+</div>

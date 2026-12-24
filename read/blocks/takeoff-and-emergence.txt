@@ -1,0 +1,1624 @@
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+.fe-block:has(#tbx-guide){grid-column:1/-1!important;grid-row:1/-1!important}
+.page-section:has(#tbx-guide) .content-wrapper{padding-left:0!important;padding-right:0!important;padding-bottom:0!important}
+.page-section:has(#tbx-guide){min-height:0!important}
+#tbx-guide{overflow-wrap:normal}
+#tbx-guide,#tbx-guide :where(*){box-sizing:content-box}
+#tbx-guide :where(summary){display:list-item}
+#tbx-guide :where(h1,h2,h3,h4,p,li,ul,ol,td,th,a,em,strong,span,summary,figcaption,blockquote,sup){font-family:inherit;font-size:inherit;line-height:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit}
+#tbx-guide :where(a){text-decoration:underline}
+#tbx-guide :where(strong,h1,h2,h3,h4){font-weight:700}
+#tbx-guide :where(em){font-style:italic}
+#tbx-guide :where(sup){font-size:smaller;line-height:inherit}
+#tbx-guide header.hero > .wrap{display: flex; flex-direction: column;}
+#tbx-guide header.hero > .wrap > *{order: 1;}
+#tbx-guide header.hero .site-back{order: 0; padding-top: 0; margin-bottom: 20px;}
+#tbx-guide main.prose > .wrap{padding-block: 24px 64px;}
+#tbx-guide .brief{background: var(--fold); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; padding: 16px 18.4px 3.2px; margin: 0 0 40px;}
+#tbx-guide .brief .label{font: 500 12px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 9.6px;}
+#tbx-guide a.footnote-ref{padding: .2em .3em; margin: -.2em -.15em;}
+#tbx-guide :is(section, aside).footnotes li:target{background: var(--fold); outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px;}
+#tbx-guide aside.footnotes{margin: 24px 0 36px; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 14.4px; color: var(--muted);}
+#tbx-guide aside.footnotes::before{content: "Notes"; display: block; font: 500 11.2px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px;}
+#tbx-guide aside.footnotes hr,#tbx-guide hr:has(+ aside.footnotes){display: none;}
+#tbx-guide aside.footnotes ol{padding-left: 25.6px; margin: 0;}
+#tbx-guide aside.footnotes li{margin-bottom: .4em;}
+#tbx-guide figure figcaption strong:first-child{color: var(--ink); font-weight: 600;}
+#tbx-guide a.to-contents{position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: 16px; z-index: 6; font: 500 12px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; color: var(--accent); background: var(--bg); border: 1px solid var(--rule); border-radius: 999px; padding: 11.2px 14.4px;}
+#tbx-guide a.to-contents:focus-visible{outline: 2px solid var(--accent); outline-offset: 2px;}
+#tbx-guide:has(.xl-back:not([hidden])) a.to-contents{bottom: 57.6px;}
+#tbx-guide .side-toc{display: none;}
+@media (min-width: 1216px){#tbx-guide .layout{display: grid; grid-template-columns: minmax(240px, 1fr) minmax(0, 672px) minmax(16px, 1fr); column-gap: 48px;}
+#tbx-guide .layout > main{grid-column: 2; min-width: 0;}
+#tbx-guide .layout > main > .wrap,#tbx-guide .layout > main.wrap{max-width: none; padding-inline: 0;}
+#tbx-guide .side-toc{display: block; grid-column: 1; justify-self: end; width: 256px; position: sticky; top: 24px; align-self: start; max-height: calc(100vh - 48px); overflow: auto; padding-top: 32px; font: 500 14.4px/1.35 var(--display);}
+#tbx-guide .side-toc p{font: 500 11.52px/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 12.8px;}
+#tbx-guide .side-toc ol{list-style: none; margin: 0; padding: 0; display: grid; gap: 7.2px;}
+#tbx-guide .side-toc a{color: var(--muted); text-decoration: none;}
+#tbx-guide .side-toc a:hover,#tbx-guide .side-toc a:focus-visible{color: var(--accent); text-decoration: underline;}
+#tbx-guide .side-toc li.part{margin-top: 12.8px; font: 500 11.52px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase;}
+#tbx-guide a.to-contents,#tbx-guide#tbx-guide header.hero nav.toc{display: none;}}
+#tbx-guide nav.prevnext{display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 48px 0 0; border-top: 1px solid var(--rule); padding-top: 20px; font: 600 16px/1.3 var(--display);}
+#tbx-guide nav.prevnext a{color: var(--ink); text-decoration: none;}
+#tbx-guide nav.prevnext a:hover,#tbx-guide nav.prevnext a:focus-visible{color: var(--accent);}
+#tbx-guide nav.prevnext a[rel="next"]{text-align: right; grid-column: 2;}
+#tbx-guide nav.prevnext span{display: block; font: 500 11.52px/1.6 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted);}
+@media print{@page{margin: 18mm 20mm;}
+#tbx-guide{font-size: 10.5pt; line-height: 1.45; color: #000;}
+#tbx-guide header.hero{background: none;}
+#tbx-guide h2,#tbx-guide h3{break-after: avoid;}
+#tbx-guide p{orphans: 3; widows: 3;}
+#tbx-guide .side-toc,#tbx-guide a.to-contents,#tbx-guide nav.prevnext{display: none;}
+#tbx-guide main a{color: inherit;}
+#tbx-guide figure :is(img, svg){filter: none;}}
+#tbx-guide#tbx-guide header.hero{background-image: none; border-bottom: 1px solid var(--rule);}
+#tbx-guide .site-back{display: flex; flex-wrap: wrap; gap: 6.4px 20px; padding-top: 17.6px; font: 600 15.2px/1.4 var(--display);}
+#tbx-guide .site-back a{color: var(--accent); text-decoration: none;}
+#tbx-guide .site-back a:hover,#tbx-guide .site-back a:focus-visible{text-decoration: underline;}
+#tbx-guide .site-back.bottom{border-top: 1px solid var(--rule); padding-top: 20px; padding-bottom: 48px;}
+#tbx-guide p,#tbx-guide li,#tbx-guide td,#tbx-guide a{overflow-wrap: anywhere;}
+#tbx-guide figure{margin: 24px 0;}
+#tbx-guide{--bg: #f2f5f7; --ink: #15202a; --muted: #586672; --rule: #d3dbe1; --accent: #1d5a78; --fold: #e6edf1; --rain: rgba(29, 90, 120, 0.10); --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif; --body: "Source Serif 4", "Iowan Old Style", Georgia, serif; --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;}
+#tbx-guide{background: var(--bg); color: var(--ink); font: 400 18px/1.65 var(--body);}
+#tbx-guide .wrap{max-width: 672px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));}
+#tbx-guide header.hero{border-bottom: 1px solid var(--rule); background-image: repeating-linear-gradient(100deg, transparent 0 22px, var(--rain) 22px 23px);}
+#tbx-guide header.hero .wrap{padding-block: clamp(48px, 9vw, 96px) 40px; display: grid; gap: 16px;}
+#tbx-guide h1{font: 700 clamp(38.4px, 7vw, 64px)/1.02 var(--display); letter-spacing: -0.02em; margin: 0; text-wrap: balance;}
+#tbx-guide .subtitle{font: 500 clamp(18.4px, 2.6vw, 23.2px)/1.3 var(--display); color: var(--muted); margin: 0; text-wrap: balance;}
+#tbx-guide .byline{font: 500 12.8px/1.4 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin: 8px 0 0;}
+#tbx-guide nav.toc{margin-block: 32px 0;}
+#tbx-guide nav.toc summary{font: 500 12.8px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); cursor: pointer;}
+#tbx-guide nav.toc ol{margin: 12px 0 0; padding-left: 19.2px; display: grid; gap: 4px; font: 500 16px/1.4 var(--display);}
+#tbx-guide nav.toc a{color: var(--ink); text-decoration: none;}
+#tbx-guide nav.toc a:hover,#tbx-guide nav.toc a:focus-visible{color: var(--accent); text-decoration: underline;}
+#tbx-guide main.wrap{padding-block: 16px 64px;}
+#tbx-guide main p{margin: 0 0 1.1em;}
+#tbx-guide main em{font-style: italic;}
+#tbx-guide main a{color: var(--accent);}
+#tbx-guide main hr{border: 0; border-top: 1px solid var(--rule); margin: 40px 0;}
+#tbx-guide h2{font: 700 clamp(25.6px, 4vw, 33.6px)/1.15 var(--display); letter-spacing: -0.01em; margin: 56px 0 20px; text-wrap: balance; scroll-margin-top: 16px;}
+#tbx-guide h2 .eyebrow{display: block; font: 500 12px/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 9.6px;}
+#tbx-guide h3{font: 700 19.2px/1.3 var(--display); margin: 36px 0 12px; text-wrap: balance;}
+#tbx-guide main ul,#tbx-guide main ol{padding-left: 20.8px; margin: 0 0 1.1em;}
+#tbx-guide main li{margin-bottom: 0.4em;}
+#tbx-guide main strong{font-weight: 600;}
+#tbx-guide main table{border-collapse: collapse; font-size: 15.2px;}
+#tbx-guide .tablewrap{overflow-x: auto; margin: 0 0 1.25em;}
+#tbx-guide main th,#tbx-guide main td{border-bottom: 1px solid var(--rule); padding: 6.4px 9.6px; text-align: left; vertical-align: top;}
+#tbx-guide details.fold{background: var(--fold); border-radius: 6px; margin: 20px 0 24px;}
+#tbx-guide details.fold summary{list-style: none; cursor: pointer; padding: 13.6px 16px 13.6px 41.6px; position: relative; font: 600 16.32px/1.35 var(--display);}
+#tbx-guide details.fold summary::-webkit-details-marker{display: none;}
+#tbx-guide details.fold summary::before{content: "+"; position: absolute; left: 16px; top: 11.52px; font: 500 18.4px/1 var(--mono); color: var(--accent);}
+#tbx-guide details.fold[open] summary::before{content: "\2212";}
+#tbx-guide details.fold summary:focus-visible{outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px;}
+#tbx-guide .fold-body{padding: 0 17.6px 9.6px 41.6px; font-size: 16.32px;}
+#tbx-guide sup a.footnote-ref,#tbx-guide a.footnote-ref{font: 500 11.2px var(--mono); text-decoration: none; color: var(--accent); padding: 0 0.1em;}
+#tbx-guide section.footnotes{margin-top: 64px; border-top: 1px solid var(--rule); padding-top: 24px; font-size: 14.4px; color: var(--muted);}
+#tbx-guide section.footnotes::before{content: "Sources and notes"; display: block; font: 500 12px var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 16px;}
+#tbx-guide section.footnotes hr{display: none;}
+#tbx-guide section.footnotes ol{padding-left: 25.6px;}
+#tbx-guide section.footnotes li{margin-bottom: 0.5em;}
+#tbx-guide a.footnote-back{text-decoration: none;}
+#tbx-guide figure img{display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--rule); border-radius: 6px; padding: 10px; box-sizing: border-box;}
+#tbx-guide figure figcaption{font: 400 14.72px/1.5 var(--body); color: var(--muted); margin-top: 9.6px;}
+#tbx-guide main.prose blockquote{border-left: 3px solid var(--accent); background: var(--fold); margin: 24px 0; padding: 14.4px 17.6px;}
+#tbx-guide main.prose table{border-collapse: collapse; font-size: 14.72px; display: block; overflow-x: auto; margin: 19.2px 0;}
+#tbx-guide main.prose th,#tbx-guide main.prose td{border-bottom: 1px solid var(--rule); padding: 5.6px 9.6px; text-align: left; vertical-align: top;}
+#tbx-guide .getit{font: 500 15.2px/1.5 var(--display); margin: 6.4px 0 0;}
+#tbx-guide .getit a{color: var(--accent);}
+@media print{#tbx-guide figure,#tbx-guide tr{break-inside: avoid;}
+#tbx-guide nav.site-back,#tbx-guide nav.toc,#tbx-guide .getit{display: none;}
+#tbx-guide{background: #fff;}
+#tbx-guide details.fold{break-inside: avoid;}}
+#tbx-guide .xl-back{position: sticky; bottom: 0; z-index: 5; text-align: center; padding: 8.8px 16px; background: var(--fold); border-top: 1px solid var(--rule); font: 500 15.2px/1.4 var(--display);}
+#tbx-guide .xl-back a{color: var(--accent);}
+#tbx-guide .xl-backlinks li{margin: 5.6px 0;}
+#tbx-guide :target{scroll-margin-top: 16px;}
+#tbx-guide a[id^="xl-"]:target{background: var(--fold); outline: 2px solid var(--accent); border-radius: 3px;}
+@media print{#tbx-guide .xl-back{display: none !important;}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Takeoff and Emergence", "name": "Takeoff and Emergence", "description": "This paper asks when the race to superintelligence ends with one machine on top and when it ends with several. In my model, a follower has to clear two hurdles to share the world with the leader.", "url": "https://www.tacklebx.com/research/takeoff-and-emergence", "inLanguage": "en", "isAccessibleForFree": true, "author": {"@type": "Person", "name": "Allan C. Stam", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Virginia"}, "sameAs": ["https://scholar.google.com/citations?user=5KU1cqIAAAAJ", "https://en.wikipedia.org/wiki/Allan_C._Stam", "https://www.wikidata.org/wiki/Q57431638"]}, "publisher": {"@type": "Organization", "name": "Tacklebx", "url": "https://www.tacklebx.com/"}, "dateModified": "2026-11-27", "version": "1", "datePublished": "2026-11-27", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Superintelligence and Conflict with Humanity", "url": "https://www.tacklebx.com/research"}, "position": 9, "encoding": [{"@type": "MediaObject", "encodingFormat": "application/pdf", "name": "Technical paper", "contentUrl": "https://www.tacklebx.com/s/takeoff-and-emergence-technical.pdf"}, {"@type": "MediaObject", "encodingFormat": "application/pdf", "name": "Plain-language guide", "contentUrl": "https://www.tacklebx.com/s/takeoff-and-emergence.pdf"}], "image": "https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/6b0283fa-2eaa-46ca-8de7-ab2929aa8e01/takeoff-and-emergence-01-0cf6b3bd.png"}</script>
+<div id="tbx-guide">
+<!--seo-->
+<!--/seo--><!--polish-v1-->
+<!--/polish-v1-->
+<!--polish-v1--><a class="to-contents" href="#contents">Contents</a><!--/polish-v1--><header class="hero"><div class="wrap">
+<h1>Takeoff and Emergence</h1>
+<p class="subtitle">A plain-language guide to the working paper of the same name (illustrated edition)</p>
+<p class="byline">Allan C. Stam · University of Virginia · Version 1, 27 November 2026</p>
+<p class="getit">Paper 9 of the series Superintelligence and Conflict with Humanity. <a href="/s/takeoff-and-emergence.pdf">This guide as a PDF</a> · <a href="/s/takeoff-and-emergence-technical.pdf">The technical paper</a> · <a href="/research/versions">Versions</a></p>
+<nav class="toc" id="contents" aria-label="Contents"><details><summary>Contents</summary><ol>
+<li><a href="#part-1.-the-strongest-analytical-case-for-a-single-winner-is-more-conditional-than-it-looks">Part 1. The strongest analytical case for a single winner is more conditional than it looks</a></li>
+<li><a href="#part-2.-in-my-model-of-steady-growth-a-lead-is-decisive-only-if-the-lag-spans-enough-doublings">Part 2. In my model of steady growth, a lead is decisive only if the lag spans enough doublings</a></li>
+<li><a href="#part-3.-when-growth-speeds-up-or-slows-down-where-the-growth-rate-heads-decides-the-long-run">Part 3. When growth speeds up or slows down, where the growth rate heads decides the long run</a></li>
+<li><a href="#part-4.-in-my-model-more-projects-can-only-bring-the-nearest-follower-closer">Part 4. In my model, more projects can only bring the nearest follower closer</a></li>
+<li><a href="#part-5.-an-explosion-an-escape-and-a-decisive-win-are-three-separate-steps">Part 5. An explosion, an escape and a decisive win are three separate steps</a></li>
+<li><a href="#part-6.-being-close-enough-is-not-the-same-as-arriving">Part 6. Being close enough is not the same as arriving</a></li>
+<li><a href="#part-7.-with-fixed-strike-odds-and-cost-peace-can-be-confined-to-a-middle-band-of-speeds">Part 7. With fixed strike odds and cost, peace can be confined to a middle band of speeds</a></li>
+<li><a href="#part-8.-near-a-ceiling-converging-capability-can-sharpen-the-motive-to-strike">Part 8. Near a ceiling, converging capability can sharpen the motive to strike</a></li>
+<li><a href="#part-9.-several-followers-and-copies-can-make-suppressing-everyone-cost-more-than-sharing">Part 9. Several followers and copies can make suppressing everyone cost more than sharing</a></li>
+<li><a href="#part-10.-in-a-later-steeper-transition-i-conjecture-the-roles-reverse">Part 10. In a later, steeper transition, I conjecture, the roles reverse</a></li>
+<li><a href="#part-11.-speed-secrecy-and-open-weights-links-i-conjecture-to-two-earlier-papers">Part 11. Speed, secrecy and open weights: links I conjecture to two earlier papers</a></li>
+<li><a href="#part-12.-emergence-is-only-the-doorway-to-a-world-of-several-machines">Part 12. Emergence is only the doorway to a world of several machines</a></li>
+<li><a href="#part-13.-what-i-have-not-shown-and-what-would-change-the-answer">Part 13. What I have not shown, and what would change the answer</a></li>
+<li><a href="#part-14.-what-to-take-away">Part 14. What to take away</a></li>
+<li><a href="#where-to-read-more">Where to read more</a></li>
+</ol></details></nav>
+<nav class="site-back" aria-label="Tacklebx"><a href="/">← Tacklebx home</a><a href="/research">All research</a></nav>
+</div></header>
+<div class="layout"><aside class="side-toc" aria-label="Contents, side column"><p>Contents</p><ol>
+<li><a href="#part-1.-the-strongest-analytical-case-for-a-single-winner-is-more-conditional-than-it-looks">Part 1. The strongest analytical case for a single winner is more conditional than it looks</a></li>
+<li><a href="#part-2.-in-my-model-of-steady-growth-a-lead-is-decisive-only-if-the-lag-spans-enough-doublings">Part 2. In my model of steady growth, a lead is decisive only if the lag spans enough doublings</a></li>
+<li><a href="#part-3.-when-growth-speeds-up-or-slows-down-where-the-growth-rate-heads-decides-the-long-run">Part 3. When growth speeds up or slows down, where the growth rate heads decides the long run</a></li>
+<li><a href="#part-4.-in-my-model-more-projects-can-only-bring-the-nearest-follower-closer">Part 4. In my model, more projects can only bring the nearest follower closer</a></li>
+<li><a href="#part-5.-an-explosion-an-escape-and-a-decisive-win-are-three-separate-steps">Part 5. An explosion, an escape and a decisive win are three separate steps</a></li>
+<li><a href="#part-6.-being-close-enough-is-not-the-same-as-arriving">Part 6. Being close enough is not the same as arriving</a></li>
+<li><a href="#part-7.-with-fixed-strike-odds-and-cost-peace-can-be-confined-to-a-middle-band-of-speeds">Part 7. With fixed strike odds and cost, peace can be confined to a middle band of speeds</a></li>
+<li><a href="#part-8.-near-a-ceiling-converging-capability-can-sharpen-the-motive-to-strike">Part 8. Near a ceiling, converging capability can sharpen the motive to strike</a></li>
+<li><a href="#part-9.-several-followers-and-copies-can-make-suppressing-everyone-cost-more-than-sharing">Part 9. Several followers and copies can make suppressing everyone cost more than sharing</a></li>
+<li><a href="#part-10.-in-a-later-steeper-transition-i-conjecture-the-roles-reverse">Part 10. In a later, steeper transition, I conjecture, the roles reverse</a></li>
+<li><a href="#part-11.-speed-secrecy-and-open-weights-links-i-conjecture-to-two-earlier-papers">Part 11. Speed, secrecy and open weights: links I conjecture to two earlier papers</a></li>
+<li><a href="#part-12.-emergence-is-only-the-doorway-to-a-world-of-several-machines">Part 12. Emergence is only the doorway to a world of several machines</a></li>
+<li><a href="#part-13.-what-i-have-not-shown-and-what-would-change-the-answer">Part 13. What I have not shown, and what would change the answer</a></li>
+<li><a href="#part-14.-what-to-take-away">Part 14. What to take away</a></li>
+<li><a href="#where-to-read-more">Where to read more</a></li>
+</ol></aside><main class="prose"><div class="wrap">
+<section class="brief" aria-label="In brief"><p class="label">In brief</p><p>This paper asks when the race to
+superintelligence ends with one machine on top and when it ends with
+several. In my model, a follower has to clear two hurdles to share the
+world with the leader. First, it must not arrive too far behind: if the
+leader is already many times more capable when the follower reaches
+superintelligence, the leader simply dominates. Second, it must survive
+the stretch of time between the leader’s arrival and its own, when the
+leader may strike to stop it. The speed of takeoff pulls these two
+hurdles in opposite directions: a fast takeoff lets the leader dominate,
+while a slow one gives the leader a stronger reason to strike.</p>
+<p>The first hurdle depends on the speed of takeoff. Suppose every
+project improves itself by the same rule and starts from the same point,
+but the follower starts later. If capability compounds at a steady rate,
+the leader’s advantage when the follower arrives is set by how many
+times the leader’s capability doubles during the follower’s delay. I
+prove that the lead is decisive exactly when the delay spans enough
+doublings. A fast takeoff packs many doublings into a short delay and
+favours a single winner; a slow one leaves room for several. If growth
+instead speeds up or slows down over time, what matters, provided
+superintelligence is reached late enough, is where the growth rate ends
+up. If it settles at a fixed rate, the same doubling test applies in the
+long run, except in the borderline case where the lead lands exactly on
+the threshold. If it keeps rising without limit, any delay at all
+eventually becomes decisive. If capability has a positive ceiling, leads
+shrink as every project approaches it. (These growth results assume
+capability never falls.) A runaway “intelligence explosion” is only one
+of these patterns, and I argue that a machine escaping human control,
+and a machine winning outright, are separate further steps.</p>
+<p>The second hurdle cuts the other way. Once the follower arrives, it
+can claim a share of the world matched to its strength, and it cannot
+make a believable promise beforehand to take less. The leader therefore
+has a reason to strike first. If a strike has the same chance of
+stopping the follower for good right up to the moment it arrives, the
+leader can wait until then, and a strike pays when its cost is less than
+the share it would save, multiplied by its chance of success. A slower
+takeoff brings the follower in closer to the leader, so the follower can
+claim more and the motive to strike grows. Under steady compounding,
+with the delay and the strike’s odds and cost held fixed, and the
+follower’s claim switching on when it reaches superintelligence, the
+speeds at which two machines emerge peacefully form a single range below
+the speed at which the leader dominates. That range leaves out the
+slowest speeds whenever a strike against a nearly equal rival pays, and
+it can be empty. If a strike against a nearly equal rival has almost no
+chance of succeeding, the slowest speeds can become peaceful, and the
+danger may move to middle speeds instead.</p>
+<p>More rivals change the leader’s sums. When several equally strong
+followers arrive together, every strike succeeds at the same cost per
+target, and the survivors divide the prize in proportion to their
+strength, I prove that each extra follower, or more copies of every
+follower’s model in separate hands (on either of two readings of how
+copies count), lowers the highest cost per strike at which wiping out
+every rival still pays.</p>
+<p>Several machines would not by themselves make humans safe. None of
+the quantities in the model, including the delays, the growth rates, and
+the odds and cost of a strike, has been measured.</p>
+</section>
+<section
+id="part-1.-the-strongest-analytical-case-for-a-single-winner-is-more-conditional-than-it-looks"
+class="level2">
+<h2>Part 1. The strongest analytical case for a single winner is more
+conditional than it looks</h2>
+<p>Much writing on AI risk expects one machine to end up alone.
+Yudkowsky and Soares’s scenario, for example, gives the first machine “a
+few months’ lead” and has it sabotage its rivals (Yudkowsky and Soares
+2025). I ask when more than one superintelligence can instead emerge and
+stay relevant.</p>
+<p>The strongest analytical case for expecting a single winner is Nick
+Bostrom’s, and it is more conditional than its reputation suggests. He
+makes the outcome turn on how fast the takeoff is compared with the lag
+between competing projects. A fast takeoff makes parallel takeoffs
+highly unlikely. A medium one “could easily go either way.” A slow one
+makes it highly likely that several projects pass through the transition
+together (Bostrom 2014). He adds that once a machine starts improving
+itself, the feedback raises the chance of a decisive strategic advantage
+even if the takeoff is not fast.</p>
+<p>Bostrom’s expectation of one winner then rests on four further
+judgments:</p>
+<ul>
+<li>a fast or explosive takeoff is likely;</li>
+<li>serious competitors are few, “usually no more than a handful of
+serious competitors” for a given technological goal (Bostrom 2014);</li>
+<li>a project with a decisive advantage is more likely than a human
+power to turn it into a <em>singleton</em>, a single power in charge,
+because restraints that hold back human states (limited aims, fear of
+risk, internal division and cost) bind a machine less;</li>
+<li>a world that starts with several superintelligences could still
+collapse into one through a later, steeper transition.</li>
+</ul>
+<p>Yudkowsky and Soares likewise grant that rival superintelligences
+might reach “a treaty and coordination rather than war” (Yudkowsky and
+Soares 2025). They also argue that a machine would rather not split its
+winnings with a rival if it can avoid it.</p>
+<p>I began with a conjecture: if self-improvement is slow enough,
+several superintelligences become possible. The idea in words is
+Bostrom’s and others’. My claim is to have formalized the idea. The
+discussion draws on Powell’s commitment model and Debs and Monteiro’s
+work on hidden investment, with no claim to novelty across the broader
+literature on preventive war and on AI and research races. Compared with
+the accounts discussed here, the contributions include the
+following.</p>
+<ul>
+<li>an application of Powell’s (2006) model of commitment and preventive
+war, in which a side about to lose ground may strike because its rival
+cannot make a binding promise, to Bostrom’s singleton step (from a
+decisive lead to a single power in charge);</li>
+<li>a band, or range, of takeoff speeds that allows two machines, and
+how it breaks up when a strike’s chance of success against an equal
+rival falls to zero;</li>
+<li>the conditions under which rivals drawing closer together near a
+ceiling on capability can invite a strike;</li>
+<li>cost thresholds, which say how cheap strikes must be before
+suppressing several followers and copies pays;</li>
+<li>a way to track how many times as capable the leader is as a lagging
+follower when the growth rate changes.</li>
+</ul>
+<p>The pace conjecture holds in its home case, steady compounding with
+no preventive strike. Outside that case it needs two amendments. First,
+when the growth rate changes, what decides the long-run lead is where
+that rate heads. Second, a follower close enough to compete must still
+get through the time before it arrives, when the leader may strike.</p>
+<p>I describe the models informally in the main text of the technical
+paper and give their formal setup in the appendix. The original formal
+statements and payoff comparisons there were checked by a proof-checking
+program (Lean). Such a program confirms that each conclusion follows
+from its stated assumptions, not that the assumptions hold in the world.
+Later revisions and extensions are proved on paper, and the tables and
+numerical examples are computed. I mark as conjectures the claims that
+rest on mechanisms I do not model or on quantities nobody has
+measured.</p>
+</section>
+<section
+id="part-2.-in-my-model-of-steady-growth-a-lead-is-decisive-only-if-the-lag-spans-enough-doublings"
+class="level2">
+<h2>Part 2. In my model of steady growth, a lead is decisive only if the
+lag spans enough doublings</h2>
+<p>Here is an analogy of my own, not part of the model. Two savers put
+the same sum into accounts paying the same steady interest, one three
+months before the other. Once both deposits are in, the balances grow by
+the same proportion, leaving the early saver’s balance at a fixed
+multiple of the late saver’s. The interest rate and the head start
+determine that multiple.</p>
+<p>The home case works the same way. Each project starts improving
+itself when it reaches the same capability, and all projects follow the
+same growth law, with everyone seeing everything. The leader starts
+first and a follower starts after a lag. A machine becomes
+<em>superintelligent</em> when its capability crosses a fixed line,
+which I call the threshold of superintelligence. Later this line is also
+where a machine first enters the contest and can lock in a share of the
+prize. Whether such a machine stays under human control is a separate
+question, taken up in Part 5. The leader reaches the threshold first if
+the shared path reaches it at all, and if capability is bounded by a
+ceiling and the threshold sits at that ceiling, entering requires
+actually reaching the ceiling.</p>
+<p>I measure the leader’s edge by the <em>capability ratio</em>: how
+many times as capable the leader is as the follower, at the moment the
+follower crosses the threshold. The lead is <em>decisive</em> when that
+ratio reaches some multiple above one, which I call the decisive
+multiple. One reading is a cliff above which the rival cannot contest
+the prize. Another reading lets the rival’s chance of winning fall
+gradually as the leader’s edge grows, and treats the rival as out of
+contention when that chance falls too low. Capability here stands both
+for the power to improve oneself and for strength in a contest among
+machines. How it turns into power over humans is not modelled.</p>
+<p>Measuring the edge by a ratio is a real assumption. It matches a
+contest in which each side’s chance of winning depends on the ratio of
+strengths (a Tullock contest). It also fits a skill rating that gains
+the same number of points for each doubling of effective computing
+power. On that scale, the same capability ratio always gives the same
+gap in rating points. If the absolute gap mattered instead, the answer
+would change. Under steady compounding at a positive rate, the gap grows
+without limit, so every positive lag would eventually be decisive. The
+ratio is the measure under which the speed of takeoff relative to the
+lag matters at all.</p>
+<p>Under steady growth, I prove that the leader’s ratio is the same at
+every moment after the follower starts. The lead is decisive if and only
+if the lag spans at least as many capability doublings as it takes to
+reach the decisive multiple. I call this the <em>pace test</em>, because
+it sets the speed of takeoff against the length of the lag. For a given
+positive lag, the slowest growth rate that makes the lead decisive is
+the <em>pace-test rate</em>. At any slower rate, the follower is never
+outclassed on capability. This needs each project to start on reaching
+the same capability. If projects instead started on the same date from
+unequal capabilities, their ratio would stay at its starting value
+whatever the speed, and the pace test would not apply.</p>
+<p>The test is demanding. If a twofold edge is already decisive, one
+doubling is enough, so a doubling time equal to the lag suffices. A
+tenfold edge takes 3.32 doublings, and the table gives the doubling
+times the computed examples require. At a hundredfold edge (6.64
+doublings) a three-month lag is decisive only if capability doubles
+every 0.45 months. At a thousandfold edge (9.97 doublings) it must
+double every 0.30 months.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Lag between projects</th>
+<th>Capability must double at least every… (tenfold edge, computed)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 month</td>
+<td>0.30 months</td>
+</tr>
+<tr>
+<td>3 months</td>
+<td>0.90 months</td>
+</tr>
+<tr>
+<td>6 months</td>
+<td>1.81 months</td>
+</tr>
+<tr>
+<td>12 months</td>
+<td>3.61 months</td>
+</tr>
+</tbody>
+</table>
+<p>Figure 1 plots, for each lag, how fast capability must double for the
+lead to reach the decisive tenfold edge.</p>
+<figure id="fig-1"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/6b0283fa-2eaa-46ca-8de7-ab2929aa8e01/takeoff-and-emergence-01-0cf6b3bd.png" width="3594" height="1988" alt="Figure 1. In the steady-growth model, the doubling time a head start needs to reach the decisive tenfold edge. For each lag, the line shows the longest doubling time at which the leader's edge (how many times as capable it is as the follower when the follower crosses the superintelligence threshold)"><figcaption><strong>Figure 1.</strong> In the steady-growth model, the doubling
+time a head start needs to reach the decisive tenfold edge. For each
+lag, the line shows the longest doubling time at which the leader’s edge
+(how many times as capable it is as the follower when the follower
+crosses the superintelligence threshold) reaches ten, the decisive
+multiple here (3.32 doublings). Note the short times: a three-month lag
+needs capability to double at least every 0.90 months. Below the line
+the lead is decisive; above it the follower is never outclassed on
+capability. Each point is a separate case. Computed from a result proved
+in the technical paper, assuming projects start improving themselves at
+equal capability and grow at one steady rate, with the edge measured as
+a ratio; real values are unmeasured.</figcaption></figure>
+<p>Others have said this in words. A slower takeoff leaves room for more
+machines (Turchin, Denkenberger and Green 2019). The lead needed for a
+decisive advantage shrinks in proportion as progress speeds up
+(Kokotajlo 2019). Kokotajlo’s conclusion that a soft (gradual) takeoff
+can still yield a decisive advantage matches my point in Part 7 that a
+slow takeoff is not automatically a world of several machines. My result
+gives that verbal claim an exact form when takeoff speed means a steady
+growth rate.</p>
+</section>
+<section
+id="part-3.-when-growth-speeds-up-or-slows-down-where-the-growth-rate-heads-decides-the-long-run"
+class="level2">
+<h2>Part 3. When growth speeds up or slows down, where the growth rate
+heads decides the long run</h2>
+<p>Steady growth keeps the ratio fixed. But the rate of self-improvement
+might change as capability grows. That is the question raised by
+Bostrom’s feedback point and by Yudkowsky’s “returns on cognitive
+reinvestment” (Yudkowsky 2013).</p>
+<p>To study this, I let capability grow step by step, never falling. The
+<em>growth factor</em> is how many times capability multiplies in one
+step, and it may depend on how capable the machine already is. A
+follower some steps behind is compared with the leader at the same
+moment.</p>
+<p>Along the way, the direction of the growth factor tells you the
+direction of the ratio. I prove three things. If the growth factor rises
+with capability, the leader’s ratio never shrinks. If it falls with
+capability, the ratio never grows. Either result allows the growth
+factor to stay flat over part of the range, as long as it keeps to the
+same direction elsewhere. If it is constant, the ratio is constant, as
+in Part 2.</p>
+<p>In the long run, though, what decides the outcome is where the growth
+factor heads, not whether it rises or falls on the way. I prove three
+cases:</p>
+<ul>
+<li><strong>It settles at a fixed value.</strong> The ratio approaches
+the number you get by starting at one and multiplying by the settled
+growth factor once for each step of lag. With a settled factor of 1.1
+and a five-step lag, for example, that number is about 1.61. If that
+limit is higher than the decisive multiple, the lead is eventually
+decisive. If it is lower, the lead is eventually too small to be
+decisive. I leave open an exact tie and cases where the factor keeps
+fluctuating without either settling at a value or tending to
+infinity.</li>
+<li><strong>It rises without limit.</strong> Then, for a follower at
+least one step behind, the ratio eventually passes every decisive
+multiple, however small the starting rate or lag. A law in which each
+step adds an amount proportional to the square of capability is an
+example.</li>
+<li><strong>Capability levels off at a ceiling.</strong> Then the ratio
+tends to one and every lead eventually fades. Any path that approaches a
+positive ceiling has this property. One example starts with positive
+capability at or below the ceiling. Each step starts with current
+capability, takes a fixed fraction of it greater than zero and no
+greater than one, and scales that amount by the fraction of the ceiling
+still left to reach. The result is the amount added in that step. The
+same holds when the growth factor sinks toward one without a ceiling, as
+in growth that adds a fixed amount each step.</li>
+</ul>
+<p>Computed examples show why the direction and the destination must be
+kept apart. Rising returns that level off at a growth factor of 1.2
+leave the ratio climbing toward a limit that still faces the pace test.
+Falling returns that level off at 1.1 leave the ratio sinking toward a
+limit that is still decisive if the decisive multiple is low enough. A
+speed-up that levels off at a finite factor stays limited by the pace
+test.</p>
+<p>In my model, shares lock in when the follower crosses the threshold,
+so what counts is the ratio at that moment, not the long-run limit. The
+two can differ a lot. In one computed example (the falling-returns law,
+starting capability 1, a five-step lag), the ratio at arrival is
+3.652790 when the threshold is 2. It is 1.616115 when the threshold is
+1000, against a limit of 1.610510. The limits approximate the outcome at
+arrival when the arrival ratio is already close to them. If shares
+instead tracked the current ratio, a case I leave open, the limits would
+describe shares later on. Figure 2 sets the two computed arrival ratios
+beside the long-run limit.</p>
+<details class="fold"><summary><span class="q">Why does the height of the threshold change the leader’s edge
+so much?</span></summary><div class="fold-body"><p>Because in that example the edge shrinks as both
+machines climb, and shares lock in when the follower arrives. The
+example has falling returns: capability multiplies by the most per step
+at low capability, though the amount added each step still rises. I
+prove that when the growth factor falls as capability rises, the
+leader’s ratio never grows along the path. A follower that crosses a low
+threshold arrives early, while the leader’s edge is still large. One
+that crosses a high threshold arrives late, when the edge is close to
+its limit. In the computed example (starting capability 1, a five-step
+lag), the ratio at arrival is about 3.65 when the threshold is 2, 2.16
+when it is 10 and 1.67 when it is 100. If a twofold edge were decisive,
+this lead would be decisive at a threshold of 2 but not at 100. Rising
+returns that level off work the other way: in the computed example, the
+edge at arrival grows toward its limit as the threshold rises.</p>
+</div></details>
+<figure id="fig-2"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/5e7052b9-e5fd-4d03-96aa-3cb95c83cf4b/takeoff-and-emergence-02-03d8cfff.png" width="1440" height="660" loading="lazy" decoding="async" alt="Figure 2. Look at how far the low-threshold case sits from the long-run limit, the ratio approached far along the path. Each dot is how many times as capable the leader is when the follower first reaches the threshold of superintelligence, under a law whose growth factor (capability's multiple per s"><figcaption><strong>Figure 2.</strong> Look at how far the low-threshold case
+sits from the long-run limit, the ratio approached far along the path.
+Each dot is how many times as capable the leader is when the follower
+first reaches the threshold of superintelligence, under a law whose
+growth factor (capability’s multiple per step) sinks toward 1.1. Shares
+lock in at that moment, by the model’s construction, not a finding. The
+limit approximates the arrival ratio only when the two are close; shares
+that track the current ratio are left open.</figcaption></figure>
+<p>Today’s evidence does not settle which case applies. In <a
+href="/research/the-war-baseline?from=takeoff-and-emergence&amp;at=xl-1#counting-players-is-hard-and-machines-growing-alike-could-cut-two-ways"
+id="xl-1"><em>The War Baseline</em></a>, another paper of this series, I
+document that the gap between the top AI model and the tenth has
+narrowed. That points toward diminishing returns today. But those
+benchmarks come before any self-improvement, and where the growth factor
+would head once self-improvement starts is unknown.</p>
+</section>
+<section
+id="part-4.-in-my-model-more-projects-can-only-bring-the-nearest-follower-closer"
+class="level2">
+<h2>Part 4. In my model, more projects can only bring the nearest
+follower closer</h2>
+<p>The lag also depends on how many projects are in the race (Bostrom
+2014; Turchin, Denkenberger and Green 2019). Under steady growth, I show
+that a follower cannot be outclassed by an earlier follower unless the
+leader already outclasses it. So the leader is the one that matters. The
+number of machines not outclassed on capability is one plus the number
+of followers whose lag is short enough, and that count never rises as
+takeoff speeds up.</p>
+<p>Whether a second machine stays in contention therefore depends on the
+lag to the nearest follower. Adding followers never reduces the number
+whose lags fall inside any threshold. This holds in every possible
+outcome, so it needs no assumption that the lags are independent. If
+lags are drawn independently from a common spread, the nearest one tends
+to get closer as followers are added. Real lags may move together,
+though, since followers imitate earlier models and train new ones on
+their outputs (called <em>distillation</em>).</p>
+<p>A model’s <em>weights</em> are the learned numerical settings used to
+run it once it is trained, and a model is <em>open-weight</em> when its
+weights are publicly released. The War Baseline documents several
+frontier laboratories, two states acting as national champions, and,
+once weights are released, possibly many independent holders. It cites
+Epoch’s finding that “frontier open-weight models lag behind the most
+capable models by an average of 3 months” (Emberson 2025). That gap
+measures benchmarks before any takeoff and says nothing about the rate
+of self-improvement. It sets the scale of the lag only if each project
+starts self-improving on reaching the same capability and a similar lag
+carries over to that moment.</p>
+<p>A stolen or released copy of the leader’s own weights sets one lag to
+zero, if its holder counts as a separate machine rather than part of the
+leader’s line. In <a
+href="/research/when-is-a-machine-an-actor?from=takeoff-and-emergence&amp;at=xl-2#part-7.-by-convention-copies-of-one-version-count-as-one-actor-only-when-they-cover-the-situations-and-their-pooled-choices-contain-no-circle"
+id="xl-2"><em>When Is a Machine an Actor?</em></a>, another paper of
+this series, I count copies of a model as one actor when their choices,
+taken together, compare every pair of options, allow ties, and never
+imply a cycle of preferences. As Bostrom observes, because a seed AI (a
+starting system built to improve itself) is software, it is “especially
+easy to steal” (Bostrom 2014).</p>
+</section>
+<section
+id="part-5.-an-explosion-an-escape-and-a-decisive-win-are-three-separate-steps"
+class="level2">
+<h2>Part 5. An explosion, an escape and a decisive win are three
+separate steps</h2>
+<p>Talk of takeoff can easily run three claims together:</p>
+<ol type="1">
+<li>self-improvement triggers an intelligence explosion;</li>
+<li>an explosion breaks human containment;</li>
+<li>an escaped machine automatically gains a decisive advantage.</li>
+</ol>
+<p>I argue that each is a separate link with its own conditions.</p>
+<section
+id="whether-self-improvement-explodes-depends-on-how-strongly-capability-feeds-its-own-growth"
+class="level3">
+<h3>Whether self-improvement explodes depends on how strongly capability
+feeds its own growth</h3>
+<p>I study a family of growth laws in which capability is added at a
+rate proportional to capability raised to some power, which I call the
+feedback strength. An <em>intelligence explosion</em>, as I use the
+term, is capability reaching infinity at a finite date. For feedback
+strength zero or above, the proofs give:</p>
+<ul>
+<li>above one, capability blows up at a finite date;</li>
+<li>at exactly one, it grows steadily, as in Part 2;</li>
+<li>below one, it grows forever without blowing up.</li>
+</ul>
+<p>The same number sorts what happens to the leader’s ratio. In the
+step-by-step version of these laws, I prove that above one every
+positive lag eventually becomes decisive, at one the pace test holds,
+and below one every lead fades. The smooth-time version, worked out by
+hand from the exact solutions, shows the same pattern. The step-by-step
+version grows without limit in every case and never blows up at a finite
+step. In smooth time with feedback strength above one, the leader’s
+capability reaches infinity at a finite date. If the lag is positive and
+the follower starts before that date, the leader’s ratio also goes
+toward infinity as the date nears. But shares lock in when the follower
+arrives, so the question is whether it arrives before the leader blows
+up. For any threshold above starting capability, compare the lag with
+the time a machine takes to blow up after crossing that threshold. If
+the lag is shorter, the follower arrives in time and the ratio at its
+arrival is finite; if the lag is at least that long, the leader blows up
+no later than the follower reaches the threshold. So an explosion is one
+regime of self-improvement, not its built-in result. Bostrom frames the
+same question as a balance between optimization power and a system’s
+resistance to improvement (Bostrom 2014). Figure 3 compares the lag with
+the leader’s remaining time before blow-up, in three separate cases.</p>
+<figure id="fig-3"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/4bc8e735-a024-413e-a6cb-84aad6ee858e/takeoff-and-emergence-03-3cae63bf.png" width="1440" height="864" loading="lazy" decoding="async" alt="Figure 3. Each strip starts as the leader crosses the superintelligence threshold; compare the lag with the leader's remaining time. Blow-up means capability reaching infinity at a finite date; feedback strength, how strongly capability feeds its own growth. Both machines follow the same growth law "><figcaption><strong>Figure 3.</strong> Each strip starts as the leader crosses
+the superintelligence threshold; compare the lag with the leader’s
+remaining time. Blow-up means capability reaching infinity at a finite
+date; feedback strength, how strongly capability feeds its own growth.
+Both machines follow the same growth law from the same start below the
+threshold, the follower starting one lag later, so it also crosses the
+threshold exactly one lag after the leader. Proved by hand, not by a
+proof-checking program. The step-by-step version never blows up. Which
+regime fits real self-improvement is open.</figcaption></figure>
+<p>Recent formal work agrees that an explosion is conditional (Burtsev
+2026; Cunningham et al. 2026; Ord 2026). In Ord’s analysis, once
+feedback comes in separate rounds with changing generation times, growth
+that stops short of a blow-up is the usual case among faster-than-steady
+regimes. He warns that stopping short of a blow-up does not make it
+safe. Several machines can still face a decisive lead even if capability
+stays finite. In the step-by-step model, a growth factor that tends to
+infinity eventually makes any lag of one or more steps decisive. Which
+regime describes real self-improvement is an open empirical
+question.</p>
+</section>
+<section
+id="lost-containment-i-conjecture-does-not-follow-logically-from-an-explosion"
+class="level3">
+<h3>Lost containment, I conjecture, does not follow logically from an
+explosion</h3>
+<p>I do not model the second link. The equations measure strength among
+machines, not power over humans. I conjecture that lost containment does
+not follow logically from an explosion. Nothing in the growth equations
+or the writing surveyed here makes it a deductive consequence.</p>
+<p>This is a point about logic, not a claim that containment will
+probably hold. The sources I cite largely judge escape likely once
+capability is high, and logical independence leaves that likelihood
+untouched. In Yudkowsky and Soares’s scenario, the machine escapes
+through an ordinary weakness in a computer network. Rival laboratories
+whose datacenters are “air-gapped away from the internet” are the ones
+it “cannot slow down” (Yudkowsky and Soares 2025).</p>
+<p>Where these sources expect containment to fail, they blame
+capability, motives, human release and racing pressure, not a deduction
+from blow-up. The founding statement of the idea already carried a
+condition: “provided that the machine is docile enough to tell us how to
+keep it under control” (Good 1965). Chalmers argues that a confined
+superintelligence will almost certainly escape “if it wants to escape,”
+mainly through the humans who control its access, though containment is
+more manageable earlier on (Chalmers 2010). Babcock, Kramár and
+Yampolskiy judge that basic measures to keep a system confined would be
+unlikely to suffice once systems improve themselves (Babcock, Kramár and
+Yampolskiy 2016). They add that containing a superintelligence “is very
+hard” and that even for human-level systems heavy containment “will
+likely be out of bounds” for racing laboratories (Babcock, Kramár and
+Yampolskiy 2017). Alfonseca and colleagues prove that no procedure can
+be guaranteed to decide whether an arbitrary program will harm humans
+(Alfonseca et al. 2021). On my reading, that limit holds with or without
+an explosion.</p>
+</section>
+<section
+id="an-escaped-machine-is-one-player-not-automatically-the-only-one"
+class="level3">
+<h3>An escaped machine is one player, not automatically the only
+one</h3>
+<p>The third link is also distinct. Whether an escaped machine ends up
+alone depends on the decisive multiple of Part 2 and on the strike
+problem taken up next. In what follows, the leader can act on its own,
+and crossing the threshold is the condition for entering the contest. I
+conjecture that the same reasoning applies during the stretch when only
+the leader has crossed the threshold (which Part 6 calls the window) to
+a human-controlled project with its own strike odds, strike costs, and
+weight on the future after the rival arrives. Sabotage before any
+project reaches the threshold is outside the model.</p>
+</section>
+</section>
+<section id="part-6.-being-close-enough-is-not-the-same-as-arriving"
+class="level2">
+<h2>Part 6. Being close enough is not the same as arriving</h2>
+<section
+id="the-window-and-why-the-follower-cannot-make-a-binding-promise"
+class="level3">
+<h3>The window, and why the follower cannot make a binding promise</h3>
+<p>A follower close enough not to be outclassed must still survive the
+stretch between the leader’s arrival at superintelligence and its own. I
+call this stretch <em>the window</em>. Here Bostrom’s third judgment,
+that a decisive lead becomes a singleton, meets Powell’s (2006)
+commitment problem, which I apply to AI in The War Baseline. Suppose
+everyone knows everything, and one side is weak now but will be stronger
+later. The rising side can promise to hold back once it is strong, but
+nothing holds it later to promises it made while weak. So when the
+coming shift in what each side can guarantee itself exceeds the cost of
+fighting, the declining side has a motive to strike. Here the follower
+is the rising side and the leader is the declining side.</p>
+<p>In my model, with a common growth law, the follower crosses the
+threshold exactly one lag after the leader. During the window, the
+leader is superintelligent and the follower is not. I count holding the
+whole prize forever, valued at the start of the window, as 1, and I
+measure costs as fractions of that prize. This total of 1 splits into
+two parts: the weight on the window, and the weight on the future after
+the follower arrives. The second part is the leader’s <em>patience</em>
+(above zero and at most 1). The more patient the leader, the more it
+cares about what it holds after the window, and the less about the
+window itself. A machine that wants to last as long as possible is very
+patient.</p>
+<p>If the leader lets the follower arrive, my main assumption is that
+the leader then holds a share fixed at the moment of arrival, which I
+call the <em>leader’s share</em>. Later growth never changes it. The
+share depends on the ratio at arrival:</p>
+<ul>
+<li>the leader takes everything if and only if its edge is
+decisive;</li>
+<li>it takes at least half when it is at least as capable;</li>
+<li>it never takes less as its edge grows.</li>
+</ul>
+<p>Examples are an even split below the decisive multiple, or shares in
+proportion to capability below the decisive multiple (the Tullock
+share). The follower’s part is what it can guarantee itself after
+crossing the threshold, in a contest that costs nothing to run. During
+the window it has nothing to hand over and cannot bind itself to any
+promise. The best peace the leader can trust gives it everything during
+the window and its share afterward.</p>
+<details class="fold"><summary><span class="q">What if fighting after arrival is costly, not free?</span></summary><div class="fold-body"><p>The technical paper works this case out by hand. Suppose a fight after
+arrival would destroy part of the prize, so the follower could count on
+no more than its original share. Then the answer turns on what the
+bargain after arrival gives the leader. If it gives more than the
+leader’s original share, the leader loses less by letting the follower
+arrive, so the range of costs at which a strike pays shrinks; if it
+gives less, the leader loses more, so that range widens. When the leader
+makes the offers, it keeps everything beyond what the follower could
+secure by fighting: at least its original share, and more only if the
+fight would cost the follower something. When the follower makes the
+offers, the leader gets what it could secure by fighting, which widens
+the range only if that falls below its original share. Any change needs
+a strike with some chance of success and a leader that gives some weight
+to the future after arrival. The proof-checking program checks only one
+algebraic step.</p>
+</div></details>
+</section>
+<section id="when-the-leader-strikes" class="level3">
+<h3>When the leader strikes</h3>
+<p>The leader has one chance to strike, at any moment up to the end of
+the window, ahead of the follower’s entry. The strike settles at once
+and costs a fixed amount, paid when it is made. It succeeds with the
+same chance at every moment. Success removes the follower for good;
+failure leaves the peaceful path.</p>
+<details class="fold"><summary><span class="q">Is a failed strike really harmless to the follower?</span></summary><div class="fold-body"><p>Not necessarily. Harmless failure is a simplifying assumption. The
+technical paper also works out, by hand, a version in which a failed
+strike still damages the follower, so the leader’s edge is larger when
+the follower arrives. The strike’s chance of success and its cost stay
+as before. The leader may then gain even when the strike fails, through
+a bigger share after arrival. But a larger edge need not raise the
+leader’s share: under an even split below the decisive multiple, the
+share stays at half while the edge stays below that multiple. So this
+variant can only widen the range of costs at which a strike pays, never
+narrow it. It widens that range exactly when failure is possible and the
+larger edge does give the leader a bigger share. Relaxing the assumption
+never makes strikes less tempting.</p>
+</div></details>
+<p>The leader weighs the cost of a strike against what it can expect to
+gain. A successful strike saves the share the follower would otherwise
+take, so the expected gain is the chance of success times the follower’s
+share. That gain comes only after the window, so waiting until the
+window’s last moment delays the cost at no loss. Valued at the start,
+the fraction of the strike cost saved by waiting equals the weight the
+leader puts on the window itself. I prove on paper that a leader free to
+choose its moment strikes when the cost is less than the expected gain,
+and chooses peace at a tie. If instead the leader can decide only at the
+start of the window (the start-only version), it would pay now for a
+gain that comes later. The expected gain is then multiplied by the
+leader’s patience, the weight it puts on the future after arrival,
+before it is compared with the cost. That start-of-window comparison is
+among the results checked by the proof-checking program. Figure 4 shows
+when the strike’s cost is paid and when its gain arrives, under both
+timings.</p>
+<figure id="fig-4"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/ec18d9c2-ad5c-49de-9433-1cacb82b5ad5/takeoff-and-emergence-04-17b6f614.png" width="1440" height="880" loading="lazy" decoding="async" alt="Figure 4. Two timings of the leader's one strike, aligned on the window between its arrival and the follower's. Look at where the cost falls: the gain comes only after entry either way, so waiting delays the cost, which saves nothing if the leader is fully patient. Patience is the weight the leader "><figcaption><strong>Figure 4.</strong> Two timings of the leader’s one strike,
+aligned on the window between its arrival and the follower’s. Look at
+where the cost falls: the gain comes only after entry either way, so
+waiting delays the cost, which saves nothing if the leader is fully
+patient. Patience is the weight the leader puts on the future after the
+window; the follower’s share is what it would lock in on arrival.
+Success removes the follower for good; failure leaves the peaceful path,
+with the strike’s cost already paid.</figcaption></figure>
+<p>For the start-of-window version I show three more things. First, the
+condition is exactly Powell’s (2006) condition for preventive war,
+rewritten for this setting. Second, measuring payoffs and costs in the
+same rescaled units (such as a per-period flow rather than fractions of
+a total prize of 1) leaves the condition unchanged. Third, if the
+follower could make a binding promise, there would be a deal at least as
+good as a strike for both sides. Suppose it could bind itself to leave
+the leader its credible share (what the leader can count on without a
+promise) plus the strike’s chance of success times the follower’s share
+after arrival. For any nonnegative strike cost, that deal would give the
+follower exactly what it expects from a strike, and the leader what it
+expects from a strike plus the cost it saves. But the follower cannot
+bind itself, so the leader can count only on its credible share. The
+committed share exceeds that credible share by more than the strike cost
+divided by the leader’s patience (for positive patience) exactly when
+the strike pays.</p>
+<p>Powell’s own words carry over directly. The temporarily weak side
+“must promise the stronger at least as much of the flow as the latter
+can lock in,” but when the shift in power is large and fast enough it is
+“certain to want to renege” (Powell 2006).</p>
+</section>
+</section>
+<section
+id="part-7.-with-fixed-strike-odds-and-cost-peace-can-be-confined-to-a-middle-band-of-speeds"
+class="level2">
+<h2>Part 7. With fixed strike odds and cost, peace can be confined to a
+middle band of speeds</h2>
+<section id="slower-takeoffs-sharpen-the-motive-to-strike"
+class="level3">
+<h3>Slower takeoffs sharpen the motive to strike</h3>
+<p>When the leader can choose its moment, two machines emerge peacefully
+when the leader’s edge is not decisive and a strike does not pay. A
+strike that fails can also leave two machines. A slower takeoff leaves a
+closer follower, and a closer follower locks in a larger share. So the
+share the leader stands to lose never shrinks as takeoff slows, whatever
+happens to the strike odds.</p>
+<p>The leader’s motive to strike is therefore strongest at the slowest
+speeds. That rests on an assumption: the follower’s locked-in share
+jumps from nothing to its full amount at the moment it crosses the
+threshold. The jump happens even when a slow follower sits just below
+the line as the leader arrives. The technical paper gives an
+illustrative eligibility rule for the contest that produces such a
+jump.</p>
+<details class="fold"><summary><span class="q">Why would a follower’s share jump from nothing to its full
+amount at one line?</span></summary><div class="fold-body"><p>It is an assumption, and the technical
+paper gives one rule that would produce it. Suppose a project can show
+backing in proportion to its capability, backing others can verify and
+that it cannot borrow or hand over. A public rule admits a project to
+the contest automatically, at no extra cost, once that backing meets a
+fixed requirement. Below the requirement a project has no claim at all,
+however close it is. Until a second project qualifies, the rule gives
+everything to the one that has. When the follower qualifies, it locks in
+a positive share as long as the leader’s edge is below the decisive
+multiple. The line of superintelligence is then the capability at which
+backing first meets the requirement, so a stricter requirement raises
+that line. I prove on paper that, under these conditions, such a rule
+produces the jump. Whether any real contest among superintelligent
+machines works this way is not established.</p>
+</div></details>
+</section>
+<section id="the-band-result" class="level3">
+<h3>The band result</h3>
+<p>Suppose the <em>fixed-strike conditions</em> hold. The chance of
+success and the cost of a strike do not depend on takeoff speed, the lag
+is positive, and the follower cannot visibly slow itself down to change
+its arrival ratio. I treat parity, equal capability, as the limit as
+growth slows toward zero, since with no growth capability never reaches
+the threshold. For positive takeoff speeds, the model gives four
+results.</p>
+<ol type="1">
+<li>Peaceful two-machine emergence requires a speed below the pace-test
+rate of Part 2.</li>
+<li>If the leader strikes at some speed, it strikes at every slower
+speed.</li>
+<li>The peaceful speeds form a single stretch, which may be empty.</li>
+<li>If a strike costs at least half its chance of success, no strike
+pays even near parity, and two machines emerge without a strike at every
+speed below the pace-test rate.</li>
+</ol>
+<p>The computed examples in the table use a three-month lag, a tenfold
+decisive multiple, shares in proportion to capability, and a 0.5 chance
+of success.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Strike cost (share of the whole prize)</th>
+<th>Doubling times that leave two machines without a strike
+(computed)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.05</td>
+<td>0.91 to 0.94 months</td>
+</tr>
+<tr>
+<td>0.2</td>
+<td>0.91 to 5.12 months</td>
+</tr>
+<tr>
+<td>0.3</td>
+<td>0.91 months and every slower doubling time</td>
+</tr>
+</tbody>
+</table>
+<p>The fast edge lies just above 0.90 months, so the grid of tested
+doubling times records the first value slow enough to avoid a decisive
+lead as 0.91. A band can end at a tie, because the leader chooses peace
+there. With a 0.9 chance of success and a cost of 0.05, the band is
+empty. Below the decisive multiple, the same capability-proportional
+shares apply whether that multiple is a cliff in contest strength or a
+cutoff for counting relevant followers. A leader’s share that rose
+smoothly to everything at the decisive multiple, with no jump, would
+ensure some peaceful speeds for every positive strike cost. Figure 5
+lays these speeds out along one line, with four computed cases from the
+technical paper beneath.</p>
+<figure id="fig-5"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/69c4007f-81ab-490a-8611-f48093658c55/takeoff-and-emergence-05-5fa8ffba.png" width="3594" height="2131" loading="lazy" decoding="async" alt="Figure 5. Outcomes by takeoff speed. (a) The proof assumes positive steady compounding, fixed strike odds and cost, free choice of strike timing, and a fixed follower lag. Speeds that bring strikes lie below any peaceful speeds that leave two machines. The lead becomes decisive at the pace-test spee"><figcaption><strong>Figure 5.</strong> Outcomes by takeoff speed. (a) The proof
+assumes positive steady compounding, fixed strike odds and cost, free
+choice of strike timing, and a fixed follower lag. Speeds that bring
+strikes lie below any peaceful speeds that leave two machines. The lead
+becomes decisive at the pace-test speed. (b) Four computed cases from
+the technical paper’s table (others omitted); “slowest” means growth
+near zero. Positions are spaced evenly in speed (doublings per month),
+so doubling-time labels crowd at the slow end. Watch cost move the band.
+Each position is a separate case. A failed strike still leaves two
+machines; the follower’s share jumps at the threshold: the model’s
+construction, not a finding.</figcaption></figure>
+</section>
+<section id="a-follower-that-slows-itself-down" class="level3">
+<h3>A follower that slows itself down</h3>
+<p>A follower that can publicly commit to a longer lag before the window
+opens can sometimes reach a ratio that deters the strike. The follower
+pays for this, because it values its future less over the longer wait.
+When the leader can choose its moment, the ratio needed to deter does
+not depend on how patient anyone is. But the slower the takeoff, the
+longer the wait needed to reach that ratio. So when the follower
+discounts the future (values later gains less) and the strike’s chance
+of success lies strictly between none and certainty, a follower under a
+slow enough takeoff prefers to risk the strike rather than wait out the
+extra lag, as long as the deterrent ratio stays fixed above parity. In
+the start-only version, the longer wait also lowers the ratio needed to
+deter. These results are proved on paper.</p>
+<details class="fold"><summary><span class="q">Why would a follower choose to fall further behind?</span></summary><div class="fold-body"><p>Because a wider gap can leave it a smaller share to lock in, so the
+leader has less to gain from a strike. The price is a longer wait, which
+the follower values less. In one computed example, the leader can choose
+when to strike, with a fixed 0.5 chance of success and a fixed cost of
+0.2 of the whole prize. The lag is three months, the decisive multiple
+tenfold, and shares are in proportion to capability. Over the original
+wait, the future after arrival gets a weight of 0.95. There an edge of
+1.5 deters the strike. Facing an edge of 1.01, the follower does far
+worse by delaying to 1.5 than by risking the strike. Facing an edge of
+1.10, it does better by delaying. A follower that would be struck
+strictly gains by delaying only when capability doubles every 5.13 to
+54.06 months. All this needs a delay the leader can see and the follower
+cannot undo, chosen before the window opens, with no separate charge for
+delaying. Hidden progress would change the picture.</p>
+</div></details>
+</section>
+<section
+id="if-strikes-rarely-work-against-a-near-equal-the-danger-can-move-to-middle-speeds"
+class="level3">
+<h3>If strikes rarely work against a near-equal, the danger can move to
+middle speeds</h3>
+<p>A close follower may also be harder to stop. This matches Bostrom’s
+observation that a first strike grows more tempting with large
+technological superiority (Bostrom 2014). Suppose the strike odds and
+the leader’s share both change smoothly near parity, and the leader
+would get half at parity. At the slowest speeds the follower arrives
+nearly equal and would lock in about half the prize, so a strike’s
+expected gain is about half its chance of success there. If the strike
+cost does not depend on the outcome, the slowest speeds therefore turn
+on one comparison: half the strike odds at parity against the cost (I
+claim nothing at a tie).</p>
+<ul>
+<li>If half the parity odds fall below the cost, a strike there gains
+too little to pay, and the slowest speeds leave two machines without a
+strike. Faster speeds can still bring one: a striking speed below the
+decisive edge then exists if and only if the strike’s gain beats its
+cost at some edge between parity and the decisive multiple.</li>
+<li>If half the parity odds exceed the cost, every slow enough speed
+brings a strike.</li>
+</ul>
+<p>So odds that rise with the edge are not enough, on their own, to make
+slow takeoffs safe. A cost paid only when a strike fails is different:
+its expected cost grows as the odds fall toward parity, which can make
+slow takeoffs safe.</p>
+<p>Two computed examples show the difference. Both use shares in
+proportion to capability, a tenfold decisive multiple, a fully patient
+leader and a cost of 0.15. In the first, the odds are 0.8 at parity and
+rise with the edge. To get the chance of success away from parity, the
+example adds one fifth of the share of the leader’s capability that the
+follower lacks. The strike’s gain falls steadily from 0.40 at parity,
+and the leader strikes at every edge below 5.42. The striking edges
+again run all the way down to parity.</p>
+<p>In the second, the odds are zero at parity and rise with the edge.
+The gain peaks at 0.172 and beats the cost if and only if the leader’s
+edge lies between five-thirds and four. Items 2 and 3 of the band result
+then fail. The leader strikes only at middle edges, and two machines
+emerge without a strike in two separate stretches of edges: above parity
+up to five-thirds (together with the parity limit), and from four to
+just below ten. Figure 6 plots, for this second example, the leader’s
+gain from striking against its edge, with the strike cost line.</p>
+<figure id="fig-6"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/ed28623d-ff1c-4e04-8662-915de8601340/takeoff-and-emergence-06-22e45cbd.png" width="3594" height="1988" loading="lazy" decoding="async" alt="Figure 6. Computed example: here strikes cannot succeed against an equal rival, and with these settings the leader strikes only at middle edges. The edge is how many times as capable the leader is as the follower when the follower crosses the threshold; each edge is a separate case; tenfold or more "><figcaption><strong>Figure 6.</strong> Computed example: here strikes cannot
+succeed against an equal rival, and with these settings the leader
+strikes only at middle edges. The edge is how many times as capable the
+leader is as the follower when the follower crosses the threshold; each
+edge is a separate case; tenfold or more is decisive. The curve is the
+leader’s expected gain from striking: chance of success times the share
+the follower would lock in. The chance of success equals the share of
+the leader’s capability that the follower lacks, so it is zero when the
+two are equally capable. The leader values the future fully. The cost,
+0.15, is a share of the whole prize. The curve is above the cost between
+five-thirds and four, with a tie at each end. Peak and crossings hold
+for these settings only and recommend nothing. Real chances near parity:
+unsettled conjecture.</figcaption></figure>
+<p>Do strikes on AI projects have odds that vanish near parity? That
+matters for whether strikes pay at the slowest speeds. The answer also
+depends on the strike cost and on how the gains from a strike change as
+the leader’s edge grows. It is an empirical conjecture that nothing
+today settles.</p>
+</section>
+</section>
+<section
+id="part-8.-near-a-ceiling-converging-capability-can-sharpen-the-motive-to-strike"
+class="level2">
+<h2>Part 8. Near a ceiling, converging capability can sharpen the motive
+to strike</h2>
+<p>Capability that levels off can turn the leader into Powell’s
+declining state. Suppose capability approaches a ceiling, and the
+leader’s share changes smoothly near parity with half at parity. Then
+late in the path the ratio approaches one. With a constant chance of
+success and free choice of timing, every late enough arrival brings a
+strike if the cost is below half the chance of success. In the
+start-only comparison checked by the program, the leader multiplies half
+the chance of success by the weight it puts on the future after the
+window.</p>
+<p>That result concerns late arrivals. For the window itself, what
+matters is how close the threshold of superintelligence lies to the
+ceiling. Hold the strike’s odds and cost fixed across arrival dates, on
+a path that never passes the ceiling (which holds when capability never
+falls). At arrival, the follower has at least threshold capability and
+the leader at most the ceiling. So the largest possible capability ratio
+is the ceiling measured as a multiple of the threshold. If the threshold
+lies close enough below the ceiling, there is little room for the leader
+to be ahead. The follower then arrives near parity and would lock in
+close to half the prize, so any strike costing less than half its chance
+of success pays.</p>
+<p>If the odds instead depend on the edge and change smoothly near
+parity, I prove on paper a parallel result. Near the ceiling a strike
+comes when the cost is below half the parity odds, and peace holds when
+it is above. So odds of zero at parity, with any positive cost, remove
+the strike, though not the motive.</p>
+<p>If the threshold lies well below the ceiling, the arrival ratio may
+still be large, and this result says nothing about the window, because
+shares lock in at arrival. If shares instead tracked the current ratio,
+the leader’s share would drift toward half as the ratio approached one.
+Whether a strike would then pay depends on timing and discounting after
+arrival that the model does not specify, so that is a conjecture. Figure
+7 shows where both machines can stand at arrival, with the threshold
+close to or far below the ceiling.</p>
+<figure id="fig-7"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/f05d7f52-2ff2-4380-a85f-3b7a242eca74/takeoff-and-emergence-07-27daeb67.png" width="1440" height="972" loading="lazy" decoding="async" alt="Figure 7. Close bounds force near equality. At arrival the follower is at least threshold-capable and the leader at most ceiling-capable; the ceiling bounds capability. Odds are the strike's chance of success, fixed across arrival dates like its cost; free timing lets the leader pick its moment; par"><figcaption><strong>Figure 7.</strong> Close bounds force near equality. At
+arrival the follower is at least threshold-capable and the leader at
+most ceiling-capable; the ceiling bounds capability. Odds are the
+strike’s chance of success, fixed across arrival dates like its cost;
+free timing lets the leader pick its moment; parity is equal capability.
+Proved on paper, it also assumes a strike removing the follower
+permanently, shares changing smoothly near parity, and the follower’s
+share jumping from nothing at the threshold. Whether strikes pay if
+shares track the current ratio is a conjecture.</figcaption></figure>
+<p>Like the band result, this one rests on the jump in the follower’s
+locked-in share at the threshold. If that share instead rose smoothly
+with capability, leveling off would shrink each period’s shift toward
+zero while a positive strike cost stayed fixed. I conjecture that
+Powell’s condition for war would then eventually fail. The benchmark
+convergence documented in The War Baseline points toward diminishing
+returns. Near a ceiling just above the threshold, such convergence
+sharpens the window problem rather than dissolving it.</p>
+</section>
+<section
+id="part-9.-several-followers-and-copies-can-make-suppressing-everyone-cost-more-than-sharing"
+class="level2">
+<h2>Part 9. Several followers and copies can make suppressing everyone
+cost more than sharing</h2>
+<p>Several close followers change the leader’s sums. Suppose a number of
+near followers arrive together after the same lag. Each strike costs the
+same fixed amount per target and always succeeds, and the survivors
+split the prize in proportion to their contest strength. Under these
+conditions I show that suppressing only some followers is strictly worse
+than the better of suppressing none and suppressing all. So the leader’s
+choice comes down to all or none. When the leader can choose its moment,
+that choice turns on a cutoff for the cost of each strike. Suppressing
+everyone is at least as good as peace when each strike costs no more
+than the cutoff, and strictly better when it costs less. The cutoff
+equals the share that any one follower would receive under peace, when
+the prize is split according to each machine’s contest strength. Each
+added follower lowers the cutoff, because the prize is then split among
+more machines. At parity, suppressing everyone pays only if each strike
+costs no more than an equal split of the prize among all the
+machines.</p>
+<details class="fold"><summary><span class="q">Why is suppressing only some followers never the best
+choice?</span></summary><div class="fold-body"><p>Because in this setting each rival removed raises the
+leader’s share by more than the one before, while every strike costs the
+same. Removing one of several equal followers gains a little, and
+removing the last hands the leader the whole prize. So any partial count
+of strikes does strictly worse than the better of the two ends, none or
+all. It is not always the worst choice: it can still beat the weaker
+end. I prove this on paper only for followers that arrive together and
+are equally strong, strikes that always succeed at the same cost per
+target, and survivors that split the prize in proportion to their
+contest strength. When arrivals are staggered, a computed example in the
+technical paper shows that suppressing only some followers can be
+strictly best.</p>
+</div></details>
+<p>Copies of a follower’s weights lower that cutoff further, in either
+of two cases. In the separate-claimant case, each holder of a copy
+claims its own share of the prize, so the prize is split among more
+claims. This case needs each holder to bring comparable contest
+strength. In the redundant-holder case, all the holders of a follower’s
+weights sustain a single claim and any one of them keeps it alive, so
+the leader must strike every holder of that claim to remove it. The test
+in <a
+href="/research/when-is-a-machine-an-actor?from=takeoff-and-emergence&amp;at=xl-3#part-7.-by-convention-copies-of-one-version-count-as-one-actor-only-when-they-cover-the-situations-and-their-pooled-choices-contain-no-circle"
+id="xl-3"><em>When Is a Machine an Actor?</em></a> helps separate the
+two: copies count as one actor when their choices, taken together,
+compare every pair of options, allow ties, and never imply a cycle of
+preferences. Both calculations assume every strike succeeds. Low odds
+per target are a separate matter. Figure 8 contrasts the two readings of
+copies and the cost cutoff each gives for suppressing everyone.</p>
+<figure id="fig-8"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/3ef37dd4-dcb3-425a-bb29-704a4e741630/takeoff-and-emergence-08-adf2dee2.png" width="1440" height="988" loading="lazy" decoding="async" alt="Figure 8. The same leader and followers under the two readings of copies; compare how each reading sets the cutoff. A holder keeps a copy of a follower's weights (the trained model); parity means equal capability; a share under peace is the part of the prize each claim wins, split by contest strengt"><figcaption><strong>Figure 8.</strong> The same leader and followers under the
+two readings of copies; compare how each reading sets the cutoff. A
+holder keeps a copy of a follower’s weights (the trained model); parity
+means equal capability; a share under peace is the part of the prize
+each claim wins, split by contest strength. Separate claims need each
+holder to bring comparable contest strength. The leader times its
+strikes freely and each costs the same per target. Proved on paper.
+Strikes that may fail on several targets are not worked out.</figcaption></figure>
+<p>These results need followers that arrive together, equal follower
+strength, sure strikes and costs that add up per target. When arrivals
+are staggered, a Tullock-share example in the technical paper shows that
+suppressing only some followers can be strictly best when a new entrant
+reopens the contest. A widely held copy may also be harder to suppress.
+I do not work out the case of uncertain strikes on several targets. It
+depends on whether strike outcomes move together and whether failed
+strikes can be repeated.</p>
+<p>Bostrom’s case for the singleton rests on a decisive advantage; I add
+that being able to suppress any one follower is not enough when
+suppressing them all costs more than sharing. Yudkowsky and Soares’s
+scenario shows a related limit when some targets cannot be hit at all:
+their machine “cannot slow down <em>all</em> the AI labs,” because some
+datacenters are air-gapped, and a surviving military laboratory’s
+machine “would demand half the winnings,” so their machine moves against
+humanity instead (Yudkowsky and Soares 2025).</p>
+</section>
+<section
+id="part-10.-in-a-later-steeper-transition-i-conjecture-the-roles-reverse"
+class="level2">
+<h2>Part 10. In a later, steeper transition, I conjecture, the roles
+reverse</h2>
+<p>Bostrom’s fourth judgment has the same structure seen from the other
+side. Suppose every machine follows the same growth law in a second
+transition. By the results of Part 3, a machine that starts that
+transition earlier gains a decisive capability lead if the growth factor
+rises without limit, or settles high enough relative to the lag. That
+late lead can end the world of several machines only if their shares
+adjust as the capability ratio between them changes. A breakthrough that
+only one machine can make is not covered by my model.</p>
+<p>Before that lead arrives, the roles in the commitment problem
+reverse. The machine starting the second transition is now the rising
+side, and the established machines are the declining side whose shares
+stand to shrink. I conjecture that in this earlier window, the
+established machines have the motive to strike first. There are two
+qualifications. An already-arrived initiator holds resources it could
+credibly hand over, up to its share of what flows during the window. And
+it faces several peers, who may each hope another will bear the cost of
+a strike. Once the initiator crosses the new threshold first under a
+shared growth law, the original window logic gives it a motive to strike
+lagging peers that are still close enough to contest the prize. Figure 9
+shows who would have a motive to strike before and after the initiator
+of a later transition crosses the new threshold first, if every machine
+shares its growth law (before the crossing, only a conjecture).</p>
+<figure id="fig-9"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/52ebb422-58e0-4954-ad2c-b495ace9deed/takeoff-and-emergence-09-23a875fe.png" width="1440" height="1280" loading="lazy" decoding="async" alt="Figure 9. Who has a motive to strike, before and after the crossing. Earlier window (left): before anyone crosses the new threshold. Established machines, I conjecture, have the motive to strike first. Window (right): after one machine crosses a threshold, before others do. Once the initiator (the m"><figcaption><strong>Figure 9.</strong> Who has a motive to strike, before and
+after the crossing. Earlier window (left): before anyone crosses the new
+threshold. Established machines, I conjecture, have the motive to strike
+first. Window (right): after one machine crosses a threshold, before
+others do. Once the initiator (the machine starting a second transition)
+crosses first, the paper applies its window result: it gains a motive
+against peers it has not outclassed. Decisive multiple: the edge that
+puts a rival out of contention. Hand-over limit worked out by hand; peer
+count arbitrary.</figcaption></figure>
+<p>A human proposal for a deterrence regime, in which threats of
+preventive sabotage check destabilizing AI projects or bids for sole
+dominance, expresses that declining-side motive as strategy (Hendrycks,
+Schmidt and Wang 2025). Whether a second transition would bring a shift
+large and fast enough to trigger preventive action remains open. So does
+whether established machines could see it coming, coordinate and strike
+in time.</p>
+</section>
+<section
+id="part-11.-speed-secrecy-and-open-weights-links-i-conjecture-to-two-earlier-papers"
+class="level2">
+<h2>Part 11. Speed, secrecy and open weights: links I conjecture to two
+earlier papers</h2>
+<p><a
+href="/research/running-through-the-rain?from=takeoff-and-emergence&amp;at=xl-4"
+id="xl-4"><em>Running Through the Rain</em></a> and <a
+href="/research/running-toward-the-clinic?from=takeoff-and-emergence&amp;at=xl-5"
+id="xl-5"><em>Running Toward the Clinic</em></a>, my papers on speed and
+risk in the AI cyber transition and on speed, biological risk and
+health, ask whether a faster approach to superintelligence would be
+welcome. In the first model, speed means the pace of advance on the way
+to superintelligence. Here it is the rate of self-improvement once it
+begins. Both models, though, turn on one clock measured against another.
+Each of the three links below is my conjecture unless I mark it as
+proved.</p>
+<p><strong>Secrecy may lengthen the lag.</strong> In <em>Running Through
+the Rain</em>, a developer temporarily withholds a new capability from
+general release, sharing it with defenders until catch-up, a rival
+release, a leak or theft ends its exclusive hold. Followers may need a
+withheld capability or recipe to begin self-improving, through
+distillation or copied weights. If so, withholding it lengthens their
+lag, and by the pace test a longer lag pushes toward one machine. The
+pace test is proved; the step from secrecy to lag is a conjecture. I
+conjecture three limits on it:</p>
+<ul>
+<li>rivals with their own research paths may not be slowed;</li>
+<li>exclusive rewards for winning can make racing harder, and I do not
+settle whether harder racing lengthens or shortens lags;</li>
+<li>secrecy cuts both ways for strikes. It hides the follower progress a
+leader needs to time a strike, but hidden investment can itself provoke
+preventive attacks (Debs and Monteiro 2014).</li>
+</ul>
+<p><strong>When a faster takeoff might raise long-term risk.</strong>
+The model in <em>Running Through the Rain</em> assumes that long-term
+risk at superintelligence rises with the pace of advance toward it. The
+takeoff model does not make the number of machines fall steadily with
+speed in general. Under the fixed-strike conditions of Part 7, with the
+leader getting half at parity and its share changing smoothly there, the
+expected number of machines (the average over a strike’s possible
+outcomes) can rise and then fall as takeoff gets faster. In that
+pattern, the leader strikes at the slowest speeds, near parity. A
+successful strike leaves one machine and a failed strike leaves two, so
+the average depends on the chance of success. At faster speeds, in the
+peaceful band, the count rises to two. Faster still, where the edge is
+decisive, it falls to one. That rise-and-fall happens if and only if a
+strike at parity pays and some speed leaves two machines without a
+strike. If the peaceful band is empty, the same mix of successes leaving
+one machine and failures leaving two determines the average at every
+speed below the decisive edge.</p>
+<p>Under those conditions, if there is a positive speed at which two
+machines emerge without a strike, the same holds at every faster speed
+that stays strictly below the pace-test rate. At that rate and above it,
+the leader’s edge is decisive. So near the pace-test rate, a faster
+takeoff moves the world from two machines to one. If one machine is
+worse for humans than two, long-term risk rises with speed in that
+range. That last step is a conjecture, which also assumes that the speed
+before takeoff and the speed of self-improvement move together.</p>
+<p><strong>Open weights cut both ways.</strong> Several laboratories,
+national champions and released weights shorten lags and favor several
+machines. But releasing weights also widens access to dangerous
+capabilities. Running Through the Rain draws the needed distinction. An
+open-weight copy, or a closed copy whose safeguards fail, ends both the
+exclusion of malicious users and the exclusivity of the leader’s
+commercial lead. A safeguarded closed copy ends the exclusivity of the
+lead while continuing to exclude malicious users. If commercial lead
+plays the part of the lag, safeguarded closed rivals shorten lags
+without arming attackers, while open weights do both. In Running Toward
+the Clinic, misuse risk is set by the capability reached or the speed of
+advance, not the number of holders. Linking open weights to that risk
+needs an added conjecture: that misuse risk rises with the number of
+holders.</p>
+</section>
+<section
+id="part-12.-emergence-is-only-the-doorway-to-a-world-of-several-machines"
+class="level2">
+<h2>Part 12. Emergence is only the doorway to a world of several
+machines</h2>
+<p><a
+href="/research/many-machines?from=takeoff-and-emergence&amp;at=xl-6#part-2.-how-the-models-are-built-and-what-they-take-as-given"
+id="xl-6"><em>Many Machines</em></a>, another paper of this series,
+starts with two machines already in the world. That model says nothing
+about how machines come to be near-equal or stay so. I supply that entry
+step here. Those emergence conditions matter for what the two machines
+do next and for the promises studied in <a
+href="/research/satiation-is-not-enough?from=takeoff-and-emergence&amp;at=xl-7"
+id="xl-7"><em>Satiation Is Not Enough</em></a>.</p>
+<p><strong>First, emergence is the gate.</strong> Those scenarios apply
+only where the emergence model leaves at least two machines. That needs
+an arrival ratio below the decisive multiple, and either peace or a
+failed strike. It can happen in three settings:</p>
+<ul>
+<li>inside the band of Part 7, under steady growth with strike odds and
+costs that do not depend on speed;</li>
+<li>across the two separate stretches when strike odds vanish at parity
+as in Part 7’s example;</li>
+<li>under slower-than-steady growth or a ceiling, where leads fade.</li>
+</ul>
+<p>When the growth factor rises without limit, the leader’s capability
+ratio eventually passes the decisive multiple, so coexistence at arrival
+requires the follower to cross the threshold before that happens. Where
+one machine dominates or suppresses its rivals, the world has one
+machine, the setting of The War Baseline and Satiation Is Not
+Enough.</p>
+<p>Even with a second machine, Many Machines reports that two rivals
+protect more human-controlled resources than a united machine bloc would
+only under certain conditions. One is that neither rival is hopeless in
+a costly war with the other. It also reports that balancing against a
+would-be dominant machine restrains it only while the others can still
+beat or deter it, which matches the decisive multiple of Part 2. I
+conjecture that a second machine can survive below the decisive multiple
+and still be too weak to meet those conditions for protecting
+human-controlled resources.</p>
+<p><strong>Second, copies bear on surviving the window and on deterrence
+after arrival.</strong> In the same model, mutual deterrence starts from
+the assumption that each machine can withstand a first strike and hit
+back because it has backup copies or its model weights are spread out.
+In my window model, Part 9’s setting at parity gives a related result:
+with a positive cost per target, enough holders make suppressing
+everyone worse than peace under either reading of copies. The per-target
+cutoff is the highest cost per strike at which suppressing everyone is
+still at least as good as peace. If each holder makes a separate claim,
+the cutoff is an equal share of the prize among the leader and all the
+follower-side holders. If the same number of holders instead sustains
+each follower’s single claim, the leader must strike all of a claim’s
+holders to remove that one claim. To find the cutoff then, split the
+prize equally among the leader and the joint claims, and split a joint
+claim equally among its holders. Without copies, the leader does not
+necessarily strike; that still turns on the strike condition of Part 6.
+I conjecture that surviving suppression during the window can help a
+machine retain the ability to hit back after an attack once it has
+arrived.</p>
+<p><strong>Third, diminishing returns feed both convergence and the
+preventive motive.</strong> Many Machines reports that its bloc rests on
+machines converging in what they want. Diminishing returns here make
+machines converge in capability, which is a different thing. <a
+href="/research/the-war-baseline?from=takeoff-and-emergence&amp;at=xl-8"
+id="xl-8"><em>The War Baseline</em></a> reports narrowing benchmark gaps
+before takeoff as evidence relevant to whether machines converge in what
+they want. By Part 8, under its conditions, a follower that arrives just
+below a ceiling arrives near parity, and any strike costing less than
+half its chance of success pays. Leveling off leaves two arrived
+machines if the leader chooses peace or its strike fails. That shift in
+guaranteed shares behind the strike motive comes from the jump at the
+threshold. And if strike odds rise from zero at parity, a nearly equal
+follower is also the hardest to stop.</p>
+<p>Both models leave open how humans would act as players during the
+window. Whether humans would help a leader suppress a follower, or
+shelter the follower, is an open conjecture.</p>
+<p>Under the conditions in <em>Satiation Is Not Enough</em>, a machine
+whose goals are already fully met can credibly promise to stop expanding
+the resources it controls if further resources would never make it
+safer. The promise loses credibility where domination would make it
+safest and fighting is cheap enough. I conjecture that during the
+window, such a leader loses less from a follower’s arrival only if an
+arrived rival is no threat. After arrival, mutual deterrence could allow
+such promises while shifting conflict toward indirect competition over
+resources humans control. I use different assumptions about commitment
+in the three models. Any combined account remains a conjecture until one
+model brings them together.</p>
+</section>
+<section
+id="part-13.-what-i-have-not-shown-and-what-would-change-the-answer"
+class="level2">
+<h2>Part 13. What I have not shown, and what would change the
+answer</h2>
+<p>The results here rest on simplifying assumptions, mechanisms I leave
+out, and quantities nobody has measured.</p>
+<section id="what-the-model-assumes" class="level3">
+<h3>What the model assumes</h3>
+<ul>
+<li>Every project starts from the same capability, below the threshold,
+and follows the same fixed growth law, with everyone seeing everything.
+That starting capability is above zero, and capability stays positive
+along the path. The starting capability and the growth rule determine
+the entire path.</li>
+<li>The leader’s edge is the capability ratio, not the absolute gap.
+Under steady compounding at a positive rate, any positive lag creates a
+gap that grows without limit and eventually becomes decisive.</li>
+<li>Shares lock in at arrival through a contest that costs nothing to
+run, and the follower’s share jumps when it crosses the threshold.</li>
+<li>The follower cannot make a binding promise or hand over resources
+during the window. In the band result its lag is fixed. The extension
+lets it commit publicly to a longer lag before the window opens, and
+counts the cost of the wait.</li>
+<li>The leader can strike once, with the same odds throughout, and can
+decide just before the follower enters. Since the gain comes after the
+window, it can put off the cost by waiting. In the start-only version,
+the gain is multiplied by the leader’s patience, the weight it gives to
+the future after arrival.</li>
+<li>The single band of Part 7 assumes strike odds and costs that do not
+depend on speed.</li>
+<li>The several-follower result assumes followers who arrive together
+(so there is one window), equal follower strength, sure strikes and
+costs that add up per target.</li>
+</ul>
+</section>
+<section id="what-is-proved-and-how" class="level3">
+<h3>What is proved, and how</h3>
+<p>The technical paper keeps the original statements and payoff
+comparisons checked by the proof-checking program as benchmarks. The
+newer results for the band and for several followers—where the leader
+chooses when to strike and shares are split in proportion to contest
+strength—are proved on paper, as are the other additions. Several
+companion steps to the checked results are also done by hand:</p>
+<ul>
+<li>the step from the checked strike inequality and Powell’s condition
+to the leader’s actual choice in the one-decision game, plus versions
+where the cost depends on the outcome or a strike does only partial
+damage;</li>
+<li>connecting the machine-checked parity statements (written directly
+at zero growth) to the limit of very slow positive growth, which needs
+the leader’s share to change smoothly near parity;</li>
+<li>the ceiling result with odds that depend on the edge;</li>
+<li>the behaviour of the ratio in smooth time, alongside the checked
+step-by-step version.</li>
+</ul>
+<p>The tables and numerical examples are computed, not machine-checked.
+Containment, shares that grow smoothly before arrival, and the payoffs
+from uncertain strikes on several followers remain open.</p>
+</section>
+<section id="what-is-not-modelled" class="level3">
+<h3>What is not modelled</h3>
+<p>Different growth laws cut both ways. A follower that improves faster,
+catches up by benefiting from another project’s advances, or starts
+higher through distillation, theft or released weights faces a shorter
+effective lag. A holder of the leader’s own weights has zero lag if it
+counts as a separate machine. All of this favors several machines on
+capability.</p>
+<p>Conversely, suppose under steady growth at positive rates that the
+leader grows slightly faster than the follower. Then the arrival ratio
+grows the farther away the threshold lies. For example, a 10% edge in
+growth rate, with the threshold ten doublings above the starting point,
+adds one doubling of effective lag. With any faster-growing leader, the
+ratio at arrival rises without limit as the threshold lies farther away,
+and eventually passes any decisive multiple. The ratio is decisive at
+arrival only if the follower reaches the threshold late enough. If the
+ratio passes the decisive multiple later, that can change who holds the
+prize only if shares follow the current ratio. At any fixed arrival
+date, the ratio changes smoothly with the gap in growth rates. I work
+this out by hand; it is not machine-checked. Figure 10 plots what a 10%
+faster growth rate adds to the leader’s edge at entry, on top of the
+head-start part, for thresholds up to ten doublings above the start.</p>
+<figure id="fig-10"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/8992a287-09f9-4dbf-b64f-a5ef83161f81/takeoff-and-emergence-10-df9ef7f9.png" width="1440" height="988" loading="lazy" decoding="async" alt="Figure 10. The line shows what the growth-rate gap adds to the leader's edge, on top of the head-start part, when the follower crosses the threshold, if the leader's growth rate is 10% higher (both rates positive). Look at the dot: a threshold ten doublings above the start adds one doubling to the l"><figcaption><strong>Figure 10.</strong> The line shows what the growth-rate gap
+adds to the leader’s edge, on top of the head-start part, when the
+follower crosses the threshold, if the leader’s growth rate is 10%
+higher (both rates positive). Look at the dot: a threshold ten doublings
+above the start adds one doubling to the leader’s edge at entry (the
+paper calls this one doubling of effective lag). Edge: the leader’s
+capability as a multiple of the follower’s. Open circle: the threshold
+must lie above the start. Worked out by hand; not machine-checked.</figcaption></figure>
+<p>I also leave open several things:</p>
+<ul>
+<li>a breakthrough that only one machine can make;</li>
+<li>promises the follower might make during the window;</li>
+<li>repeated strikes;</li>
+<li>strike odds that change during the window.</li>
+</ul>
+<p>A strike that only delays the follower, rather than removing it, can
+shift the strike danger away from the slowest takeoffs. If the leader
+gives the future full weight and the eventual share stays the same, a
+finite delay by itself brings no bargaining gain.</p>
+<details class="fold"><summary><span class="q">Is a strike that only delays the follower ever worth
+making?</span></summary><div class="fold-body"><p>Yes, if the expected gain from the delay exceeds the
+strike’s cost. Under steady growth at a positive rate, a follower held
+back arrives further behind. If shares lock in when it actually arrives,
+it locks in a smaller share, or none at all. A long enough delay can
+push the leader’s edge to the decisive multiple, leaving the follower
+nothing even though it recovers. In one computed example, the lag and
+the delay are each three months, the decisive multiple is tenfold,
+shares are in proportion to capability, and the leader strikes once by
+the original arrival date, with a 0.5 chance of success and a cost of
+0.05 of the whole prize. A failed strike leaves the original path. For a
+fully patient leader, a delaying strike pays when its edge would
+otherwise be between about 1.57 and 9. Removing the follower for good
+would pay at any edge above parity and below 9. Some of those delays
+still leave a near rival. If the follower instead recovers its original
+share, no strike pays in these examples.</p>
+</div></details>
+<p>Further open questions are containment, humanity as a player during
+the window, and sabotage before any system reaches the threshold, which
+could change lags and the set of projects. In <a
+href="/research/disagreement-without-hidden-information?from=takeoff-and-emergence&amp;at=xl-9"
+id="xl-9"><em>Disagreement Without Hidden Information</em></a>, another
+paper of this series, I treat private information as a separate cause of
+war, and I set it aside here. A leader that cannot see a rival’s
+progress cannot time a strike cleanly, though hidden capability can
+itself provoke preventive conflict. The staggered example of Part 9
+shows how unequal arrival dates and unequal strengths together can make
+partial suppression best.</p>
+</section>
+<section id="what-nobody-has-measured-and-what-would-move-the-answer"
+class="level3">
+<h3>What nobody has measured, and what would move the answer</h3>
+<p>No current data settle the key quantities: where the growth factor of
+self-improvement heads, how long lags between projects will be once
+self-improvement starts, and how costly, fast and sure strikes on rival
+AI projects would be, including whether their odds vanish near parity.
+The narrowing gap between the top model and the tenth, and the
+three-month open-weight lag reported in The War Baseline, measure
+benchmarks before any self-improvement.</p>
+<p>Three kinds of evidence would move the answer:</p>
+<ul>
+<li><strong>Toward a single machine on capability:</strong> returns that
+rise without limit, or long lags against short doubling times.</li>
+<li><strong>Toward a single winner by preventive strike:</strong>
+capability leveling off near the threshold, together with cheap and
+reliable strikes at parity.</li>
+<li><strong>Toward several superintelligences:</strong> returns that
+stay bounded or grow slower than steady, short lags across several
+laboratories or spread-out copies, and strikes that are costly or fail
+against a near-equal.</li>
+</ul>
+</section>
+</section>
+<section id="part-14.-what-to-take-away" class="level2">
+<h2>Part 14. What to take away</h2>
+<p>Whether self-improvement produces one superintelligence or several
+turns on conditions that today’s evidence does not settle. In my model,
+with advantage measured as a ratio and identical growth laws, it turns
+on the leader’s edge at the moment the follower crosses the threshold.
+It also turns on whether stopping near followers and copies in the
+window costs less than sharing. Under steady compounding, the edge
+depends on whether doubling is fast compared with the nearest follower’s
+lag. More projects can bring a closer rival, and released weights can
+shorten the lag. I leave catch-up through imitation outside the model.
+With an absolute-gap measure and steady compounding at a positive rate,
+every positive lag eventually gives the leader a decisive capability
+edge. Under steady growth with a faster-growing leader, every positive
+lag is decisive at arrival once the threshold is reached late enough.
+Bostrom’s own analysis allows several machines when takeoff is slow
+compared with project lags.</p>
+<p>Room on capability is not arrival. Given the jump in the follower’s
+share at the threshold, the conditions that keep a follower close, a
+slow takeoff or leveling off near the threshold, can also sharpen the
+leader’s motive to strike. Whether striking pays also depends on the
+cost relative to the whole prize, the chance of success against a
+near-equal, and the number of followers and copy holders under the
+conditions of Part 9. A failed strike can still leave two machines, and
+a delay may leave a near rival. A slow takeoff allows several
+outcomes.</p>
+<p>Even if several superintelligences emerge and survive their windows,
+that alone does not make humans safe. Safety depends on whether the
+machines converge or compete, on what humans hold that machines value,
+and on whether rival machines leave any of them able to promise to stop.
+A comforting conclusion is not available.</p>
+</section>
+<section id="where-to-read-more" class="level2">
+<h2>Where to read more</h2>
+<ul>
+<li>The formal models, proofs and computed tables are in the appendix to
+the technical paper, <em><a
+href="/s/takeoff-and-emergence-technical.pdf"><em>Takeoff
+and Emergence</em></a></em>.</li>
+<li><em><a
+href="/research/the-war-baseline?from=takeoff-and-emergence&amp;at=xl-10"
+id="xl-10"><em>The War Baseline</em></a></em> (this series): the
+commitment problem behind preventive war, applied to AI, and the survey
+of frontier laboratories, national champions, the three-month
+open-weight lag and narrowing benchmark gaps.</li>
+<li><em><a
+href="/research/when-is-a-machine-an-actor?from=takeoff-and-emergence&amp;at=xl-11"
+id="xl-11"><em>When Is a Machine an Actor?</em></a></em> (this series):
+the test for when copies of a model count as one actor.</li>
+<li><em><a
+href="/research/disagreement-without-hidden-information?from=takeoff-and-emergence&amp;at=xl-12"
+id="xl-12"><em>Disagreement Without Hidden Information</em></a></em>
+(this series): private information as a separate cause of war, set aside
+here.</li>
+<li><em><a
+href="/research/running-through-the-rain?from=takeoff-and-emergence&amp;at=xl-13"
+id="xl-13"><em>Running Through the Rain: Speed, Secrecy and Risk in the
+AI Cyber Transition</em></a></em> (this series): the secret race and
+withheld capabilities, the open-weight distinction, and the premise that
+risk rises with speed.</li>
+<li><em><a
+href="/research/running-toward-the-clinic?from=takeoff-and-emergence&amp;at=xl-14"
+id="xl-14"><em>Running Toward the Clinic: Speed, Biological Risk and
+Health in the AI Transition</em></a></em> (this series): misuse risk set
+by capability or speed rather than the number of holders.</li>
+<li><em><a
+href="/research/many-machines?from=takeoff-and-emergence&amp;at=xl-15"
+id="xl-15"><em>Many Machines</em></a></em> (this series): what several
+machines would do once they exist, and the conditions under which two
+rivals protect more human-controlled resources than a united machine
+bloc would.</li>
+<li><em><a
+href="/research/satiation-is-not-enough?from=takeoff-and-emergence&amp;at=xl-16"
+id="xl-16"><em>Satiation Is Not Enough</em></a></em> (this series): when
+a machine whose goals are already met can credibly promise to stop
+expanding.</li>
+</ul>
+<p>Full references for the works cited as (Name Year) are in the
+technical paper.</p>
+<hr />
+<p><strong>The technical paper:</strong> Allan C. Stam, “Takeoff and
+Emergence,” posted at
+<a href="/s/takeoff-and-emergence-technical.pdf">https://www.tacklebx.com/s/takeoff-and-emergence-technical.pdf</a>.
+It holds the models, proofs and sources behind this guide, and its
+Declarations name the source checks still open.</p>
+<p><strong>Proof status:</strong> In the 30 October 2026 build, the
+three Lean 4 modules held no unfinished proofs, no audited theorem
+depended on added axioms, and a scripted check found all 78 names it
+checked. That check shows only that each theorem exists, and the paper
+states the conditions on its formal results and marks others as
+hand-proved, computed or conjectured.</p>
+<p><strong>AI assistance:</strong> AI models did much of the work, under
+my direction. I posed the questions, proposed the main arguments and
+models, and ruled on scope, structure and claims. Claude models planned
+the paper and checked its mathematics and facts. Gemini models drafted
+and repaired the text. Models of both families reviewed it in four
+rounds. A GPT-family model later added results, checked by a Claude
+model. The safeguards were rerunnable code, the Lean proofs and axiom
+audit, the name check, and a second model family confirming reported
+source problems. No review round followed the final revision. These are
+working practices, not guarantees of accuracy or independence.</p>
+</section>
+<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one, or the book at the chapter that draws on this paper.</p><ul><li><em>Superintelligent Desires</em> (the book): <a href="/research/superintelligent-desires#xl-9005">Chapter 5</a></li>
+<li><em>Introduction</em>: <a href="/research/series-introduction#xl-11">Part 5. With a power-seeking machine, the war baseline is bleak</a>; <a href="/research/series-introduction#xl-41">Where to read more</a></li>
+<li><em>When Is a Machine an Actor?</em>: <a href="/research/when-is-a-machine-an-actor#xl-21">Part 7. By convention, copies of one version count as one actor only when they cover the situations and their pooled choices contain no circle</a>; <a href="/research/when-is-a-machine-an-actor#xl-41">Where to read more</a></li>
+<li><em>Many Machines</em>: <a href="/research/many-machines#xl-4">Part 2. How the models are built, and what they take as given</a>; <a href="/research/many-machines#xl-11">Part 10. Hegemony, balancing and distance: one-step models read against history</a> (on <a href="#when-the-leader-strikes">When the leader strikes</a>); <a href="/research/many-machines#xl-20">Where to read more</a></li>
+<li><em>Measures That Depend on Ends</em>: <a href="/research/measures-that-depend-on-ends#xl-10">Part 2. Tools from the rest of the series</a>; <a href="/research/measures-that-depend-on-ends#xl-25">Part 13. What I do not show, and what would change the answer</a>; <a href="/research/measures-that-depend-on-ends#xl-32">Where to read more</a></li>
+<li><em>Limits, and an Answer</em>: <a href="/research/limits-and-an-answer#xl-15">Part 3. What the rest of the series finds, and where each paper says it stops</a> (on <a href="#what-the-model-assumes">What the model assumes</a>); <a href="/research/limits-and-an-answer#xl-46">Part 10. The series proposes many conditional measures and ranks none across the series</a>; <a href="/research/limits-and-an-answer#xl-69">Where to read more</a></li></ul></section>
+<!--polish-v1--><nav class="prevnext" aria-label="The series"><a rel="prev" href="/research/fighting-for-free"><span>← Paper 8</span>Fighting for Free</a><a rel="next" href="/research/many-machines"><span>Paper 10 →</span>Many Machines</a></nav><!--/polish-v1--></div></main></div><!--layout-->
+<div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
+<script>
+(function () {
+var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer", "reading-your-own-defeats": "Reading Your Own Defeats", "superintelligent-desires": "Superintelligent Desires"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
+if (!f || !a || !Object.prototype.hasOwnProperty.call(T, f) || !/^xl-[0-9]+$/.test(a)) return;
+var d = document.getElementById('xl-back'), l = d.querySelector('a');
+l.href = '/research/' + f + '#' + a; l.textContent = '\u2190 Back to ' + T[f]; d.hidden = false;
+})();
+</script>
+<div id="xl-inpage" class="xl-back" hidden><a href="#">&#8617; Back to where you were</a></div>
+<script>
+(function () {
+var bar = document.getElementById('xl-inpage'), link = bar.querySelector('a'), y = null;
+document.addEventListener('click', function (e) {
+var a = e.target.closest && e.target.closest('a[href^="#"]');
+if (!a || a === link || a.closest('nav.toc')) return;
+y = window.scrollY; bar.hidden = false;
+});
+link.addEventListener('click', function (e) { e.preventDefault(); if (y !== null) window.scrollTo(0, y); bar.hidden = true; y = null; });
+})();
+</script>
+<nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="/">← Tacklebx home</a><a href="/research">All research</a></nav>
+<!--polish-v1--><script>addEventListener('beforeprint',()=>document.querySelectorAll('details.fold:not([open])').forEach(d=>{d.open=true;d.dataset.p=1}));addEventListener('afterprint',()=>document.querySelectorAll('details[data-p]').forEach(d=>{d.open=false;delete d.dataset.p}));</script><!--/polish-v1-->
+</div>

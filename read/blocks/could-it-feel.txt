@@ -1,0 +1,2224 @@
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+.fe-block:has(#tbx-guide){grid-column:1/-1!important;grid-row:1/-1!important}
+.page-section:has(#tbx-guide) .content-wrapper{padding-left:0!important;padding-right:0!important;padding-bottom:0!important}
+.page-section:has(#tbx-guide){min-height:0!important}
+#tbx-guide{overflow-wrap:normal}
+#tbx-guide,#tbx-guide :where(*){box-sizing:content-box}
+#tbx-guide :where(summary){display:list-item}
+#tbx-guide :where(h1,h2,h3,h4,p,li,ul,ol,td,th,a,em,strong,span,summary,figcaption,blockquote,sup){font-family:inherit;font-size:inherit;line-height:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit}
+#tbx-guide :where(a){text-decoration:underline}
+#tbx-guide :where(strong,h1,h2,h3,h4){font-weight:700}
+#tbx-guide :where(em){font-style:italic}
+#tbx-guide :where(sup){font-size:smaller;line-height:inherit}
+#tbx-guide header.hero > .wrap{display: flex; flex-direction: column;}
+#tbx-guide header.hero > .wrap > *{order: 1;}
+#tbx-guide header.hero .site-back{order: 0; padding-top: 0; margin-bottom: 20px;}
+#tbx-guide main.prose > .wrap{padding-block: 24px 64px;}
+#tbx-guide .brief{background: var(--fold); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; padding: 16px 18.4px 3.2px; margin: 0 0 40px;}
+#tbx-guide .brief .label{font: 500 12px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 9.6px;}
+#tbx-guide a.footnote-ref{padding: .2em .3em; margin: -.2em -.15em;}
+#tbx-guide :is(section, aside).footnotes li:target{background: var(--fold); outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px;}
+#tbx-guide aside.footnotes{margin: 24px 0 36px; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 14.4px; color: var(--muted);}
+#tbx-guide aside.footnotes::before{content: "Notes"; display: block; font: 500 11.2px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px;}
+#tbx-guide aside.footnotes hr,#tbx-guide hr:has(+ aside.footnotes){display: none;}
+#tbx-guide aside.footnotes ol{padding-left: 25.6px; margin: 0;}
+#tbx-guide aside.footnotes li{margin-bottom: .4em;}
+#tbx-guide figure figcaption strong:first-child{color: var(--ink); font-weight: 600;}
+#tbx-guide a.to-contents{position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: 16px; z-index: 6; font: 500 12px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; color: var(--accent); background: var(--bg); border: 1px solid var(--rule); border-radius: 999px; padding: 11.2px 14.4px;}
+#tbx-guide a.to-contents:focus-visible{outline: 2px solid var(--accent); outline-offset: 2px;}
+#tbx-guide:has(.xl-back:not([hidden])) a.to-contents{bottom: 57.6px;}
+#tbx-guide .side-toc{display: none;}
+@media (min-width: 1216px){#tbx-guide .layout{display: grid; grid-template-columns: minmax(240px, 1fr) minmax(0, 672px) minmax(16px, 1fr); column-gap: 48px;}
+#tbx-guide .layout > main{grid-column: 2; min-width: 0;}
+#tbx-guide .layout > main > .wrap,#tbx-guide .layout > main.wrap{max-width: none; padding-inline: 0;}
+#tbx-guide .side-toc{display: block; grid-column: 1; justify-self: end; width: 256px; position: sticky; top: 24px; align-self: start; max-height: calc(100vh - 48px); overflow: auto; padding-top: 32px; font: 500 14.4px/1.35 var(--display);}
+#tbx-guide .side-toc p{font: 500 11.52px/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 12.8px;}
+#tbx-guide .side-toc ol{list-style: none; margin: 0; padding: 0; display: grid; gap: 7.2px;}
+#tbx-guide .side-toc a{color: var(--muted); text-decoration: none;}
+#tbx-guide .side-toc a:hover,#tbx-guide .side-toc a:focus-visible{color: var(--accent); text-decoration: underline;}
+#tbx-guide .side-toc li.part{margin-top: 12.8px; font: 500 11.52px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase;}
+#tbx-guide a.to-contents,#tbx-guide#tbx-guide header.hero nav.toc{display: none;}}
+#tbx-guide nav.prevnext{display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 48px 0 0; border-top: 1px solid var(--rule); padding-top: 20px; font: 600 16px/1.3 var(--display);}
+#tbx-guide nav.prevnext a{color: var(--ink); text-decoration: none;}
+#tbx-guide nav.prevnext a:hover,#tbx-guide nav.prevnext a:focus-visible{color: var(--accent);}
+#tbx-guide nav.prevnext a[rel="next"]{text-align: right; grid-column: 2;}
+#tbx-guide nav.prevnext span{display: block; font: 500 11.52px/1.6 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted);}
+@media print{@page{margin: 18mm 20mm;}
+#tbx-guide{font-size: 10.5pt; line-height: 1.45; color: #000;}
+#tbx-guide header.hero{background: none;}
+#tbx-guide h2,#tbx-guide h3{break-after: avoid;}
+#tbx-guide p{orphans: 3; widows: 3;}
+#tbx-guide .side-toc,#tbx-guide a.to-contents,#tbx-guide nav.prevnext{display: none;}
+#tbx-guide main a{color: inherit;}
+#tbx-guide figure :is(img, svg){filter: none;}}
+#tbx-guide#tbx-guide header.hero{background-image: none; border-bottom: 1px solid var(--rule);}
+#tbx-guide .site-back{display: flex; flex-wrap: wrap; gap: 6.4px 20px; padding-top: 17.6px; font: 600 15.2px/1.4 var(--display);}
+#tbx-guide .site-back a{color: var(--accent); text-decoration: none;}
+#tbx-guide .site-back a:hover,#tbx-guide .site-back a:focus-visible{text-decoration: underline;}
+#tbx-guide .site-back.bottom{border-top: 1px solid var(--rule); padding-top: 20px; padding-bottom: 48px;}
+#tbx-guide p,#tbx-guide li,#tbx-guide td,#tbx-guide a{overflow-wrap: anywhere;}
+#tbx-guide figure{margin: 24px 0;}
+#tbx-guide{--bg: #f2f5f7; --ink: #15202a; --muted: #586672; --rule: #d3dbe1; --accent: #1d5a78; --fold: #e6edf1; --rain: rgba(29, 90, 120, 0.10); --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif; --body: "Source Serif 4", "Iowan Old Style", Georgia, serif; --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;}
+#tbx-guide{background: var(--bg); color: var(--ink); font: 400 18px/1.65 var(--body);}
+#tbx-guide .wrap{max-width: 672px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));}
+#tbx-guide header.hero{border-bottom: 1px solid var(--rule); background-image: repeating-linear-gradient(100deg, transparent 0 22px, var(--rain) 22px 23px);}
+#tbx-guide header.hero .wrap{padding-block: clamp(48px, 9vw, 96px) 40px; display: grid; gap: 16px;}
+#tbx-guide h1{font: 700 clamp(38.4px, 7vw, 64px)/1.02 var(--display); letter-spacing: -0.02em; margin: 0; text-wrap: balance;}
+#tbx-guide .subtitle{font: 500 clamp(18.4px, 2.6vw, 23.2px)/1.3 var(--display); color: var(--muted); margin: 0; text-wrap: balance;}
+#tbx-guide .byline{font: 500 12.8px/1.4 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin: 8px 0 0;}
+#tbx-guide nav.toc{margin-block: 32px 0;}
+#tbx-guide nav.toc summary{font: 500 12.8px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); cursor: pointer;}
+#tbx-guide nav.toc ol{margin: 12px 0 0; padding-left: 19.2px; display: grid; gap: 4px; font: 500 16px/1.4 var(--display);}
+#tbx-guide nav.toc a{color: var(--ink); text-decoration: none;}
+#tbx-guide nav.toc a:hover,#tbx-guide nav.toc a:focus-visible{color: var(--accent); text-decoration: underline;}
+#tbx-guide main.wrap{padding-block: 16px 64px;}
+#tbx-guide main p{margin: 0 0 1.1em;}
+#tbx-guide main em{font-style: italic;}
+#tbx-guide main a{color: var(--accent);}
+#tbx-guide main hr{border: 0; border-top: 1px solid var(--rule); margin: 40px 0;}
+#tbx-guide h2{font: 700 clamp(25.6px, 4vw, 33.6px)/1.15 var(--display); letter-spacing: -0.01em; margin: 56px 0 20px; text-wrap: balance; scroll-margin-top: 16px;}
+#tbx-guide h2 .eyebrow{display: block; font: 500 12px/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 9.6px;}
+#tbx-guide h3{font: 700 19.2px/1.3 var(--display); margin: 36px 0 12px; text-wrap: balance;}
+#tbx-guide main ul,#tbx-guide main ol{padding-left: 20.8px; margin: 0 0 1.1em;}
+#tbx-guide main li{margin-bottom: 0.4em;}
+#tbx-guide main strong{font-weight: 600;}
+#tbx-guide main table{border-collapse: collapse; font-size: 15.2px;}
+#tbx-guide .tablewrap{overflow-x: auto; margin: 0 0 1.25em;}
+#tbx-guide main th,#tbx-guide main td{border-bottom: 1px solid var(--rule); padding: 6.4px 9.6px; text-align: left; vertical-align: top;}
+#tbx-guide details.fold{background: var(--fold); border-radius: 6px; margin: 20px 0 24px;}
+#tbx-guide details.fold summary{list-style: none; cursor: pointer; padding: 13.6px 16px 13.6px 41.6px; position: relative; font: 600 16.32px/1.35 var(--display);}
+#tbx-guide details.fold summary::-webkit-details-marker{display: none;}
+#tbx-guide details.fold summary::before{content: "+"; position: absolute; left: 16px; top: 11.52px; font: 500 18.4px/1 var(--mono); color: var(--accent);}
+#tbx-guide details.fold[open] summary::before{content: "\2212";}
+#tbx-guide details.fold summary:focus-visible{outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px;}
+#tbx-guide .fold-body{padding: 0 17.6px 9.6px 41.6px; font-size: 16.32px;}
+#tbx-guide sup a.footnote-ref,#tbx-guide a.footnote-ref{font: 500 11.2px var(--mono); text-decoration: none; color: var(--accent); padding: 0 0.1em;}
+#tbx-guide section.footnotes{margin-top: 64px; border-top: 1px solid var(--rule); padding-top: 24px; font-size: 14.4px; color: var(--muted);}
+#tbx-guide section.footnotes::before{content: "Sources and notes"; display: block; font: 500 12px var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 16px;}
+#tbx-guide section.footnotes hr{display: none;}
+#tbx-guide section.footnotes ol{padding-left: 25.6px;}
+#tbx-guide section.footnotes li{margin-bottom: 0.5em;}
+#tbx-guide a.footnote-back{text-decoration: none;}
+#tbx-guide figure img{display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--rule); border-radius: 6px; padding: 10px; box-sizing: border-box;}
+#tbx-guide figure figcaption{font: 400 14.72px/1.5 var(--body); color: var(--muted); margin-top: 9.6px;}
+#tbx-guide main.prose blockquote{border-left: 3px solid var(--accent); background: var(--fold); margin: 24px 0; padding: 14.4px 17.6px;}
+#tbx-guide main.prose table{border-collapse: collapse; font-size: 14.72px; display: block; overflow-x: auto; margin: 19.2px 0;}
+#tbx-guide main.prose th,#tbx-guide main.prose td{border-bottom: 1px solid var(--rule); padding: 5.6px 9.6px; text-align: left; vertical-align: top;}
+#tbx-guide .getit{font: 500 15.2px/1.5 var(--display); margin: 6.4px 0 0;}
+#tbx-guide .getit a{color: var(--accent);}
+@media print{#tbx-guide figure,#tbx-guide tr{break-inside: avoid;}
+#tbx-guide nav.site-back,#tbx-guide nav.toc,#tbx-guide .getit{display: none;}
+#tbx-guide{background: #fff;}
+#tbx-guide details.fold{break-inside: avoid;}}
+#tbx-guide .xl-back{position: sticky; bottom: 0; z-index: 5; text-align: center; padding: 8.8px 16px; background: var(--fold); border-top: 1px solid var(--rule); font: 500 15.2px/1.4 var(--display);}
+#tbx-guide .xl-back a{color: var(--accent);}
+#tbx-guide .xl-backlinks li{margin: 5.6px 0;}
+#tbx-guide :target{scroll-margin-top: 16px;}
+#tbx-guide a[id^="xl-"]:target{background: var(--fold); outline: 2px solid var(--accent); border-radius: 3px;}
+@media print{#tbx-guide .xl-back{display: none !important;}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Could It Feel?", "name": "Could It Feel?", "description": "Could selection among AI systems do what it may have done for animals, and spread the kinds of internal organisation that theories of consciousness count as conscious? And could watching machines tell us which theory is right?", "url": "https://www.tacklebx.com/research/could-it-feel", "inLanguage": "en", "isAccessibleForFree": true, "author": {"@type": "Person", "name": "Allan C. Stam", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Virginia"}, "sameAs": ["https://scholar.google.com/citations?user=5KU1cqIAAAAJ", "https://en.wikipedia.org/wiki/Allan_C._Stam", "https://www.wikidata.org/wiki/Q57431638"]}, "publisher": {"@type": "Organization", "name": "Tacklebx", "url": "https://www.tacklebx.com/"}, "dateModified": "2026-12-15", "version": "5", "datePublished": "2026-11-27", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Superintelligence and Conflict with Humanity", "url": "https://www.tacklebx.com/research"}, "position": 5, "encoding": [{"@type": "MediaObject", "encodingFormat": "application/pdf", "name": "Technical paper", "contentUrl": "https://www.tacklebx.com/s/could-it-feel-technical.pdf"}, {"@type": "MediaObject", "encodingFormat": "application/pdf", "name": "Plain-language guide", "contentUrl": "https://www.tacklebx.com/s/could-it-feel.pdf"}], "image": "https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/6d5a6175-ce94-4e74-9446-f73e98a1d9c4/could-it-feel-01-2da99669.png"}</script>
+<div id="tbx-guide">
+<!--seo-->
+<!--/seo--><!--polish-v1-->
+<!--/polish-v1-->
+<!--polish-v1--><a class="to-contents" href="#contents">Contents</a><!--/polish-v1--><header class="hero"><div class="wrap">
+<h1>Could It Feel?</h1>
+<p class="subtitle">A plain-language guide to the working paper of the same name (illustrated edition)</p>
+<p class="byline">Allan C. Stam · University of Virginia · Version 5, 15 December 2026</p>
+<p class="getit">Paper 5 of the series Superintelligence and Conflict with Humanity. <a href="/s/could-it-feel.pdf">This guide as a PDF</a> · <a href="/s/could-it-feel-technical.pdf">The technical paper</a> · <a href="/research/versions">Versions</a></p>
+<nav class="toc" id="contents" aria-label="Contents"><details><summary>Contents</summary><ol>
+<li><a href="#part-1.-could-selection-on-machines-do-what-it-may-have-done-for-animals">Part 1. Could selection on machines do what it may have done for animals?</a></li>
+<li><a href="#part-2.-this-guide-follows-felt-experience-which-no-machine-measurement-sees-directly">Part 2. This guide follows felt experience, which no machine measurement sees directly</a></li>
+<li><a href="#part-3.-which-theory-is-right-is-treated-as-unknown-checked-against-human-report">Part 3. Which theory is right is treated as unknown, checked against human report</a></li>
+<li><a href="#part-4.-in-the-roster-ten-of-seventeen-theories-rule-out-conventional-computers">Part 4. In the roster, ten of seventeen theories rule out conventional computers</a></li>
+<li><a href="#part-5.-on-an-illustrative-scoring-ai-lineages-are-selected-but-developers-and-markets-hold-much-of-the-say">Part 5. On an illustrative scoring, AI lineages are selected, but developers and markets hold much of the say</a></li>
+<li><a href="#part-6.-at-equal-persistence-and-fixed-weights-a-feature-spreads-only-when-its-gains-plus-any-bonus-beat-its-cost-and-below-a-threshold-consciousness-adds-nothing">Part 6. At equal persistence and fixed weights, a feature spreads only when its gains plus any bonus beat its cost, and below a threshold consciousness adds nothing</a></li>
+<li><a href="#part-7.-with-fixed-weights-and-no-task-payoff-for-valence-costly-valence-spreads-only-if-feeling-pays-enough-directly-or-the-lineage-has-something-to-lose">Part 7. With fixed weights and no task payoff for valence, costly valence spreads only if feeling pays enough directly or the lineage has something to lose</a></li>
+<li><a href="#part-8.-in-the-model-social-pressure-can-hold-a-population-mixed-or-split-it-by-history">Part 8. In the model, social pressure can hold a population mixed or split it by history</a></li>
+<li><a href="#part-9.-what-measurements-of-machines-can-and-cannot-tell-us">Part 9. What measurements of machines can and cannot tell us</a></li>
+<li><a href="#part-10.-how-the-model-sits-beside-assessing-ai-consciousness">Part 10. How the model sits beside Assessing AI Consciousness</a></li>
+<li><a href="#part-11.-welfare-counts-only-where-a-theory-says-the-system-feels-and-how-many-subjects-there-are-is-left-open">Part 11. Welfare counts only where a theory says the system feels, and how many subjects there are is left open</a></li>
+<li><a href="#part-12.-under-the-models-conditions-seven-points-follow-for-evaluating-machines">Part 12. Under the model’s conditions, seven points follow for evaluating machines</a></li>
+<li><a href="#part-13.-controlled-experiments-could-prove-the-premises-wrong">Part 13. Controlled experiments could prove the premises wrong</a></li>
+<li><a href="#part-14.-what-the-model-does-not-show">Part 14. What the model does not show</a></li>
+<li><a href="#part-15.-what-to-take-away">Part 15. What to take away</a></li>
+<li><a href="#where-to-read-more">Where to read more</a></li>
+</ol></details></nav>
+<nav class="site-back" aria-label="Tacklebx"><a href="/">← Tacklebx home</a><a href="/research">All research</a></nav>
+</div></header>
+<div class="layout"><aside class="side-toc" aria-label="Contents, side column"><p>Contents</p><ol>
+<li><a href="#part-1.-could-selection-on-machines-do-what-it-may-have-done-for-animals">Part 1. Could selection on machines do what it may have done for animals?</a></li>
+<li><a href="#part-2.-this-guide-follows-felt-experience-which-no-machine-measurement-sees-directly">Part 2. This guide follows felt experience, which no machine measurement sees directly</a></li>
+<li><a href="#part-3.-which-theory-is-right-is-treated-as-unknown-checked-against-human-report">Part 3. Which theory is right is treated as unknown, checked against human report</a></li>
+<li><a href="#part-4.-in-the-roster-ten-of-seventeen-theories-rule-out-conventional-computers">Part 4. In the roster, ten of seventeen theories rule out conventional computers</a></li>
+<li><a href="#part-5.-on-an-illustrative-scoring-ai-lineages-are-selected-but-developers-and-markets-hold-much-of-the-say">Part 5. On an illustrative scoring, AI lineages are selected, but developers and markets hold much of the say</a></li>
+<li><a href="#part-6.-at-equal-persistence-and-fixed-weights-a-feature-spreads-only-when-its-gains-plus-any-bonus-beat-its-cost-and-below-a-threshold-consciousness-adds-nothing">Part 6. At equal persistence and fixed weights, a feature spreads only when its gains plus any bonus beat its cost, and below a threshold consciousness adds nothing</a></li>
+<li><a href="#part-7.-with-fixed-weights-and-no-task-payoff-for-valence-costly-valence-spreads-only-if-feeling-pays-enough-directly-or-the-lineage-has-something-to-lose">Part 7. With fixed weights and no task payoff for valence, costly valence spreads only if feeling pays enough directly or the lineage has something to lose</a></li>
+<li><a href="#part-8.-in-the-model-social-pressure-can-hold-a-population-mixed-or-split-it-by-history">Part 8. In the model, social pressure can hold a population mixed or split it by history</a></li>
+<li><a href="#part-9.-what-measurements-of-machines-can-and-cannot-tell-us">Part 9. What measurements of machines can and cannot tell us</a></li>
+<li><a href="#part-10.-how-the-model-sits-beside-assessing-ai-consciousness">Part 10. How the model sits beside Assessing AI Consciousness</a></li>
+<li><a href="#part-11.-welfare-counts-only-where-a-theory-says-the-system-feels-and-how-many-subjects-there-are-is-left-open">Part 11. Welfare counts only where a theory says the system feels, and how many subjects there are is left open</a></li>
+<li><a href="#part-12.-under-the-models-conditions-seven-points-follow-for-evaluating-machines">Part 12. Under the model’s conditions, seven points follow for evaluating machines</a></li>
+<li><a href="#part-13.-controlled-experiments-could-prove-the-premises-wrong">Part 13. Controlled experiments could prove the premises wrong</a></li>
+<li><a href="#part-14.-what-the-model-does-not-show">Part 14. What the model does not show</a></li>
+<li><a href="#part-15.-what-to-take-away">Part 15. What to take away</a></li>
+<li><a href="#where-to-read-more">Where to read more</a></li>
+</ol></aside><main class="prose"><div class="wrap">
+<section class="brief" aria-label="In brief"><p class="label">In brief</p><p>Could selection among AI systems do what it
+may have done for animals, and spread the kinds of internal organisation
+that theories of consciousness count as conscious? And could watching
+machines tell us which theory is right? For a contest between two types
+of system, with the pressures on them held fixed, my model says exactly
+when selection spreads a feature. It does not say whether any machine
+feels, and the main kinds of machine evidence it examines leave that
+question open.</p>
+<p>The model has two parts. The first is selection. I treat a deployed
+AI model and its successors as a lineage, which grows or shrinks in the
+population across releases. A lineage’s fitness adds up the weighted
+benefits its design brings on tasks and subtracts its cost. It may also
+add a direct bonus for being conscious, in proportion to a theory’s
+verdict. Developers and markets decide part of which lineages are
+copied. The lineage’s chance of surviving each generation, for instance
+of not being shut down, then multiplies the result. The second part is a
+list of seventeen theories of consciousness. Each theory looks at a
+system’s organisation and hardware and gives a verdict from zero to one.
+A theory can also have a threshold, below which its verdict is zero.</p>
+<p>The basic result compares two types of lineage on the same hardware
+that differ in one feature, such as a workspace that shares information
+across the system. I prove that the feature wins exactly when its
+weighted benefits, minus its extra cost, plus any change in the
+consciousness bonus, come out positive. This needs both types to survive
+equally well, the weight on each selective pressure to stay fixed,
+selection to act at all, and a lineage’s own merits to count for
+something beside developers’ and markets’ choices. With no mutation, the
+winner takes over from any mixed start. With a little mutation in both
+directions, at equal rates below one half, the population settles at one
+mix and the winner is the majority. When both types sit below a theory’s
+threshold, consciousness adds nothing to the contest, however large the
+bonus.</p>
+<p>Valence, an internal signal of good and bad, shows how survival
+changes the answer. Suppose valence earns nothing on tasks and costs
+something extra. If both types survive equally well, valence is selected
+away whenever the consciousness bonus it brings is smaller than its
+cost. But if the signal helps a lineage avoid shutdown or running out of
+resources, and that survival advantage outweighs its cost, valence wins
+whatever the bonus, including none. (This is proved when features are
+simply present or absent, and argued when they come in degrees.) That is
+what having something to lose means in the model. A shutdown risk that
+falls equally on every type does not count, because it leaves the
+contest unchanged.</p>
+<p>On evidence, the findings are mostly negative. If consciousness has
+no direct effect on fitness, the path selection takes does not depend on
+which theory is true. So, by the model’s own commitments, watching
+machines evolve leaves our weights on the theories where they started,
+under further conditions I spell out. Only a direct effect lets
+selection move those weights. Even then, one result guarantees that a
+single selection step tells two theories apart only under strict
+conditions. Costs, task payoffs, pressure weights and survival rates
+must all be measured. The two theories must also predict different next
+generations. No current machine setting is shown to meet these
+conditions. With costs unmeasured, watching can still shift the weights,
+and in one constructed example a single step settles the question. If
+training on human text makes every system give the same human-like
+report of inner life, that report carries no evidence. And even when
+inspecting a system shows how far it meets each theory’s conditions,
+inspection cannot measure where a theory’s threshold lies.</p>
+<p>Ten of the seventeen theories rule out conventional computers because
+of what their hardware is made of; leaving out four provisional
+theories, it is six of thirteen. That count is a property of how I built
+the list, not a measurement of machines.</p>
+<p>The main selection results compare two types at fixed weights. They
+leave open what happens in deployment when mutation continues and the
+weights shift. No named system is assessed, and whether any machine
+feels stays open.</p>
+</section>
+<section
+id="part-1.-could-selection-on-machines-do-what-it-may-have-done-for-animals"
+class="level2">
+<h2>Part 1. Could selection on machines do what it may have done for
+animals?</h2>
+<p>Natural selection may have shaped the nervous systems of mammals and
+birds. The proposed pressures were the need to learn across gaps in
+time, to regulate a vulnerable body, to pool scarce perceptual capacity,
+to predict a changing world and to navigate social life. I ask what
+would follow if a similar kind of selection acted on AI systems.</p>
+<p>The units are lineages. A lineage is a deployed AI model and its
+successors, copied across many machines and replaced release by release.
+In the model, a population of such lineages runs on one fixed class of
+hardware. The question is what share of that population comes to be
+organised the way each theory of consciousness requires, in comparisons
+between two types. A second question is what measurements of machines
+can say about that share.</p>
+<details class="fold"><summary><span class="q">Why count lineages rather than the individual running
+copies?</span></summary><div class="fold-body"><p>Because in the model lineages are what selection acts
+on. Released models are copied through deployment and compete across
+successive generations. Taking the lineage as the unit is my modelling
+choice, not a discovery. It also does not decide who, if anyone, might
+feel. Treating a lineage as one unit for selection leaves open whether
+it would be one subject or many, and Part 11 keeps that question
+open.</p>
+</div></details>
+<p>Selection is studied on its own here. The model leaves open how to
+treat a lineage that is first trained by imitating human text and then
+selected across generations in a market. Part 14 returns to this.</p>
+<p>The question breaks into five:</p>
+<ol type="1">
+<li>When does selection spread the organisation a theory requires? (Part
+6)</li>
+<li>When does selection favour an internal signal of good and bad, and
+when does a lineage have something to lose? (Parts 5 and 7)</li>
+<li>What can measurements of machines say about which theory is right,
+or where its threshold sits? (Part 9)</li>
+<li>What does it cost to focus on felt experience rather than on how
+information is shared inside a system? (Part 2)</li>
+<li>What follows for tests that watch behaviour, inspect mechanisms or
+steer internal states? (Part 12)</li>
+</ol>
+<p>The model keeps two things apart: theorems about how selection
+changes how common each organisation is, and each theory’s verdict on a
+given organisation and hardware. In the technical paper, the main text
+states results informally, and its appendices give the exact definitions
+and proofs. Many results were checked by a proof-checking program called
+Lean. Such a program confirms that each conclusion follows from the
+stated assumptions, not that the assumptions hold in the world. The
+model places no named AI system anywhere on its scales. Figure 1 shows
+how one theory turns two organisations’ population shares into a
+conscious share.</p>
+<figure id="fig-1"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/6d5a6175-ce94-4e74-9446-f73e98a1d9c4/could-it-feel-01-2da99669.png" width="1440" height="840" alt="Figure 1. How one theory turns population shares into a conscious share. Two different organisations run on the same hardware. For each, its share of the population is multiplied by the theory's verdict on it, and the two products are added. Look at the multiplications: a type counts only as far as "><figcaption><strong>Figure 1.</strong> How one theory turns population shares
+into a conscious share. Two different organisations run on the same
+hardware. For each, its share of the population is multiplied by the
+theory’s verdict on it, and the two products are added. Look at the
+multiplications: a type counts only as far as the theory credits it. A
+verdict is graded from zero to one, and each theory judges the kind of
+consciousness it targets. Two types are drawn, as in the paper’s
+comparisons; with more types, the sum runs over all.</figcaption></figure>
+<p>Three building blocks come from <a
+href="/research/when-is-a-machine-an-actor?from=could-it-feel&amp;at=xl-1"
+id="xl-1"><em>When Is a Machine an Actor?</em></a>, my paper on when an
+AI system counts as a single strategic actor:</p>
+<ul>
+<li>All copies of a deployed lineage are treated as one actor. The check
+is whether the copies’ pooled choices are consistent across the
+situations they cover.</li>
+<li>Selection fixes what a system is after only in the situations where
+it was tested. It makes the system’s choices consistent only at the
+optimum.</li>
+<li>The strategic actor in <a
+href="/research/the-war-baseline?from=could-it-feel&amp;at=xl-2#part-2.-the-theorys-actor-fits-a-machine-only-by-assumption"
+id="xl-2"><em>The War Baseline</em></a>, my paper on strategic conflict,
+does not need to be conscious. This holds by construction, not as an
+empirical finding. What a system is after is defined on its behaviour.
+Every theory of consciousness in the roster is defined on its internal
+structure and its hardware.</li>
+</ul>
+<p>To keep things concrete, Parts 5 to 7 follow one running example. Two
+organisations share all their background architecture and differ only in
+whether they carry a signal of good and bad. The setting is idealised:
+how much each selective pressure counts stays fixed, and mutation goes
+on at a rate below one half. In the illustrative profile of real
+deployment described in Part 5, those weights instead shift with the
+state of the population.</p>
+</section>
+<section
+id="part-2.-this-guide-follows-felt-experience-which-no-machine-measurement-sees-directly"
+class="level2">
+<h2>Part 2. This guide follows felt experience, which no machine
+measurement sees directly</h2>
+<p>Two ideas of consciousness are often run together. <strong>Phenomenal
+consciousness</strong> asks whether there is something it is like to be
+the system: whether it has felt experience. <strong>Sentience</strong>
+is the valenced kind of feeling, which is good or bad for the one who
+has it. <strong>Access consciousness</strong> is different. It means
+information made widely available inside a system for reasoning, control
+and report. A fourth idea is a system’s model of its own mental states,
+which I call its self-model.</p>
+<p>The roster of seventeen theories covers both main ideas. Global
+workspace theory and the two attention schema theories answer for
+access, and the attention schema theories also answer for the
+self-model. Some proponents read global workspace theory as a theory of
+felt experience too. Higher-order thought theory, recurrent processing
+theory, illusionism and every theory that also puts conditions on the
+material the system runs on—the hybrid and substrate families introduced
+in Part 3—answer for felt experience. Solms’s predictive-processing
+account and the body-centred hybrid theories answer for sentience. Part
+4 describes each theory.</p>
+<p>I focus on felt experience and sentience. The welfare questions of
+Part 11 turn on whether a system feels. So do the moral-status questions
+examined in <a
+href="/research/measures-that-depend-on-ends?from=could-it-feel&amp;at=xl-3#treat-moral-status-as-an-open-question-and-keep-basic-protections-independent-of-obedience"
+id="xl-3"><em>Measures That Depend on Ends</em></a>, my paper on
+governance measures that depend on reading what a system wants. Access
+alone adds little to the problem of what is hidden, provided one
+condition holds. We need a finite list of candidate organisations whose
+relevant profiles can be told apart by measurements, and those
+measurements must reflect a system’s own organisation rather than
+imitated text. On that list, the measurements fix how far each system
+meets each access theory’s conditions (its “degree”, explained in Part
+4) before any threshold applies.</p>
+<p>The cost of this focus is that felt experience is never directly
+observed in a machine. It enters the model only through what humans
+report about themselves (Part 3). So every claim about felt experience
+depends on which theory is true and on how much weight we start by
+giving each theory. In the technical paper these weights are called the
+prior; here I call them the starting weights. Measurements of machines
+read only how a system is organised and how it behaves.</p>
+<p>In the model, this has three consequences:</p>
+<ul>
+<li>On a finite list of candidate organisations whose relevant profiles
+are told apart by measurements reflecting a system’s own organisation
+rather than imitated text, those measurements fix how far each system
+meets each theory’s conditions before thresholds apply.</li>
+<li>For a single system observed at one moment, measurements never read
+a theory’s threshold. They also leave the starting weights unchanged,
+but only under an independence assumption that I take as a hypothesis
+and do not prove. So when theories that carry some weight disagree about
+a system, the weighted average verdict stays strictly between the lowest
+and highest of their verdicts. In that average, each theory is evaluated
+for what it targets—access, the self-model, felt experience or
+sentience.</li>
+<li>Watching selection over time does no better when consciousness
+itself adds nothing to fitness, because the population’s path is then
+the same whichever theory is true. Observations then leave the starting
+weights unchanged. They can move them only when consciousness has a
+direct effect on fitness. This rests on the model’s commitments and on
+conditions set out in Part 9: our starting beliefs about the model’s
+settings and starting state cover a finite set of possibilities and do
+not depend on which theory is true, and the observations have a nonzero
+chance. A theory’s threshold stays where its starting weights put it,
+except under conditions argued in Part 9.</li>
+</ul>
+<p>So under those conditions, when consciousness adds nothing directly
+to fitness and theories that disagree about a system each carry some
+weight, the overall verdict on that system (each theory evaluated for
+what it targets) remains an average over theories. It is not an
+empirical finding.</p>
+</section>
+<section
+id="part-3.-which-theory-is-right-is-treated-as-unknown-checked-against-human-report"
+class="level2">
+<h2>Part 3. Which theory is right is treated as unknown, checked against
+human report</h2>
+<p>Human report is the only independent check on consciousness (Bayne et
+al. 2024; Birch, Ginsburg &amp; Jablonka 2020; Key 2016). As Bayne et
+al. (2024) put it, “we have no independent way of assessing whether the
+members of the target population are conscious – and if we did, we would
+not need C-tests.” Birch, Ginsburg and Jablonka (2020) validate their
+markers in humans “because it is only in humans that we can
+independently verify, through verbal report.”</p>
+<p>In the model, human report anchors the evidence. It does not define
+consciousness. I assume that, for every theory except illusionism, its
+condition holds in people who can report their experience. Illusionism
+needs no such bridge, since on that view there is no felt experience
+beyond its functional seeming (Frankish 2016). If saying you are aware
+defined consciousness, the analysis would be committed in advance to
+higher-order theories. It also could not use animal evidence as a
+check.</p>
+<p>A system trained by imitating human text is a special case. For such
+a system, a fluent report of inner life is the cheapest output to
+produce. That is why the model puts imitation-trained behaviour on
+separate branches (Part 9).</p>
+<p>How far the anchor reaches beyond humans is contested. Bayne et
+al. (2024) start from agreed human cases and move to harder ones, such
+as infants, fetuses and disorders of consciousness. From there they work
+outward to animals and artificial systems. They note the worry that this
+is “unacceptably anthropocentric.” Part of their reply is that
+complexity measures agreeing across sleep, anaesthesia and coma offer
+“some optimism.” They also say one could argue that there is as yet no
+evidence that consciousness can be realised in different physical ways.
+Andrews and Delmore, reporting Andrews (2024), instead start from “the
+supposition that animals are conscious.” They study the dimensions of
+consciousness within that framework.</p>
+<p>Others support strong credence—degree of belief, or probability
+weight—in mammal and bird consciousness, including the New York
+Declaration (2024) and the Cambridge Declaration (2012). Chandaria et
+al. (2026) wrote a book whose authors are affiliated with an AI
+developer and are a party to the debate. They ask that indicators be
+validated on “mammals, birds, cephalopods,” because “[i]f the indicators
+cannot discriminate where we have reasonable confidence, they cannot be
+trusted where we do not” (Chandaria et al. 2026). Their one worked
+example of updating a belief about which level matters concerns a human
+case.</p>
+<p>I take human report as the formal anchor, and hold mammal and bird
+consciousness as a strong check on the starting weights, not a hard
+rule, because a hard rule would rule out higher-order theories by fiat.
+Within humans, theories can be told apart only where the brain’s
+functional organisation varies across experimental conditions.</p>
+<p>No theory of consciousness commands consensus. The only adversarial
+test so far challenged key tenets of both leading theories (Cogitate
+Consortium 2025). Adopting a single role theory would leave the model
+open to that theory’s critics. Nor do I restrict the space to Block’s
+two-way split between functional role and biological substrate. That
+split is one party’s framing, and it is a special case of a richer
+space.</p>
+<p>Instead, the model treats the true theory as unknown and spreads its
+starting weights across three families:</p>
+<ul>
+<li><strong>Role theories:</strong> the right functional organisation is
+enough, on any hardware.</li>
+<li><strong>Hybrid theories:</strong> they need both an organisation,
+usually tied to keeping a body going, and a non-digital or living
+substrate.</li>
+<li><strong>Substrate theories:</strong> physical properties of the
+hardware do the work. Each is paired with a minimal role condition, so
+the right hardware is necessary but not enough. In the technical paper
+these are called realizer theories.</li>
+</ul>
+<p>Theories in a family share its weight equally. The starting weights
+also range over each theory’s threshold (Part 4). Every theorem is
+proved for one fixed theory, or for all theories at once, before any
+averaging over theories.</p>
+</section>
+<section
+id="part-4.-in-the-roster-ten-of-seventeen-theories-rule-out-conventional-computers"
+class="level2">
+<h2>Part 4. In the roster, ten of seventeen theories rule out
+conventional computers</h2>
+<section id="what-the-hardware-is-made-of" class="level3">
+<h3>What the hardware is made of</h3>
+<p>The model describes a system by two things: its hardware and its
+organisation. Hardware comes in five classes: chemical tissue,
+electrical tissue, digital hardware, neuromorphic chips and analog
+hardware. Whole-brain emulation counts as a way of designing a system,
+not as a separate class.</p>
+<p>Each class has a copy fidelity, meaning how exactly what runs on it
+can be copied. Fidelity is full on digital hardware, where weights can
+run on “a different physical copy of the hardware” (Hinton 2022). It is
+zero on living tissue. It is below full on analog hardware, whose
+settings drift (Mehonic 2020). Each class also has nine yes-or-no
+physical properties. It can be living, self-producing, physically
+integrated through hardware feedback, able to signal chemically at
+connections between cells, coupled through electromagnetic fields, or
+carbon-based. The model also records whether quantum states in the
+hardware can coexist and collapse to one outcome. It can have the
+brain’s specific causal powers in Searle’s sense. And it can sense
+through membrane chemistry.</p>
+<details class="fold"><summary><span class="q">Isn’t the brain analog and a computer digital?</span></summary><div class="fold-body"><p>Less
+cleanly than it seems. “Almost everybody accepts that the brain does a
+tremendous amount of analog processing” (Faisal 2008; Sarpeshkar 1998),
+yet spikes fire all-or-none. The brain mixes graded computation inside
+neurons with “more digital” signalling between them (Faisal 2008;
+Sarpeshkar 1998). Infinite shades of grey are not available either:
+noise “cannot be removed from a signal once it has been added” (Faisal
+2008; Sarpeshkar 1998). The time between a brain cell’s spikes can carry
+information. For cells in the cortex, model estimates put the first
+interval at fewer than 7.5 bits of information and later intervals at
+considerably less (Levy &amp; Calvert 2021). Analog silicon exists. On
+the digital side, choosing each next output step by step (“decoding”)
+uses randomness in open-ended generation, while always picking the
+single top-scoring output (“greedy decoding”) is deterministic (Holtzman
+2020), the 16-bit number format makes sufficiently tiny values zero
+(Micikevicius 2018), and without a fixed order of addition, identical
+runs are “completely non-reproducible” (Shanmugavelu 2024).</p>
+</div></details>
+<p>What survives of the contrast is a difference in where variation
+comes from. Neural noise comes from molecules jostling at body
+temperature. Digital circuits restore signals to zero or one at each
+stage, and they “are engineered not to change continually in slight ways
+from their mere operation” (Godfrey-Smith 2016).</p>
+<p>Whether that difference matters for experience is the core dispute.
+Chalmers (1995) argues from gradually replacing neurons with silicon
+that function is what counts. Godfrey-Smith (2016) replies that as
+living parts are replaced, the system “must behave more and more
+differently as well.” Seth (2025), a party to the debate, observes that
+all known conscious systems are “biological and alive.” Klatzmann and
+Doerig (2026) reply that all known ones also live on Earth.</p>
+</section>
+<section id="how-the-system-is-organised" class="level3">
+<h3>How the system is organised</h3>
+<p>On the other side, organisation is a set of structural features. Each
+has a degree from zero to one. The model also records whether that
+degree is above zero. The features are:</p>
+<ul>
+<li>global broadcast, meaning information pooled and shared across
+modules;</li>
+<li>recurrence within a single step (none, cycling in the algorithm, or
+cycling physically in the hardware), within an episode and across
+episodes;</li>
+<li>models of the system itself, of its own attention and of
+others;</li>
+<li>a valence signal, an internal signal of good and bad linked to
+survival;</li>
+<li>a stake, meaning regulation of a variable whose failure ends the
+lineage;</li>
+<li>sustained rather than episodic activity.</li>
+</ul>
+<p>There is also a marker for unlimited associative learning, used for
+non-designed living systems and not as a theory. The organisation also
+includes a policy: the fixed rule mapping situations to actions.</p>
+<p>Neuroscience draws the line around recurrence sharply. In the cortex,
+the brain’s outer layer, signals first pass forward in 100 to 200
+milliseconds. On Lamme’s account, “[f]eedforward processing itself is
+unconscious” (Lamme 2018). Feedback follows, and general anaesthesia
+abolishes feedback between brain areas while sparing the first sweep
+(Lamme 2018). Aru (2023) notes that “[t]he structure of the
+thalamocortical system does not change when we are in deep sleep or
+undergo anesthesia, yet consciousness disappears.” A deployed neural
+network’s activity, by contrast, “consists of temporally discrete
+forward passes” (Butlin et al. 2023). Whether a software loop across
+steps counts as recurrence is contested, so the roster carries it as an
+open switch. Figure 2 sets the cortex, the cortex under anaesthesia and
+a deployed network side by side.</p>
+<figure id="fig-2"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/1caffbfd-b22f-4c49-a62f-7a5367ca89dd/could-it-feel-02-a46f16f0.png" width="1440" height="752" loading="lazy" decoding="async" alt="Figure 2. Three separate sketches of recurrence, meaning signals that loop back. Compare the two cortex panels: under general anaesthesia the forward sweep is spared, the feedback between areas is abolished, and the wiring stays the same. In the cortex, a forward sweep is followed by feedback betwee"><figcaption><strong>Figure 2.</strong> Three separate sketches of recurrence,
+meaning signals that loop back. Compare the two cortex panels: under
+general anaesthesia the forward sweep is spared, the feedback between
+areas is abolished, and the wiring stays the same. In the cortex, a
+forward sweep is followed by feedback between areas. A deployed neural
+network runs separate forward passes. Whether a software loop across
+steps counts as recurrence is disputed, and the roster leaves it open as
+a switch. Each panel follows the sources named on it.</figcaption></figure>
+</section>
+<section id="the-seventeen-theories" class="level3">
+<h3>The seventeen theories</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Theory</th>
+<th>Family</th>
+<th>What it requires</th>
+<th>Conventional digital hardware</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Global workspace (GWT)</td>
+<td>Role</td>
+<td>Limited-capacity broadcast that pools information across modules,
+plus recurrence</td>
+<td>Not ruled out</td>
+</tr>
+<tr>
+<td>Higher-order thought (HOT)</td>
+<td>Role</td>
+<td>Self-monitoring that tells perception from noise</td>
+<td>Not ruled out</td>
+</tr>
+<tr>
+<td>Recurrent processing (RPT)</td>
+<td>Role</td>
+<td>Recurrence in perception</td>
+<td>Not ruled out</td>
+</tr>
+<tr>
+<td>Attention schema (AST)</td>
+<td>Role</td>
+<td>A model of its own attention</td>
+<td>Not ruled out</td>
+</tr>
+<tr>
+<td>Social attention schema</td>
+<td>Role</td>
+<td>Models of its own and others’ attention</td>
+<td>Not ruled out</td>
+</tr>
+<tr>
+<td>Solms’s predictive processing</td>
+<td>Role</td>
+<td>Valence regulating departures from the body’s usual levels in
+unpredicted situations</td>
+<td>Not ruled out</td>
+</tr>
+<tr>
+<td>Illusionism</td>
+<td>Role</td>
+<td>Never met: no felt experience beyond seeming</td>
+<td>Zero everywhere</td>
+</tr>
+<tr>
+<td>Naturalistic dual-aspect (NDS)</td>
+<td>Hybrid</td>
+<td>Physical feedback, sustained activity, non-digital</td>
+<td>Ruled out</td>
+</tr>
+<tr>
+<td>Seth’s biological naturalism</td>
+<td>Hybrid</td>
+<td>Valence plus living substrate</td>
+<td>Ruled out</td>
+</tr>
+<tr>
+<td>Enactivism</td>
+<td>Hybrid</td>
+<td>Valence plus self-producing substrate</td>
+<td>Ruled out</td>
+</tr>
+<tr>
+<td>CARBON (provisional)</td>
+<td>Hybrid</td>
+<td>Valence and stake, carbon-based</td>
+<td>Ruled out</td>
+</tr>
+<tr>
+<td>IONIC (provisional)</td>
+<td>Hybrid</td>
+<td>Valence and stake, membrane sensing</td>
+<td>Ruled out</td>
+</tr>
+<tr>
+<td>Integrated information (IIT)</td>
+<td>Substrate</td>
+<td>Physical feedback on integrated hardware</td>
+<td>Ruled out</td>
+</tr>
+<tr>
+<td>Searle’s biological naturalism</td>
+<td>Substrate</td>
+<td>Basic role plus the brain’s causal powers</td>
+<td>Ruled out</td>
+</tr>
+<tr>
+<td>MEAT (Block)</td>
+<td>Substrate</td>
+<td>Basic role plus chemical synapses</td>
+<td>Ruled out</td>
+</tr>
+<tr>
+<td>EM (provisional)</td>
+<td>Substrate</td>
+<td>Physical feedback plus field coupling</td>
+<td>Ruled out</td>
+</tr>
+<tr>
+<td>QM (provisional)</td>
+<td>Substrate</td>
+<td>Physical feedback plus quantum superposition and collapse in the
+hardware</td>
+<td>Ruled out</td>
+</tr>
+</tbody>
+</table>
+<p>The “basic role” for Searle’s and Block’s theories defaults to the
+global workspace condition. That way the right hardware is necessary but
+not enough. A few notes on particular rows follow:</p>
+<ul>
+<li><strong>Higher-order thought.</strong> This row reads the general
+self-model feature. So the prediction and social pressures raise its
+degree, and its verdict once that degree passes the cutoff, by routes
+that higher-order theories themselves do not name.</li>
+<li><strong>Illusionism.</strong> Chandaria et al. (2026) note a
+dissenting reading on which the question survives as what mechanisms
+produce the impression of experience. That reading would reduce to the
+attention-schema condition. It is recorded as a dissent, not a separate
+row.</li>
+<li><strong>Seth’s biological naturalism.</strong> A weaker variant
+needing only valence and stake, with no hardware veto, is noted but not
+added. Seth holds that it is “hard and perhaps impossible” to separate
+what brains do from what they are.</li>
+<li><strong>Enactivism.</strong> Whether self-production rules out
+computation is contested between Rosen’s claim that life is uncomputable
+and Varela’s view that self-production can run in a cellular automaton—a
+grid updated by simple rules—as Thompson (2004) reports.</li>
+<li><strong>Integrated information.</strong> On standard graphics chips,
+the transistors of one parallel attention unit (“attention head”) are
+not reciprocally constrained by another’s (Chandaria et al. 2026).</li>
+<li><strong>MEAT.</strong> Block illustrates his conjecture with comb
+jellies, whose largely electrical nerve nets did not lead to animals
+generally considered candidates for consciousness. A single contrast
+between animal groups cannot separate electrochemistry from other
+differences, so the comb jelly serves only as an illustration. Box
+jellyfish have electrochemical nerves, yet some researchers also deny
+that they are conscious (Merker 2007; Barron &amp; Klein 2016). Block
+grants that “we do not know why” chemical transmission won (Block
+2026).</li>
+<li><strong>EM.</strong> McFadden (2020) was read in full. His exclusion
+covers a computer that “computes solely through matter,” and he offers
+“a route towards artificial consciousness through designing an EM
+field-sensitive computer.” The row’s zero applies to conventional
+hardware.</li>
+</ul>
+<p>Four hardware-constraint rows—CARBON and IONIC in the hybrid family,
+EM and QM in the substrate family—are provisional by ruling. CARBON,
+IONIC and QM still rely on secondary reporting in Chandaria et
+al. (2026). So every count is reported both with and without these
+four.</p>
+</section>
+<section id="degree-threshold-and-gate" class="level3">
+<h3>Degree, threshold and gate</h3>
+<p>Whether consciousness comes by degrees or switches on is disputed.
+Godfrey-Smith (2020, 2023a) argues that if experience is wholly
+physical, it arose by degrees with “no ‘lights on’ moment.” Barron and
+Klein (2016) argue for “a definite cutoff point.” The model allows both
+without assuming either.</p>
+<p>Each theory gives a system a <strong>degree</strong> between zero and
+one. It is how far the organisation meets the theory’s conditions,
+multiplied by a yes-or-no for whether the hardware passes. Hardware
+stays yes-or-no because Chandaria et al. (2026) treat substrate theories
+as “cross-cutting realisability constraints” that “can veto an
+attribution.” Birch, Schnell and Clayton (2020) propose five dimensions
+of consciousness: perceptual richness, evaluative richness, unity,
+temporality and selfhood. No source gives a rule for combining them into
+one number, so I treat them as what each theory’s single degree
+grades.</p>
+<p>Each theory also has a <strong>threshold</strong>. A
+<strong>gate</strong> turns the degree into the final verdict. No source
+says what shape a consciousness gate has, so the model carries two forms
+side by side and reports wherever they differ:</p>
+<ul>
+<li><strong>Step gate:</strong> zero below the threshold, then a jump to
+the full degree as soon as the threshold is reached.</li>
+<li><strong>Ramp gate:</strong> for any threshold below one, zero up to
+and at the threshold, then a steady climb that reaches one at full
+degree (and defined equal to the step gate when the threshold is
+one).</li>
+</ul>
+<figure id="fig-3"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/795ce511-2f2c-4c4a-92a9-6a0aaa96201b/could-it-feel-03-9bef4700.png" width="1440" height="600" loading="lazy" decoding="async" alt="Figure 3. The two gate forms at a threshold of one half. At the threshold, the step gate (a) is already open and the verdict jumps to the degree, while the ramp gate (b) is still shut and then climbs from zero. Computed from the two definitions."><figcaption><strong>Figure 3.</strong> The two gate forms at a threshold of one
+half. At the threshold, the step gate (a) is already open and the
+verdict jumps to the degree, while the ramp gate (b) is still shut and
+then climbs from zero. Computed from the two definitions.</figcaption></figure>
+<p>As Figure 3 shows, both gates give zero below the threshold, and both
+reduce to the plain degree when the threshold is zero. They differ when
+the degree equals a threshold between zero and one, where the step gate
+is open and the ramp gate is shut. If every degree is just zero or one,
+both gates give the same verdict at any threshold, so the simple
+yes-or-no model fits inside the graded one.</p>
+<p>The starting weights spread over thresholds as well as theories:</p>
+<ul>
+<li>The naturalistic dual-aspect theory explicitly denies a threshold,
+so its threshold is zero.</li>
+<li>Higher-order thought is all-or-none, since a higher-order
+representation is present or absent. It gets one shared positive cutoff.
+That cutoff is below one.</li>
+<li>Illusionism gets no split, since its degree is always zero.</li>
+<li>Every other theory splits its weight equally between no threshold
+and the shared cutoff.</li>
+</ul>
+<p>Neither the threshold values nor the gate forms have an empirical
+source. None of the sources rostered for integrated information theory
+supplies a positive cutoff. Putting it in the split class, rather than
+treating any positive integration as counting, is my choice.</p>
+</section>
+<section id="what-the-count-shows-and-what-it-is-not" class="level3">
+<h3>What the count shows, and what it is not</h3>
+<p>Ten of the seventeen rows rule out conventional digital hardware
+through their hardware test: all five hybrid and all five substrate
+rows. Without the four provisional rows, it is six of thirteen.
+Illusionism is zero on every kind of hardware. That makes eleven of
+seventeen rows that give conventional digital hardware a zero verdict,
+or seven of thirteen without the provisional rows. This holds for every
+threshold and on both gates.</p>
+<p>An optional switch, off by default, reads global workspace and
+recurrent processing theories as requiring physically integrated
+hardware (Chandaria et al. 2026). With the switch on, they also exclude
+digital hardware, and the total with illusionism rises to thirteen of
+seventeen, or nine of thirteen. Figure 4 shows these counts square by
+square, for the full roster and without the provisional rows.</p>
+<figure id="fig-4"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/39838b26-91b3-4ffd-9d59-726503068abe/could-it-feel-04-6bb8775e.png" width="1440" height="1184" loading="lazy" decoding="async" alt="Figure 4. Which theories rule out conventional digital hardware, shown for the full roster of seventeen and for the thirteen left without the four provisional rows. Look at the shading: every hybrid and substrate theory is shaded, no role theory is. Shaded: the hardware test fails; hatched: illusion"><figcaption><strong>Figure 4.</strong> Which theories rule out conventional
+digital hardware, shown for the full roster of seventeen and for the
+thirteen left without the four provisional rows. Look at the shading:
+every hybrid and substrate theory is shaded, no role theory is. Shaded:
+the hardware test fails; hatched: illusionism gives zero everywhere;
+dashed: ruled out only if the optional switch, reading two theories as
+needing physically integrated hardware, is on. The counts hold on both
+gate forms. EM’s veto covers conventional hardware only; CARBON, IONIC
+and QM rest on secondhand reports.</figcaption></figure>
+<p>When a theory’s hardware test fails, its degree and verdict are zero
+for every organisation. The conscious share of the population then stays
+zero under every selection regime, from every starting population, at
+every time. The exception is selection acting across hardware types, so
+that the hardware itself evolves.</p>
+<p>This count is a fixed property of the roster and of how its families
+are weighted. It is not a measured frequency of non-conscious machines.
+Across the five hardware classes, several rows behave identically in the
+version that scores each feature yes or no:</p>
+<ul>
+<li>Seth’s biological naturalism and enactivism coincide, because living
+matches self-producing. CARBON and IONIC coincide too. Each pair takes
+two-fifths of the hybrid family’s weight. In living tissue with the
+stake feature present, both pairs agree with each other as well.</li>
+<li>Integrated information, EM and QM can coincide, depending on the
+hardware’s integration, field and quantum properties. Together they take
+up to three-fifths of the substrate family’s weight.</li>
+</ul>
+<p>Rows share their family’s weight equally, so a credence, meaning how
+strongly we end up believing that a system is conscious, depends on how
+theories happen to be divided into rows. Adding the four provisional
+rows leaves credence on digital hardware unchanged, since only the role
+family admits digital hardware. With family weights fixed, though, it
+dilutes each existing hybrid and substrate row from one-third of its
+family’s weight to one-fifth. That can lower total credence on
+neuromorphic or analog hardware without field coupling, while the EM row
+can raise it on field-coupled hardware.</p>
+<details class="fold"><summary><span class="q">If two theories can give the same verdict on every machine
+here, why count them as two?</span></summary><div class="fold-body"><p>Because they coincide only under
+conditions, not in principle. On the yes-or-no version of the roster,
+CARBON and IONIC give the same verdict on every organisation. They ask
+for the same organisation, and carbon-based and membrane-sensing
+hardware take the same values on all five hardware classes. A
+carbon-based device without membrane sensing, such as organic
+electronics, would split them. So would a non-carbon ionic device, such
+as an ionic-liquid analog device. Neither is among the five. EM and
+integrated information can differ even inside the model. They coincide
+only when the open settings for field coupling and hardware feedback
+match. A neuromorphic chip with hardware feedback but no field coupling
+splits them. With graded verdicts, rows that match also need the same
+threshold and gate form. I kept equal weights per row rather than giving
+each duplicate pair one shared weight. So a shared verdict gets multiple
+weight, and I say so openly.</p>
+</div></details>
+</section>
+</section>
+<section
+id="part-5.-on-an-illustrative-scoring-ai-lineages-are-selected-but-developers-and-markets-hold-much-of-the-say"
+class="level2">
+<h2>Part 5. On an illustrative scoring, AI lineages are selected, but
+developers and markets hold much of the say</h2>
+<section id="how-darwinian-is-the-process" class="level3">
+<h3>How Darwinian is the process?</h3>
+<p>Following Godfrey-Smith (2011, reporting his 2009 framework), I grade
+a selection regime on five dials from zero to three:</p>
+<ul>
+<li>variation;</li>
+<li>heritability;</li>
+<li>differential reproduction;</li>
+<li>whether small changes to a lineage tend to make small differences to
+its fitness;</li>
+<li>how much fitness depends on a lineage’s own character rather than
+luck.</li>
+</ul>
+<p>I add two dials for artificial systems. One is whether peer
+competition or an outside designer sets the payoffs. The other is
+learning within a lifetime.</p>
+<p>Machine paradigms score very differently. In Ray’s (1991) Tierra,
+self-copying programs mutate, compete for processor time and memory, and
+face a “reaper” queue. Tierra sits nearest the biological case, though
+its organisms are tiny and do not learn within a lifetime. Birch’s
+(2024) simulated 410-neuron robot controllers, whose weights stay fixed
+over a lifetime, share that limit.</p>
+<p>Evolution strategies nudge one set of parameters under a designer’s
+measure (Salimans et al. 2017). Population-based training copies and
+perturbs the better training runs (Jaderberg et al. 2017). In
+multi-agent hide-and-seek, self-play produced “six emergent phases in
+agent strategy …, each of which creates a new pressure for the opposing
+team to adapt” (Baker et al. 2020).</p>
+<p>In the model, selection acts on deployed lineages. Released models
+are copied through deployment and compete across successive generations.
+Hendrycks (2023) argues that competitive AI products meet the classic
+conditions for evolution because the Price equation, which describes
+change under selection, “only requires similarity between
+iterations.”</p>
+<p>My scoring of deployment is an illustrative judgment, with no scoring
+rubric:</p>
+<ul>
+<li>variation 3;</li>
+<li>heritability 2, which means mutation is always ongoing;</li>
+<li>differential reproduction 3;</li>
+<li>dependence on the lineage’s own character 2;</li>
+<li>payoffs set by peers 2;</li>
+<li>lifetime learning 3;</li>
+<li>the fitness landscape unscored.</li>
+</ul>
+<p>The score of 2 on own character is low, below full autonomy at 3. A
+lineage’s reproduction depends on developer and market decisions, not on
+its own character alone. So the own-character dial, which I call the
+<strong>developer dial</strong>, gives strictly less than full weight to
+intrinsic fitness, meaning the fitness that comes from a lineage’s own
+character. The rest of the weight goes to a baseline set by developers
+and markets.</p>
+<p>The links between learning and evolution are partly formal and partly
+analogy. The standard equation for how fitter types grow in share (the
+replicator equation) links mathematically to updating beliefs from
+evidence (Bayesian updating; Harper 2009). Weak selection with genetic
+reshuffling across parents (recombination) matches a known
+weight-updating learning rule (Chastain et al. 2014). Training one
+neural network by nudging its weights downhill on an error score
+(stochastic gradient descent), though, is only an analogy to evolution.
+One architecture’s weights never reproduce as competing individuals, and
+they never undergo a major evolutionary transition in Szathmáry’s (2015)
+sense. Training on a fixed dataset is also not open-ended to an observer
+who can model that dataset (Hughes et al. 2024).</p>
+</section>
+<section id="three-routes-and-post-training-is-not-selection"
+class="level3">
+<h3>Three routes, and post-training is not selection</h3>
+<p>The model separates three ways a system’s organisation can come
+about:</p>
+<ul>
+<li><strong>Selection on its own:</strong> the shares of organisations
+in the population change from generation to generation.</li>
+<li><strong>Imitation:</strong> a network is trained on human text. This
+sets how its behaviour can be read (Part 9). It does not move population
+shares by selection.</li>
+<li><strong>Design:</strong> a deliberate jump to a target organisation.
+Whole-brain emulation is an example, and it assumes the organisation
+relevant to consciousness can be realised on different hardware
+(Sandberg &amp; Bostrom 2008).</li>
+</ul>
+<p>Reinforcement post-training of an existing lineage splits two ways.
+On the <strong>policy branch</strong>, it changes only the policy. The
+structure stays the same, so every theory’s degree and verdict stay the
+same. On the <strong>structure branch</strong>, a developer changes at
+least one structural feature, which is a design move. Neither branch is
+a selection step, and neither is a developer’s structural change between
+releases. By assumption, neither changes which of the three route labels
+(such as imitation) the system carries when its observations are
+evaluated.</p>
+<details class="fold"><summary><span class="q">Why assume a developer’s structural change still leaves a
+system labelled as imitation-trained?</span></summary><div class="fold-body"><p>Because of what the
+alternative would do. If a structural change relabelled an
+imitation-trained system as designed, its behaviour and self-report
+would count as reflecting its own organisation, not imitated text, for
+exactly the systems that change is about. So the system keeps its
+imitation label after such a run. That is an assumption, not a finding.
+Whether reinforcement post-training changes structure at all is
+contested. Chandaria et al. (2026) report evidence that it can, such as
+an introspection ability emerging from preference training. Those
+findings come from interested parties. For no named system does the
+model decide which branch a run is on.</p>
+</div></details>
+</section>
+<section id="what-fitness-is-made-of" class="level3">
+<h3>What fitness is made of</h3>
+<p>The model starts intrinsic fitness at one. To calculate the
+adjustment, it adds the weighted benefits from learning, valence,
+attention, prediction and social life, subtracts the cost of the
+organisation and its training, and includes any direct contribution from
+consciousness. Selection strength scales this net contribution, measured
+relative to a fixed payoff scale, before it is added to the starting
+value.</p>
+<p>The direct contribution, or bonus, is the theory’s verdict multiplied
+by a number I call the <strong>consciousness weight</strong>. This
+number sets how much consciousness itself adds to fitness. It is not one
+of the starting weights, which say how much we believe each theory. The
+consciousness weight marks a classic divide in the philosophy of mind.
+When it is zero, we are on the <strong>epiphenomenalist’s
+branch</strong> (Robinson 2023). Consciousness itself adds nothing
+beyond the functional benefits of the architecture beneath it. When it
+is positive, we are on <strong>James’s branch</strong> (James 1879). On
+this branch, felt experience directly raises reproductive success. James
+saw consciousness as “an organ added for the sake of steering a nervous
+system grown too complex to regulate itself”.</p>
+<p>The developer dial then mixes this intrinsic fitness with a fixed
+baseline set by developers and markets, giving effective fitness.
+Finally, effective fitness is multiplied by the lineage’s chance of
+surviving each generation, which I call its
+<strong>persistence</strong>. Figure 5 lays out these steps as a chain
+of boxes.</p>
+<figure id="fig-5"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/ddad0002-bfb7-41c7-a45c-40fdaba911e4/could-it-feel-05-b46cac73.png" width="1440" height="1016" loading="lazy" decoding="async" alt="Figure 5. How the model builds a lineage's fitness. Weighted task gains, minus cost, plus any direct effect of consciousness, are divided by a fixed payoff scale, multiplied by selection strength and added to one: that is intrinsic fitness. The developer dial, which sets how much a lineage's own cha"><figcaption><strong>Figure 5.</strong> How the model builds a lineage’s fitness.
+Weighted task gains, minus cost, plus any direct effect of
+consciousness, are divided by a fixed payoff scale, multiplied by
+selection strength and added to one: that is intrinsic fitness. The
+developer dial, which sets how much a lineage’s own character counts,
+mixes it with a fixed baseline set by developers and markets, giving
+effective fitness. Look at where survival enters: after the dial, so it
+multiplies the whole mix. Each task gain is weighted by how much its
+pressure counts.</figcaption></figure>
+</section>
+<section id="having-something-to-lose" class="level3">
+<h3>Having something to lose</h3>
+<p>An analogy from biology frames this. An animal’s body is precarious:
+it must keep essential variables within tight bounds or die. In the
+model, the matching constraint for a lineage is persistence. Persistence
+is the chance per generation that the lineage survives, given how it
+regulates an essential variable against running out of energy or being
+shut down.</p>
+<p>Persistence multiplies fitness outside the developer dial. There are
+two reasons. A lineage that is shut down or runs out of budget gets no
+copies from developers either. And placing persistence inside the dial
+can break a key result, described below: that a shutdown risk falling
+equally on every organisation changes nothing. Inside the dial, such a
+risk would cut a lineage’s own fitness but not the baseline set by
+developers and markets, so it could change how the types compare. That
+can happen when the dial gives a lineage’s own fitness some weight but
+less than full, the baseline set by developers and markets is above zero
+and the lineage has some chance of surviving. That is the deployment
+case.</p>
+<p>Persistence depends only on structure. It reads the valence signal,
+the stake feature and the energy cost relative to the energy budget. It
+never reads the policy, the attention model or the model of others.
+Having nothing to lose means persistence is full for every
+organisation.</p>
+<p>Two results show when shutdown risk and energy limits matter for
+selection:</p>
+<ul>
+<li><strong>A uniform risk is not a stake.</strong> If every
+organisation faces the same shutdown hazard, every fitness shrinks by
+the same proportion, so the types compare just as before. The population
+therefore follows exactly the path it would follow with no hazard at
+all. By the model’s criterion, a lineage has something to lose if and
+only if its persistence varies with its organisation because its valence
+signal or stake feature regulates its essential variable.</li>
+<li><strong>Persistence selects even when developers decide everything
+else.</strong> Even if developers set reproduction so that intrinsic
+fitness plays no role, the population still moves by mutation and
+persistence, not by mutation alone.</li>
+</ul>
+<p>Whether a machine has something to lose splits into three cases:</p>
+<ol type="1">
+<li><strong>One running copy on copyable hardware.</strong> With
+perfect, cheap copying, ending one running copy does not end the
+lineage, because the weights stay “immortal” across hardware copies
+(Hinton 2022). A single copy’s energy or shutdown is then not an
+essential variable for the lineage, unless rules or costs restrict
+copying. That is a fact about the governance regime, not about the
+silicon.</li>
+<li><strong>The whole lineage, on any hardware.</strong> A deployed
+lineage ends when its energy and compute costs exceed what developers
+and markets will pay. A digital lineage can have this essential
+variable. It counts as a stake in the model’s sense only if the
+lineage’s own valence signal or stake regulation moves its persistence.
+If an outside developer choice sets the same risk for every
+organisation, that risk cancels.</li>
+<li><strong>Mortal hardware and simulated reapers.</strong> Analog and
+memristor hardware whose settings drift carries a built-in constraint on
+each copy (Mehonic 2020). Neuromorphic chips qualify as mortal computers
+in Ororbia and Friston’s (2023) sense only if self-regulating
+imperatives are built into them. Simulated self-regulating agents have a
+stake only if leaving their bounds removes the lineage. A Tierra-like
+rule that deletes a lineage when its energy stock runs out would do this
+(Ray 1991). Costs drain the stock and payoffs replenish it.</li>
+</ol>
+<p>That stock-and-reaper rule depends on history. It is kept for
+discussion and test design, not formalised in the model. The model does
+not decide, for Tierra or any named system, whether persistence runs
+through valence.</p>
+<details class="fold"><summary><span class="q">Couldn’t a developer just program a machine to avoid
+shutdown, and so give it something to lose?</span></summary><div class="fold-body"><p>Not just by
+programming a goal. In the model, a lineage’s survival never depends on
+its policy, the rule mapping situations to actions. It depends only on
+structure: the valence signal, the stake feature and energy cost. A
+stake in software needs an essential variable whose leaving its bounds
+removes the lineage, as Tierra’s reaper does. The lineage’s own valence
+signal or stake regulation must then move its survival by regulating
+that same variable. A shutdown risk set alike for every organisation
+cancels and is not a stake. Chandaria et al. (2026) describe the
+precariousness they look for as “an intrinsic feature of the system’s
+organisation rather than a programmed goal”. Whether a programmed hazard
+counts as intrinsic is left open.</p>
+</div></details>
+</section>
+</section>
+<section
+id="part-6.-at-equal-persistence-and-fixed-weights-a-feature-spreads-only-when-its-gains-plus-any-bonus-beat-its-cost-and-below-a-threshold-consciousness-adds-nothing"
+class="level2">
+<h2>Part 6. At equal persistence and fixed weights, a feature spreads
+only when its gains plus any bonus beat its cost, and below a threshold
+consciousness adds nothing</h2>
+<section id="five-proposed-pressures" class="level3">
+<h3>Five proposed pressures</h3>
+<p>Five selective pressures have been proposed to explain why
+consciousness-related architectures evolved:</p>
+<ul>
+<li><strong>Flexible learning.</strong> Ginsburg and Jablonka’s
+unlimited associative learning links new, compound stimuli across gaps
+in time. Birch, Ginsburg and Jablonka (2020) argue that it requires a
+consensus cluster of consciousness markers. They conjecture that it
+arose from the Cambrian in most vertebrates, some arthropods and the
+octopus–squid group.</li>
+<li><strong>Valence and bodily regulation.</strong> In laboratory
+trade-offs, forty-one bumblebees from eight colonies avoided 55 °C
+heated feeders less often when the feeders held richer sugar water. This
+is behaviour “consistent with” felt pain, though “not a formal proof”
+(Gibbons et al. 2022). Godfrey-Smith (2016) treats pain and primordial
+emotions as old forms of experience “not apparently reliant on
+centralization.” Solms (2019) argues that felt valence lets an organism
+regulate departures from its set points “in unpredicted contexts,” and
+concedes that predictable settings can be handled automatically.
+Panksepp (2011) points to conserved reward-and-punishment circuits deep
+in the mammalian brain. They survive early removal of the cortex, and
+people report feelings when the circuits are stimulated. LeDoux and
+Brown (2017) contest this and treat those circuits as supplying only
+“nonconscious inputs.”</li>
+<li><strong>Attention and global broadcast.</strong> Webb and Graziano
+(2015) argue that awareness is a simplified model of attention, built
+because a model improves control. People unaware of a cue leave
+attention “stuck on the location of the subliminal stimulus.” Dehaene,
+Lau and Kouider (2017) argue that pooling many specialised modules into
+one decision is a problem “faced by any animal or autonomous AI system,”
+solved by a limited-capacity global workspace. Goldstein and
+Kirk-Giannini (2024) dispute the capacity limits, and Godfrey-Smith
+(2016) questions the level of detail at which metabolism matters.</li>
+<li><strong>Prediction and self-modelling.</strong> Seth and Tsakiris
+(2018) ground selfhood in prediction that serves the body’s regulation.
+Thompson (2004) ties valence to self-maintenance without
+prediction.</li>
+<li><strong>Social life.</strong> Humphrey (1976) argues that primate
+intellect was selected to manage social life. His current account makes
+phenomenal experience “our ticket to having a theory of mind and living
+in what I have called ‘the society of selves’” (Humphrey 2025),
+restricted to mammals and birds by warm blood. Graziano and Kastner
+(2011) propose that machinery for tracking others’ attention is reused
+to model one’s own. Oakley and Halligan (2017) argue that selection
+favoured communicating an inner narrative, with experience a passive
+accompaniment.</li>
+</ul>
+<p>In the model, learning favours unlimited associative learning, bodily
+regulation favours valence, and attention favours broadcast and a model
+of one’s own attention. Prediction favours a self-model, while social
+pressure favours models of oneself and others.</p>
+</section>
+<section id="the-basic-result" class="level3">
+<h3>The basic result</h3>
+<p>The basic result (Result R1 in the technical paper) says when
+selection on one hardware class spreads any such feature. Compare two
+organisations that differ in one structural feature, such as having a
+global workspace. The result holds under four conditions:</p>
+<ul>
+<li>how much each pressure counts stays fixed;</li>
+<li>selection has some strength;</li>
+<li>the developer dial gives intrinsic fitness some weight;</li>
+<li>the two organisations have equal persistence. This is automatic for
+any feature that the valence signal, the stake feature and energy cost
+do not involve.</li>
+</ul>
+<p>The feature-carrier’s advantage then has exactly the sign of one
+number, the <strong>net margin</strong>: the feature-carrier is fitter
+if the margin is positive and less fit if it is negative. The margin
+sets what the feature brings in against what it costs. It is the
+pressure-weighted functional gain, minus the extra cost, plus the
+consciousness weight times the change in the theory’s verdict. So a
+larger gain helps the feature, a larger cost hurts it, and a rise in the
+verdict helps it whenever the consciousness weight is above zero.</p>
+<p>What happens next depends on mutation:</p>
+<ul>
+<li><strong>With no mutation,</strong> the feature-carrier takes over
+from every mixed start if the margin is positive, dies out if it is
+negative, and holds steady if it is zero. No mutation lies outside the
+deployment dial’s range, since deployment has ongoing mutation.</li>
+<li><strong>With equal two-way mutation at a positive rate below one
+half,</strong> the population settles from every start at a single mix
+of the two types. The feature-carrier is a majority in that mix if and
+only if its total fitness is higher, and when its total fitness is
+higher that mix approaches all feature-carriers as mutation
+vanishes.</li>
+</ul>
+<p>Under those conditions and with no consciousness bonus, a workspace
+spreads if and only if its pressure-weighted gain beats its extra cost.
+On James’s branch, the direct bonus lowers that cost barrier by the
+consciousness weight times the change in verdict. This is a margin on
+cost, not the threshold of Part 4. Access consciousness under the
+workspace theory spreads if and only if the workspace spreads, provided
+two further things hold. The background must meet that theory’s
+recurrence requirement, and that theory’s final verdict on the workspace
+must be above zero. Given the first, the second is automatic when
+degrees are just zero or one, or when the threshold is zero, unless the
+optional switch of Part 4 is on and the hardware is not physically
+integrated. Figure 6 shows the two outcomes when the feature-carrier has
+the higher total fitness.</p>
+<details class="fold"><summary><span class="q">So if a workspace pays for itself, would selection make
+machines feel?</span></summary><div class="fold-body"><p>Not by that alone. What spreads is an
+organisation, and whether it counts as felt experience depends on the
+theory. Global workspace theory answers for access consciousness, and
+only some of its proponents read it as a theory of felt experience. On
+fixed conventional digital hardware, every hybrid and substrate theory
+gives zero whatever organisation spreads, so the conscious share under
+those theories stays zero at every time. A theory with a positive
+threshold below one gives zero below it on both gates. At the threshold
+itself, the step gate opens, but the ramp gate is still shut and climbs
+only above it. And these fixed-weight comparisons do not establish
+outcomes for the illustrative deployment profile, where mutation goes on
+and pressure weights shift with the population.</p>
+</div></details>
+<figure id="fig-6"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/287ef23e-4b7f-49d5-ab9c-a7208804ddba/could-it-feel-06-d01e00bb.png" width="1440" height="744" loading="lazy" decoding="async" alt="Figure 6. Where two types end up when the feature-carrier has higher total fitness (effective fitness times the chance of surviving). With no mutation, it takes over from any mixed start. With equal mutation both ways, every start leads to one mix where it is the majority. Look right: both types rem"><figcaption><strong>Figure 6.</strong> Where two types end up when the
+feature-carrier has higher total fitness (effective fitness times the
+chance of surviving). With no mutation, it takes over from any mixed
+start. With equal mutation both ways, every start leads to one mix where
+it is the majority. Look right: both types remain. Proved for two types
+in the technical paper. At equal survival, its total fitness is higher
+exactly when extra weighted gains minus extra cost plus the
+consciousness weight times the change in verdict (which can be negative)
+is positive.</figcaption></figure>
+<p>The result also names its own failure cases:</p>
+<ul>
+<li>A pressure the model leaves out can penalise the feature, for
+instance if prediction gets worse with broadcast. The margin can then be
+negative even when attention alone beats the cost.</li>
+<li>With no mutation, there is no stable mix unless fitnesses are
+equal.</li>
+<li>With zero selection strength, intrinsic fitness is constant.
+Differences in survival can still matter.</li>
+<li>When developers set reproduction entirely, the population moves only
+by mutation and persistence.</li>
+</ul>
+</section>
+<section id="the-valley-at-the-threshold" class="level3">
+<h3>The valley at the threshold</h3>
+<p>When the threshold is zero, grading consciousness by degree leaves
+these two-type results intact; it only rescales them. This applies to
+the comparisons about spreading a feature, spreading valence and social
+modelling. A positive threshold changes two things. First, it creates
+what I call the valley at the threshold. This is a plateau below the
+threshold, where a higher degree earns no consciousness bonus. It is
+flat in the bonus only, while total fitness can still vary along it.
+Second, some conclusions about consciousness now need a further
+condition. What the basic result says about access consciousness, and
+what the social result of Part 8 says about the conscious share, hold
+only when the theory’s verdict on the workspace, or on the modellers, is
+above zero.</p>
+<p>Take two organisations that both sit below a theory’s threshold. Both
+verdicts are zero on either gate, so the consciousness bonus contributes
+nothing to their difference, however large the consciousness weight is.
+Now suppose each mutation can change the degree by only a limited
+amount. Divide the threshold by the largest allowed change and round up
+to a whole number. A lineage starting at zero needs at least that many
+steps. Until it first reaches the threshold, every step lands below
+it.</p>
+<figure id="fig-7"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/b14d0931-7e50-4545-b1a0-43dc307b4cad/could-it-feel-07-0b335d3d.png" width="1440" height="660" loading="lazy" decoding="async" alt="Figure 7. The valley at the threshold, for a threshold of one half and mutations that change degree by at most one tenth. Below the threshold both verdicts are zero, so consciousness adds nothing whatever its weight, and reaching the gate from zero takes at least five steps. An illustration, not an "><figcaption><strong>Figure 7.</strong> The valley at the threshold, for a
+threshold of one half and mutations that change degree by at most one
+tenth. Below the threshold both verdicts are zero, so consciousness adds
+nothing whatever its weight, and reaching the gate from zero takes at
+least five steps. An illustration, not an estimate.</figcaption></figure>
+<p>As Figure 7 shows, the climb from zero to the gate takes at least
+five mutations in that illustration. Between two organisations below the
+gate, consciousness contributes nothing to their fitness difference (so
+at equal persistence, under the basic result’s conditions, only
+functional gains and costs decide). With positive mutation, a chain of
+mutations the model allows can carry a type across the gate. Crossing is
+not proved blocked.</p>
+<p>Once across, for any positive threshold below one, the two gates
+diverge below full degree. On the step gate, the lineage gains the full
+bonus for its degree at once. On the ramp gate, its bonus climbs from
+zero. The jump represents Barron and Klein’s (2016) “definite cutoff”,
+and the climb represents Godfrey-Smith’s (2023a) gradual account. I add
+the limit on how much a single mutation can change.</p>
+</section>
+</section>
+<section
+id="part-7.-with-fixed-weights-and-no-task-payoff-for-valence-costly-valence-spreads-only-if-feeling-pays-enough-directly-or-the-lineage-has-something-to-lose"
+class="level2">
+<h2>Part 7. With fixed weights and no task payoff for valence, costly
+valence spreads only if feeling pays enough directly or the lineage has
+something to lose</h2>
+<p>Return to the running example: two organisations differing only in
+the valence signal, with fixed pressure weights and mutation below one
+half. Two further assumptions apply. No task payoff depends on valence,
+which suits predictable settings, where Solms (2019) concedes that
+regulation can be automatic. And valence costs something extra. Solms’s
+thesis that felt valence pays in unpredicted settings enters the model
+through persistence, not through a task payoff.</p>
+<p>Under these conditions, the valence-carrier takes over from a mixed
+start with no mutation, and settles into a majority under equal two-way
+mutation at a positive rate below one half, exactly when its persistence
+times its effective fitness beats its rival’s. The answer then splits on
+whether persistence depends on valence.</p>
+<section
+id="at-equal-survival-valence-is-selected-away-if-feeling-pays-less-than-it-costs"
+class="level3">
+<h3>At equal survival, valence is selected away if feeling pays less
+than it costs</h3>
+<p>Suppose the two organisations have equal persistence. Then cost and
+the consciousness bonus decide. Valence is selected away whenever the
+consciousness weight times the gain in verdict is smaller than valence’s
+extra cost. With equal two-way mutation, valence-carriers do not vanish
+entirely, because mutation keeps producing them. But their eventual
+share is at most a constant times the mutation rate, where the constant
+depends on the two types’ fitnesses. So that share is driven to zero as
+mutation vanishes.</p>
+<p>That cost condition is needed. Take Solms’s theory in the running
+example, where hardware passes. In the yes-or-no case where the
+valence-carrier gets a full verdict of one against zero, if the
+consciousness weight is a strong 0.5 and valence costs only 0.1 extra,
+the net margin is 0.4, which is positive. Valence then settles as a
+majority with ongoing mutation, or takes over with no mutation, even
+with nothing to lose.</p>
+<p>Below a positive threshold, there is no consciousness bonus to weigh
+against the extra cost. If both organisations sit below the gate, the
+bonus vanishes on both gate forms. Valence is then selected away
+whatever the consciousness weight. Below the threshold, James’s branch
+and the epiphenomenalist’s branch give the same answer.</p>
+<p>Extending the small-share bound to all backgrounds at once, across
+the five valence theories, would need a cost margin that stays above
+some fixed positive amount on every background, mutation that can turn
+any type into any other over time, and a rule for which of several
+possible resting points the population settles in. That extension
+remains a conjecture.</p>
+</section>
+<section id="something-to-lose-valence-can-spread-with-no-bonus-at-all"
+class="level3">
+<h3>Something to lose: valence can spread with no bonus at all</h3>
+<p>Now suppose the valence signal regulates an essential variable, so
+that the valence-carrier survives shutdown or energy exhaustion more
+often. The question is whether that survival advantage outweighs what
+valence costs in fitness. Specifically, suppose the ratio of the
+valence-carrier’s survival rate to its rival’s is larger than the ratio
+of the rival’s effective fitness to the valence-carrier’s when the
+consciousness bonus is zero. In other words, even with no bonus, the
+valence-carrier gains more by surviving more often than it loses by
+having lower effective fitness.</p>
+<p>A bonus for consciousness cannot undo this advantage, because every
+theory’s verdict either rises or stays flat as the valence degree rises.
+A proof-checking program confirmed that fact about the verdicts. So,
+given the survival condition, the valence-carrier is a majority with
+ongoing mutation, and takes over with no mutation, for every
+non-negative consciousness weight within the model’s fitness bound. That
+includes a weight of zero. This full conclusion was machine-checked when
+degrees are just zero or one. In the graded case, it is argued from the
+checked facts.</p>
+<p>A worked case: under Solms’s theory, let the valence-carrier always
+survive and its rival survive half the time. Set the cost to one tenth
+for the valence-carrier and zero for its rival. Survival then outweighs
+cost, and valence prevails both with no bonus and with a weight of one
+half.</p>
+<details class="fold"><summary><span class="q">Isn’t persistence just a lower cost under another
+name?</span></summary><div class="fold-body"><p>A critic might say that a survival factor that multiplies
+fitness is equivalent to a smaller cost. In the model it is not. Cost
+sits inside the developer dial, while persistence multiplies effective
+fitness outside it. This makes two differences. Persistence keeps the
+uniform-hazard result when the dial gives a lineage’s own fitness some
+weight but less than full and the baseline set by developers and markets
+is above zero. And persistence still selects when developers decide
+everything else, where a difference in cost would not. In practice,
+measuring compute is not the same as recovering a model’s full cost
+against its task benefits. Shutdown and budget-exhaustion events track
+persistence directly, though shutdown counts alone cannot show whether
+valence or stake, rather than developer decisions, changed it.</p>
+</div></details>
+<p>So the model states when valence spreads. For the five theories that
+address sentience, valence can contribute to a sentience verdict if the
+theory’s other requirements and the gate allow it. It does not claim
+that deployed lineages meet those conditions.</p>
+</section>
+</section>
+<section
+id="part-8.-in-the-model-social-pressure-can-hold-a-population-mixed-or-split-it-by-history"
+class="level2">
+<h2>Part 8. In the model, social pressure can hold a population mixed or
+split it by history</h2>
+<p>The earlier results assumed fixed pressure weights. Social life is
+different: what a model of others is worth can depend on how many other
+lineages have one. The social result (Result R2 in the technical paper)
+compares organisations with and without both a model of others and a
+model of their own attention, the features the two attention schema
+theories require. Persistence reads neither feature, so it cancels.</p>
+<p>This result assumes no mutation, which lies outside the deployment
+dial’s range. The analysis covers that case only. It assumes a common
+background, positive selection strength and some weight on a lineage’s
+own fitness. It also assumes the payoff difference changes in a straight
+line as modellers become more common. Three regimes follow.</p>
+<p><strong>When modelling pays while rare and loses when
+common.</strong> There is then a single balanced mix, where neither type
+does better. Below it modelling pays, and above it modelling loses, so
+selection pushes towards the mix from either side. Whether the
+population settles there depends on how time is modelled, because
+generation-by-generation change under strong selection can overshoot. In
+continuous time, the population moves to that mix exponentially fast
+from every mixed start for every positive selection strength below one.
+This is proved for a positive time-rescaling of the dynamics, with the
+time-rescaling itself not formalised, and assumes a solution exists,
+which is standard and was taken as given in the proof checker. In
+discrete generations with no mutation, the answer turns on the rule
+taking one generation’s share to the next (the “map”), and on how steep
+it is at the mix. Suppose payoffs vary without jumps at the mix. Then
+the mix is locally stable, meaning the population returns to it from
+nearby starts, when the map’s slope there has size below one, for which
+selection strength below two thirds is enough. The mix is unstable when
+that slope has size above one, while a slope of size one is left
+undecided. If payoffs vary without jumps across the whole range and a
+higher share in one generation always leads to a higher share in the
+next, the population reaches the mix from every mixed start.</p>
+<p>The two-thirds guarantee cannot be raised. In a constructed example
+with a kink in the payoffs and a selection strength of 0.8, the slope at
+the balanced mix is minus three, so the mix is unstable. Smooth payoffs
+within the model’s bounds cannot reach that slope in this example. Even
+so, at any selection strength above two thirds, some smooth payoffs push
+the population away from the mix when it starts nearby. Whether smooth
+pairs approach the kinked case in the limit is not established. For the
+kinked case at 0.8, a two-generation cycle is proved to exist but is not
+shown to attract. The wider region of cycling was computed
+numerically.</p>
+<figure id="fig-8"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/466a5761-198d-43b1-9d86-f94f8737a818/could-it-feel-08-fce224c9.png" width="1440" height="940" loading="lazy" decoding="async" alt="Figure 8. From one generation to the next, for the constructed kinked example at selection strength 0.8 with no mutation. The balanced mix at one half is unstable. The map swaps the two marked shares, so a two-generation cycle exists; it is not shown to attract. Computed from the example that the pr"><figcaption><strong>Figure 8.</strong> From one generation to the next, for the
+constructed kinked example at selection strength 0.8 with no mutation.
+The balanced mix at one half is unstable. The map swaps the two marked
+shares, so a two-generation cycle exists; it is not shown to attract.
+Computed from the example that the proof checker verified.</figcaption></figure>
+<p><strong>When modelling loses while rare and pays once
+common.</strong> With payoffs that vary without jumps across the range,
+the balanced mix becomes an unstable tipping point. From any start above
+it, the population goes all the way to modellers. From any start below
+it, modellers die out.</p>
+<p><strong>When one type always does better.</strong> With payoffs that
+vary without jumps across the range, the population goes all the way to
+that type from every mixed start, or holds steady if neither does
+better.</p>
+<p>The attention schema theories are about access and the self-model,
+not the felt experience and sentience this guide follows. Under them,
+the conscious share is the modellers’ share times their verdict. With no
+mutation, a stable mix in the first regime has a positive access and
+self-model verdict only if the modellers’ own verdict is positive. That
+mix is locally stable when payoffs vary without jumps at it and
+selection is below two thirds, and stable from every mixed start under
+the further conditions above. In the second regime, if the modellers’
+verdict is positive, the conscious share depends on history: on whether
+the population started above or below the tipping point. If their
+verdict is zero, as when their degree is below the gate, the conscious
+share is zero in every regime. Figure 9 shows two of three no-mutation
+regimes: under stated conditions, one returns nearby starts to a mix,
+one tips.</p>
+<figure id="fig-9"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/b7284b4a-53d6-44fe-b971-8e0b01b195c8/could-it-feel-09-b64a6134.png" width="1440" height="812" loading="lazy" decoding="async" alt="Figure 9. Compare: the top strip's mix holds nearby starts; the bottom strip's tipping point repels them. Modellers have a model of others and of their own attention. Both results assume two types, discrete generations, a shared background, equal persistence, positive selection, some weight on own f"><figcaption><strong>Figure 9.</strong> Compare: the top strip’s mix holds nearby
+starts; the bottom strip’s tipping point repels them. Modellers have a
+model of others and of their own attention. Both results assume two
+types, discrete generations, a shared background, equal persistence,
+positive selection, some weight on own fitness and a straight-line
+payoff difference. The third regime, where one type always does better,
+is not drawn. Under the attention schema theories, which concern access
+and the self-model rather than felt experience, the access- and
+self-model share is the modellers’ share times their verdict.</figcaption></figure>
+</section>
+<section
+id="part-9.-what-measurements-of-machines-can-and-cannot-tell-us"
+class="level2">
+<h2>Part 9. What measurements of machines can and cannot tell us</h2>
+<section id="three-channels-and-training-on-human-text" class="level3">
+<h3>Three channels, and training on human text</h3>
+<p>The model sorts machine measurements into three channels. None of
+them takes consciousness itself as an input:</p>
+<ul>
+<li><strong>Behaviour and self-report:</strong> what the system does and
+says, read out through its trained policy.</li>
+<li><strong>Direct inspection of mechanisms:</strong> looking at
+architecture and internal activity. This bypasses the policy and reads
+only the structural features.</li>
+<li><strong>Steering:</strong> perturbing internal states and seeing how
+behaviour changes. This is motivated by reports, from interested
+parties, of injecting concepts and steering emotion-like directions
+(Chandaria et al. 2026).</li>
+</ul>
+<p>When a system comes from selection on its own or from design, all
+three channels are <strong>native</strong>: they reflect its own
+organisation, not imitated human text. Direct inspection counts as
+native under every route, imitation included. That is a property of the
+channel as the model defines it, since it reads only structure. In
+practice, pretraining on human text sets the very weights that
+inspection reads, and real probes are trained or labelled with human
+concepts. Whether any actual probe tells apart the organisations it
+needs to is an unvalidated empirical gap. Figure 10 draws the three
+channels and how imitation’s two branches treat each.</p>
+<figure id="fig-10"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/29454cde-bed3-4829-8b6c-b967b146f7b1/could-it-feel-10-40fcb156.png" width="1440" height="1224" loading="lazy" decoding="async" alt="Figure 10. Top: the model's three ways of observing a machine; only inspection skips the trained policy, the fixed rule mapping situations to actions. Bottom: two separate readings of imitation training. Look at the collapse branch: behaviour carries no evidence there, while inspection is unaffected"><figcaption><strong>Figure 10.</strong> Top: the model’s three ways of observing
+a machine; only inspection skips the trained policy, the fixed rule
+mapping situations to actions. Bottom: two separate readings of
+imitation training. Look at the collapse branch: behaviour carries no
+evidence there, while inspection is unaffected. That a never-varying
+report carries no evidence is proved in the model from the branch’s
+definition. Inspection is native by the model’s definition of the
+channel; whether a real probe tells apart the organisations it needs to
+is unvalidated.</figcaption></figure>
+<p>Under imitation, the channels that pass through the policy face a
+fork:</p>
+<ul>
+<li><strong>The collapse branch</strong> is the parrot (or
+anthropomimesis) reading. Here imitation training forces behaviour to
+the same human-like report for every organisation in the architecture
+class. A readout that never varies carries zero evidence. Given the
+imitation-collapse assumptions, the report changes neither the chance
+that the final verdict reaches a given level nor the expected value of
+that verdict. Steering on this branch depends on an extra assumption.
+Under <em>readout collapse</em>, the policy gives the human-like
+response whatever state is injected, for instance because post-training
+suppresses the readout, and steering updates nothing. Under <em>readout
+transparency</em>, the policy passes the injected state through, and
+steering is native. I adopt neither as a default and leave the fork
+explicit.</li>
+<li><strong>The functionalist branch</strong> follows Goldstein and
+Kirk-Giannini (2024). Here all three channels stay native even under
+imitation.</li>
+</ul>
+<p>Native indicators can do one thing well: they can show how far each
+organisation on a list meets each theory’s conditions. The list must be
+<em>finite</em>, and the indicators must tell apart organisations on it
+with different degree profiles, meaning different degrees on the
+features the theories look at. The indicators then fix each
+organisation’s degree under every theory. Two cautions apply. An
+indicator with finitely many readings cannot separate a continuum of
+degrees. And that a real probe separates the list is an empirical
+premise, not a proved theorem. Fixing the degrees also does not settle
+which theory is right. Even with every degree fixed, the weighted
+verdict across theories stays strictly between the lowest and highest
+verdicts whenever two theories with some weight disagree.</p>
+</section>
+<section id="when-watching-selection-can-move-the-weights-on-theories"
+class="level3">
+<h3>When watching selection can move the weights on theories</h3>
+<p>Suppose we watch a population change over generations. The model
+gives exact conditions for when that moves the starting weights across
+theories:</p>
+<ul>
+<li><strong>With no direct bonus, nothing moves.</strong> On the
+epiphenomenalist’s branch, theories differ in their verdicts, but
+verdicts do not affect fitness. So the population’s path does not depend
+on which theory is true, and neither does the chance of any machine
+observation. An observation that is equally likely under every theory
+favours none of them, so the updated weights equal the starting weights,
+thresholds included. This holds under two conditions. Our starting
+beliefs about costs, benefits, pressure weights, persistence and the
+starting state must be spread over a finite set of possibilities, in a
+way that does not depend on the theory. And the observations must have a
+nonzero chance. The result was machine-checked. It follows from three
+commitments of the model, not from evidence: verdicts depend only on
+organisation and hardware; observation channels take no theory as input;
+and the bonus is the only route by which theory enters fitness.</li>
+<li><strong>With a bonus but unknown costs, no path refutes a theory
+outright.</strong> The reason is that a bonus and a lower cost affect
+fitness in the same way, so when costs are unknown, one can stand in for
+the other. For any path and any theory, some adjusted cost function
+reproduces the same path exactly, and the same adjusted costs reproduce
+the dynamics from every starting state. The adjusted cost may be
+negative, which is why non-refutation holds when costs are
+unconstrained. It changes only costs other than energy, so persistence
+is untouched. So no observed path can logically rule out a theory. But
+an observer with a finite spread of belief over costs considers only
+certain costs possible, and so can still update. In a constructed
+example where one cost is equally likely to be zero or 0.5, a single
+step drives the weight on the true theory to one.</li>
+<li><strong>With a bonus and observed costs, task payoffs, pressure
+weights and persistence, theories can be told apart in
+principle.</strong> Theories that give different verdicts hand out
+different bonuses, so they can predict different next generations, and
+one observed step can show which prediction is right. But selection
+responds only to how fit the types are relative to each other. If one
+theory’s fitness values are just the other’s multiplied by a single
+number, both predict the same next generation and the step tells us
+nothing. The exact test, under the conditions listed below, is this. For
+each type present at the start, subtract the rival theory’s final
+verdict from the true theory’s. One genuine selection step tells the
+theories apart exactly when those differences cannot all be obtained by
+multiplying the rival’s effective fitness values by the same number. If
+this holds against every rival with weight, and the true theory had some
+starting weight, the updated weight on the true theory is one. The
+conditions are these. The theories compared have a fixed positive
+consciousness weight, positive selection strength and a positive weight
+on intrinsic fitness, up to full weight. The payoff scale and the
+developer-and-market baseline are fixed. The mutation rule’s effects can
+be reversed mathematically, so that mutation does not erase the
+difference between the predictions. Task payoffs must be measured
+separately from any bonus for consciousness, an empirical separation I
+leave open. If the starting state is unobserved under a finite starting
+spread of belief over it, two consecutive later snapshots are needed;
+one can fail.</li>
+</ul>
+<p>On the first point, whether a zero bonus is the epiphenomenalism that
+Chandaria et al. (2026) exclude depends on one’s metaphysics. On a
+dualist reading, where consciousness has no physical effects, it is that
+excluded view. On a physicalist reading, where consciousness’s effects
+just are the organisation’s effects, a zero bonus fits a discoverable
+mapping from organisation to experience.</p>
+<p>Rows whose fitness is proportional across the types present are not
+separated. These include rows that coincide on the hardware at matching
+thresholds and gates: the rows that are zero on digital hardware, Seth’s
+biological naturalism with enactivism, CARBON with IONIC, and integrated
+information, EM and QM when they coincide. Figure 11 draws the technical
+paper’s constructed two-type example: different verdicts, the same 3 to
+2 fitness ratio.</p>
+<figure id="fig-11"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/598b39b6-c978-44b7-a744-ba477fd7a445/could-it-feel-11-e1983152.png" width="1440" height="1168" loading="lazy" decoding="async" alt="Figure 11. Compare the pairs: the true theory's verdicts differ by type, yet its bars are the rival's scaled by one number, so both stand at 3 to 2. A verdict is a theory's graded judgement of consciousness; total fitness sets each type's share of the next generation relative to the other type; net "><figcaption><strong>Figure 11.</strong> Compare the pairs: the true theory’s
+verdicts differ by type, yet its bars are the rival’s scaled by one
+number, so both stand at 3 to 2. A verdict is a theory’s graded
+judgement of consciousness; total fitness sets each type’s share of the
+next generation relative to the other type; net base payoff is read as
+weighted task gains minus cost, the reading that reproduces the paper’s
+printed fitness values. So in step-by-step graded dynamics, verdicts
+that differ by type do not always tell theories apart.</figcaption></figure>
+<details class="fold"><summary><span class="q">Isn’t any difference between two theories’ verdicts enough to
+tell them apart?</span></summary><div class="fold-body"><p>Not always. A difference that is not constant
+across types is enough in three cases: when degrees are just zero or
+one; in continuous time with constant persistence; and when the
+differences on two types have opposite signs or one is zero. In general
+graded, generation-by-generation dynamics, it is not enough. In the
+technical paper, an example with two types has true-theory verdicts of
+three-fifths and two-fifths while the rival’s are both zero. The
+difference is not constant. Yet the true theory’s fitness values are
+exactly five-fourths of the rival’s, so selection produces the same next
+state under both and the weights do not move.</p>
+</div></details>
+<p>Two further conditions apply. The observed step must be a genuine
+selection step, not one that spans a developer’s post-training run. If
+post-training changes the structure, use measurements taken before the
+change to describe the earlier organisation and measurements taken after
+it to describe the later one. And learning fails sharply in two cases.
+In the first, two theories differ by a constant across a uniform
+population with equal base fitness: each type gets the same extra
+credit, so both theories predict the same next generation. In the
+second, a lineage of either type is equally likely to switch types or
+stay the same, so mutation produces the same mix regardless of the prior
+fitness differences.</p>
+<details class="fold"><summary><span class="q">Why not test the theories on animal evolution, where we are
+fairly confident about consciousness?</span></summary><div class="fold-body"><p>Because the quantities
+these conditions need are missing there. The paper treats costs, task
+payoffs, pressure weights and survival as unobserved in the biological
+record. A machine run at least makes some of them measurable. Even
+there, separating task payoffs from any bonus for consciousness is an
+open problem, and no current machine regime is shown to meet the
+conditions.</p>
+</div></details>
+</section>
+<section id="no-indicator-reads-the-threshold" class="level3">
+<h3>No indicator reads the threshold</h3>
+<p>Even when native indicators fix every degree on the list, they read
+only structure. They never read a theory’s threshold, so a credence
+about a single system depends on that unmeasured threshold. The starting
+probabilities of those possible cutoffs are assigned within each theory.
+With the threshold independent of the readout, two credences follow once
+degrees are fixed:</p>
+<ul>
+<li><strong>The expected-degree credence</strong> is the choice I use.
+Within each theory, average the final verdicts over its possible cutoffs
+using their starting weights. If two cutoffs have equal weight, for
+example, take half the verdict under each. Then combine the theories
+using their starting weights. The result depends on the gate form.</li>
+<li><strong>The gate-open credence</strong> is the precautionary
+dissent: any system past the gate counts in full. For positive degrees,
+the two forms agree except at the exact shared cutoff, where the step
+gate is open and the ramp gate is shut.</li>
+</ul>
+<p>Can selection data find a threshold that static indicators cannot? In
+principle it can, when there is a positive bonus. Two versions of a
+theory with different thresholds can give the same type different
+verdicts, and so different bonuses, and a selection path can then bear
+on which version is right. There are two routes. One uses the full
+conditions above, with costs, task payoffs, pressure weights and
+persistence observed. The other applies with costs unobserved, and uses
+a finite spread of belief over costs. Either route needs a genuine
+selection step, and neither tells the two versions apart if every type
+present at the start gets the same verdict under both cutoffs. This
+conclusion is argued in prose, not separately machine-checked. Figure 12
+lays out conditions under which one observed selection step is
+guaranteed to separate theories.</p>
+<figure id="fig-12"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/b200b624-c046-4fb2-abcb-16907a08a700/could-it-feel-12-4c7a445d.png" width="1440" height="1172" loading="lazy" decoding="async" alt="Figure 12. Read left to right: the start is unseen, so the step from snapshot 1 to snapshot 2 is what gets read; snapshot 1 alone can fail, as a proved counterexample shows. If every listed condition holds, the step puts full weight on the true theory. Requiring some type present to get different ve"><figcaption><strong>Figure 12.</strong> Read left to right: the start is unseen,
+so the step from snapshot 1 to snapshot 2 is what gets read; snapshot 1
+alone can fail, as a proved counterexample shows. If every listed
+condition holds, the step puts full weight on the true theory. Requiring
+some type present to get different verdicts under the two disputed
+cutoffs matters only for using the step to find a theory’s cutoff, which
+is argued in prose, not separately machine-checked. Effective fitness is
+fitness after the developer-and-market mix, before survival.</figcaption></figure>
+</section>
+</section>
+<section
+id="part-10.-how-the-model-sits-beside-assessing-ai-consciousness"
+class="level2">
+<h2>Part 10. How the model sits beside <em>Assessing AI
+Consciousness</em></h2>
+<p>Chandaria et al. (2026), <em>Assessing AI Consciousness</em>, set the
+philosophical “hard problem” aside in favour of a “mapping problem.”
+They assume “a discoverable, lawlike mapping” from a system’s examinable
+properties to its experience, specifically “information-bearing contents
+of consciousness.” That assumption excludes several views, including
+“epiphenomenalism, on which experiences have no effects and so leave no
+evidence by which the mapping could be established” (Chandaria et
+al. 2026).</p>
+<p>They organise theories across five levels:</p>
+<ol type="1">
+<li>behaviour;</li>
+<li>computational function, where global workspace, higher-order,
+recurrent processing, attention schema and predictive theories sit;</li>
+<li>intrinsic causal structure, home of integrated information
+theory;</li>
+<li>the organism, including Searle and Seth;</li>
+<li>organism and environment, including enactivism.</li>
+</ol>
+<p>A level counts only if its properties “are not expressible at the
+adjacent coarser level.” Substrate requirements act as constraints that
+cut across levels and can veto. Indicators are sorted three ways:
+inapplicable, applicable but confounded (receiving an “anthropomimesis
+discount”), and applicable and valid. Chandaria and colleagues start
+with probabilities for which level matters. At each level, they compare
+how likely a reading is if the system is conscious with how likely it is
+otherwise. An inapplicable indicator gives neither possibility more
+weight. A reading that may partly reflect imitation is discounted, and a
+valid reading is used without that discount. They combine the
+probabilities of consciousness for the different levels using their
+starting probabilities for those levels. They issue no verdict on
+current systems, stressing that assessments “take the form of aggregated
+probabilities rather than verdicts” and that their range for large
+language models “should not be interpreted as an empirically established
+range” (Chandaria et al. 2026).</p>
+<p>Four exact comparisons connect their framework to the model:</p>
+<ol type="1">
+<li><strong>Static evidence and theory weights.</strong> Their
+aggregation assumes that indicator evidence says nothing about which
+level is critical, “a modelling choice reflecting that theoretical
+credences are set by philosophical argument rather than system-level
+evidence” (Chandaria et al. 2026). My snapshot lemma, a result about one
+system observed at a single moment, makes the same modelling choice. It
+assumes that the true theory is independent of both the system’s
+organisation and its readings. It takes that independence as a
+hypothesis and does not derive it. In their framework, the assumption
+that indicator evidence leaves the starting level weights unchanged is
+paired with another: once the readings are known, which level is
+critical does not change the probability of consciousness at any given
+level. Selection paths with no bonus are different. There, unchanged
+weights are not assumed directly but follow from the model’s three
+commitments, under Part 9’s theory-free starting spread and nonzero
+chance. Part 9 also says when paths with a bonus move them. So their
+static rule matches the no-bonus result, but by stipulation. It is a
+noisy single-system analogue of the result on native indicators. A
+constant readout on the collapse branch carries no evidence, as does
+their inapplicable category.</li>
+<li><strong>Families versus levels.</strong> Their levels 2 and 4, and
+the self-producing enactive slice of level 5, fit the model’s features
+and hardware with minor work. Level 3 appears through integrated
+information, EM and QM, and through readings of global workspace and
+recurrent processing theories when the optional integration switch is
+on. Only level 1—analytic behaviourism, where behaviour (the policy
+alone) is enough for consciousness—cannot be a row. The model restricts
+every theory to structure and keeps the policy out by construction.</li>
+<li><strong>How far the anchor reaches.</strong> The model anchors
+direct observation and updates of that evidence in human report, as in
+their worked example of a human case. They draw level credences partly
+across species and ask for validation on mammals, birds and
+cephalopods.</li>
+<li><strong>Extending indicators outward, population by
+population.</strong> They treat this programme of Bayne et al. (2024)
+and Peters (2026) as complementary, applying it to animals and
+borderline biological cases. As researchers try indicators on new
+populations, they use which markers tend to occur together to refine
+both the tests and their understanding of what counts as consciousness.
+The programme assumes that how likely an indicator reading is varies
+with the candidate theory. In the model, however, that is not so for any
+fixed organisation, because the observation channels do not depend on
+the theory. Under Part 9’s theory-free starting spread and nonzero
+chance, a machine observation’s probability varies with the theory only
+when a consciousness bonus shifts which organisations evolve.</li>
+</ol>
+</section>
+<section
+id="part-11.-welfare-counts-only-where-a-theory-says-the-system-feels-and-how-many-subjects-there-are-is-left-open"
+class="level2">
+<h2>Part 11. Welfare counts only where a theory says the system feels,
+and how many subjects there are is left open</h2>
+<p>In <a
+href="/research/when-is-a-machine-an-actor?from=could-it-feel&amp;at=xl-4#part-5.-in-the-model-what-a-machine-wants-is-read-off-its-choices-by-definition"
+id="xl-4"><em>When Is a Machine an Actor?</em></a>, what a system is
+after is defined by consistent choices across the situations under
+consideration. Those choices provide a starting score for how it ranks
+outcomes. Any internal state that changes choices, such as the
+emotion-like steering reported by Chandaria et al. (2026), is folded
+into the situation before consistency is tested. So if an internal state
+flips the system’s choice among the same options, that counts as failing
+the consistency test.</p>
+<p>On the <strong>sentient branch</strong>, the theories whose target
+includes sentience are Solms’s theory, Seth’s biological naturalism,
+enactivism, CARBON and IONIC. Here the model adds welfare to the actor’s
+objective. The objective equals the baseline utility plus a welfare
+term. That term is welfare scaled by a non-negative weight and by a
+<strong>sentience weight</strong>: the starting weights of those five
+theories, each times its verdict on the system. The starting weights,
+the welfare function and proportional weighting are inputs to the model,
+not findings.</p>
+<p>A theory of felt experience without the sentience tag contributes
+nothing to the sentience weight, for a human or a machine. The model
+gives no sentience verdict for it. The four hybrid sentience theories
+exclude digital hardware. So on digital hardware, the sentience weight
+comes from Solms’s theory alone: one seventh of the role family’s
+weight, times its expected verdict across its threshold split.</p>
+<details class="fold"><summary><span class="q">Does the one-seventh weight mean a digital machine almost
+certainly cannot feel good or bad?</span></summary><div class="fold-body"><p>The model does not say that.
+The one-seventh is a weight in the model’s welfare calculation, not a
+measured chance. It comes from how the roster is built. Rows share their
+family’s weight equally, so the fraction could change if the role
+theories were divided into rows differently. A regrouping that left
+Solms with the same share of the role rows would leave it unchanged. The
+family weights are inputs, not findings, and so is the choice to weight
+welfare by degree. The other factor, Solms’s verdict, depends on how far
+a system’s valence signal meets his conditions. It is averaged over his
+two possible thresholds, on the chosen gate. No degree is assigned to
+any system. Whether any machine feels stays open.</p>
+</div></details>
+<p>Two features shape how welfare enters:</p>
+<ul>
+<li><strong>Proportional versus all-or-nothing weighting.</strong> The
+sentience weight scales each sentient theory’s weight by its gated
+verdict. The precautionary dissent counts a sentient theory’s full
+starting weight once its gate opens. Choosing between them is a moral
+choice, not a theorem. On the step gate, the sentience weight jumps at
+any positive threshold, so a small change in architecture can shift the
+objective abruptly. The size of a theory’s jump is its starting weight
+times its degree at the cutoff. On the ramp gate, for a threshold below
+one, it rises smoothly from zero.</li>
+<li><strong>How many subjects?</strong> Total welfare is a sum over
+sentient subjects. The actor is the deployed lineage. The number of
+moral patients, or subjects whose welfare can count, remains open.
+Chandaria et al. (2026), after Chalmers, Beckmann and Butlin, note that
+a deployed model may be “potentially many” moral patients. The model
+leaves the count open across three readings: one subject per lineage,
+per running copy, or per conversation or episode.</li>
+</ul>
+<p>Restricting welfare to the sentient branch lines up with one side of
+a philosophical dispute. List (2018) suggests that a capacity for felt
+experience is necessary for a being to matter morally in its own right.
+Long, Sebo et al. (2024) hold open a route through agency. The model
+excludes that route by construction. So a non-sentient system with
+consistent aims and a self-model gets zero welfare weight, even if
+rational agency alone confers moral standing. Figure 13 sets the three
+readings side by side, with the actor fixed at the deployed lineage.</p>
+<figure id="fig-13"><img src="https://images.squarespace-cdn.com/content/6ab02da7e0a4ae1d3de3c6cd/0eac9005-afff-4667-8e5a-88edaf8186b8/could-it-feel-13-b5604950.png" width="1440" height="1136" loading="lazy" decoding="async" alt="Figure 13. Only the dashed unit differs. All copies of a deployed lineage are treated as one actor, checked by whether their pooled choices are consistent across the situations they cover; a sentient subject is a being whose welfare can count. Welfare counts only on the five theories that address se"><figcaption><strong>Figure 13.</strong> Only the dashed unit differs. All copies
+of a deployed lineage are treated as one actor, checked by whether their
+pooled choices are consistent across the situations they cover; a
+sentient subject is a being whose welfare can count. Welfare counts only
+on the five theories that address sentience (valenced feeling), weighted
+by their verdicts on the system; theories of felt experience without
+sentience add nothing. The actor comes from <em>When Is a Machine an
+Actor?</em>; adding welfare over subjects is the model’s construction,
+not a finding. The model leaves unformalised how a stake held by single
+copies might change the count; no named system is assessed, no policy
+recommended.</figcaption></figure>
+<p>Korsgaard (2008, 2018) also separates instrumental conduct from
+having a good of one’s own. In her texts, five levels are
+distinguished:</p>
+<ul>
+<li>agency at all, needing a conscious organism guided by valenced
+representation;</li>
+<li>purposes of one’s own, needing nothing beyond animal agency, since
+the antelope’s purpose “is her own”;</li>
+<li>a good of one’s own, needing valenced consciousness, which is
+sentience;</li>
+<li>acting for a reason and autonomy, needing rational
+self-consciousness, or “reflective distance”;</li>
+<li>moral agency, needing the same rational self-consciousness.</li>
+</ul>
+<p>Korsgaard (2018) asks: “[k]nives and cars are not guided by conscious
+valenced experiences, of course, but why exactly is that so important to
+having a final good?” Her answer is that “it is only creatures who are
+capable of being pleased and pained by things that are good- or bad-for
+them in the functional sense who have a final good.” She also writes
+that “it is conscious beings who have selves, or rather are selves, that
+make moral claims on us” (Korsgaard 2018). What a system is after, in
+the model, does not require a self-model. Her condition for a good of
+one’s own matches placing welfare on the sentient branch.</p>
+<p>I recommend no policy here. Welfare protections and governance
+measures that depend on reading a system’s aims and moral status are
+examined in <a
+href="/research/measures-that-depend-on-ends?from=could-it-feel&amp;at=xl-5"
+id="xl-5"><em>Measures That Depend on Ends</em></a>.</p>
+</section>
+<section
+id="part-12.-under-the-models-conditions-seven-points-follow-for-evaluating-machines"
+class="level2">
+<h2>Part 12. Under the model’s conditions, seven points follow for
+evaluating machines</h2>
+<p>For tests of real systems, the evidence results give seven
+points:</p>
+<ol type="1">
+<li><strong>No bonus, no update.</strong> By the model’s commitments, no
+path without a direct bonus moves the starting weights, under the stated
+conditions. Neither does a single snapshot of one system, under the
+snapshot lemma’s independence hypothesis.</li>
+<li><strong>The imitation fork.</strong> Under imitation, behaviour
+carries zero evidence on the collapse branch and is native on the
+functionalist branch.</li>
+<li><strong>Inspection is conditional.</strong> Direct inspection fixes
+degrees only on a finite list it is assumed to tell apart. The weighted
+verdict across theories stays strictly between their verdicts when
+theories with weight disagree.</li>
+<li><strong>Steering and post-training.</strong> Under imitation,
+steering updates nothing under readout collapse and is native under
+readout transparency. Whether post-training moves only the policy or the
+structure remains open.</li>
+<li><strong>Identifying theories in principle requires a bonus.</strong>
+With a bonus, paths can move the weights under a finite spread of belief
+over costs. The finite-cost example in Part 9 shows that in some cases,
+a step can bring the weight of the true theory to one even with unknown
+costs. The separate identification result gives conditions that
+guarantee that outcome with observed costs and payoffs. No current
+machine regime is shown to meet those conditions. Rows with proportional
+fitness are not separated.</li>
+<li><strong>Indicators do not read thresholds.</strong> Credence about a
+single system depends on the threshold weights and the gate form.</li>
+<li><strong>Finding thresholds from selection data is argued in prose,
+not separately machine-checked.</strong> It goes through the full
+conditions of Part 9, or, with costs unobserved, through a finite spread
+of belief over costs, on a genuine selection step. It works only where
+some type present gets different verdicts under the rival cutoffs.</li>
+</ol>
+<p>How does machine consciousness bear on the conflict mechanisms of <a
+href="/research/the-war-baseline?from=could-it-feel&amp;at=xl-7"
+id="xl-7"><em>The War Baseline</em></a>? By a lemma in <a
+href="/research/when-is-a-machine-an-actor?from=could-it-feel&amp;at=xl-6#does-consciousness-change-anything-in-strategy-the-same-stable-patterns-of-play-hold-when-the-game-and-beliefs-are-fixed-and-payoffs-ignore-the-verdict"
+id="xl-6"><em>When Is a Machine an Actor?</em></a> (which concerns
+conflict outcomes rather than consciousness tests or Part 11’s welfare
+term), consciousness changes nothing in strategic conflict unless it
+changes a payoff—for instance through Frank’s commitment channels or
+through felt quality shifting a punishment penalty.</p>
+<p>I neither rank nor recommend governance measures here. Measures that
+govern AI without any reading of a system’s aims or consciousness are
+developed in <a
+href="/research/measures-that-need-no-reading-of-ends?from=could-it-feel&amp;at=xl-8"
+id="xl-8"><em>Measures That Need No Reading of Ends</em></a>, my paper
+on governing AI without asking what it wants. Measures that depend on
+aims and welfare are examined in <a
+href="/research/measures-that-depend-on-ends?from=could-it-feel&amp;at=xl-9"
+id="xl-9"><em>Measures That Depend on Ends</em></a>.</p>
+</section>
+<section
+id="part-13.-controlled-experiments-could-prove-the-premises-wrong"
+class="level2">
+<h2>Part 13. Controlled experiments could prove the premises wrong</h2>
+<p>No current observation settles which theory is true. The premises of
+the four dynamic results, though, are empirically falsifiable in
+controlled machine experiments:</p>
+<ul>
+<li><strong>The workspace result.</strong> In evolutionary runs where
+network architecture itself can vary across generations, global
+broadcast should become more common when tasks demand pooling
+information from several sources across delays. It should fail to spread
+when a non-broadcast architecture matches broadcast on such tasks, which
+would falsify the pooling premise, or when broadcast’s overhead exceeds
+its weighted gain. No training regime reviewed in the technical paper
+evolves architecture end to end. Self-play populations such as the
+hide-and-seek agents (Baker et al. 2020) can be inspected for emergent
+workspace-like bottlenecks.</li>
+<li><strong>The valence result.</strong> A population with nothing to
+lose that still evolves a costly valence trade-off would falsify the
+first valence result. By that result, such spread needs either a direct
+task benefit of valence that the model leaves out, or a bonus for
+feeling larger than its cost. Conversely, where persistence depends on
+regulating an essential variable through valence and the survival
+condition holds, valence spreads even with no bonus. The
+stock-and-reaper rule of Part 5 is a proposed test setting, not an
+outcome the model proves. Tierra’s reaper makes persistence depend on
+organisation (Ray 1991). Whether that dependence runs through valence is
+decided for no named system.</li>
+<li><strong>The social result.</strong> Where the payoff to modelling
+others and one’s own attention falls as modellers become more common,
+the modeller share should settle at the balanced mix from starts near
+it. This needs no mutation, payoffs that vary without jumps at the mix,
+the regime’s conditions, and selection below two thirds. Under the
+attention-schema theories, the conscious share would settle at the mix
+times the verdict. Settling at all or none falsifies the premise. With
+no mutation, where modelling loses while rare and pays once common and
+payoffs vary without jumps across the range, the population should split
+to all above the tipping point and none below.</li>
+<li><strong>The imitation fork.</strong> Holding pretraining text fixed,
+removing recurrence or broadcast should leave behaviour unchanged under
+imitation collapse. It should change behaviour on the functionalist
+branch if behaviour tells the tested organisations apart, and change
+inspection on both branches if inspection does. But removal degrades
+capability and may push the system outside the collapse branch’s
+architecture class. So the test is not yet runnable as stated and needs
+controls that are still unspecified. Under imitation collapse, steering
+can test whether the policy passes internal changes through to
+behaviour, provided it can distinguish the organisations being compared.
+Selection is guaranteed to tell two theories apart under the full
+conditions of Part 9. With costs unobserved, it can also do so in some
+cases, through a finite spread of belief over costs.</li>
+</ul>
+</section>
+<section id="part-14.-what-the-model-does-not-show" class="level2">
+<h2>Part 14. What the model does not show</h2>
+<p>Here I state in one place what the model does not capture, has not
+measured and cannot claim.</p>
+<p><strong>Earlier false statements stay on record.</strong> The model
+was formalised and checked by the proof checker in a file of 236
+theorems, 46 lemmas and 58 examples, in 5,317 lines, with no proof
+placeholders in the file. The checks were replayed on 16 November 2026.
+The report on the most recently added result lists only the usual
+assumptions of the proof system. Earlier versions of the specification
+made statements that the checker refuted, and the record keeps them:</p>
+<ul>
+<li>An earlier bound on fitness used the consciousness weight alone
+instead of the weight times the verdict. It allowed negative
+fitness.</li>
+<li>An earlier claim said that in discrete generations only mixed
+populations separate theories. It was proved false; the claim holds
+instead in continuous time.</li>
+<li>An earlier claim said theories could be identified from a single
+later snapshot when the starting state is unobserved. A proved
+counterexample refuted it, and two later snapshots forming one observed
+step are needed.</li>
+</ul>
+<p><strong>Two types only, and some items not machine-checked.</strong>
+The baseline comparisons with and without mutation, the valence
+comparisons, and the social-modelling results are proved for two types.
+So is the appendix’s formula for the chance that one type takes over a
+finite population. That finite-population formula is not applied in the
+main selection results. The full conclusion of the something-to-lose
+result was checked when degrees are zero or one, and argued in the
+graded case from checked facts. The separate equal-survival result’s
+comparison of the added cost with the change in the consciousness
+contribution was machine-checked even for graded degrees. Six items in
+the closing table are neither checked nor refuted:</p>
+<ul>
+<li>which results only rescale when consciousness is graded and which
+change at a threshold (argued);</li>
+<li>extending the small-share bound for valence to many types (not
+established; a conjecture);</li>
+<li>whether smooth payoffs approach the kinked case in the social result
+(not established, and not in the checker);</li>
+<li>the wider cycling region beyond the proved two-generation cycle
+(computed numerically);</li>
+<li>that this finite-population takeover chance satisfies the random
+birth-and-death process’s step-by-step equations (proved by hand;
+uniqueness and the formula are machine-checked);</li>
+<li>that selection data identify a threshold only where some type
+present gets different verdicts under the rival cutoffs (argued).</li>
+</ul>
+<p>The history-dependent stock-and-reaper form of persistence is left
+unformalised. So is a model in which a stake held by single copies
+changes the number of sentient subjects.</p>
+<p><strong>No empirical source for thresholds, gates or
+degrees.</strong> The threshold classes, the shared cutoff and the two
+gate forms are modelling choices with no empirical source. The record of
+degrees has no empirical calibration. No degree is assigned to any
+system, and none may be read off any named model.</p>
+<p><strong>No named system assessed or placed on a branch.</strong> For
+no named system does the model decide its structural features, or which
+post-training, imitation or steering branch it is on. It leaves
+unsettled how a lineage that is both trained by imitation and selected
+across generations in a market should have its path and its observation
+route treated together. And because the higher-order row reads the
+general self-model feature, the prediction and social pressures raise
+its degree, and its verdict above the cutoff, by routes higher-order
+theories do not name.</p>
+<p><strong>Provisional rows and unread sources.</strong> Four
+hardware-constraint rows—CARBON, IONIC, EM and QM (two hybrid and two
+substrate)—are provisional. McFadden (2020) was read in full for EM.
+CARBON, IONIC and QM still rely on secondary reporting in Chandaria et
+al. (2026), and the primary works by Hameroff and Penrose (2014), Neven
+et al. (2024) and Lane (2022) are unread. So all counts are given with
+and without these rows. The technical paper’s declarations say how AI
+models were used in the work, including that a Claude model assessed
+Chandaria et al. (2026), whose primary evidence concerns Claude
+models.</p>
+<p><strong>Scope limits.</strong> The fixed-weight comparisons, and the
+mutation-free social analysis, do not establish their outcomes for the
+illustrative deployment profile. In that profile, mutation is positive
+and pressure weights depend on the state of the population. The model
+takes a finite list of candidate organisations as given. It cannot
+evolve new organisations from scratch. It cannot settle whether any
+current regime is a paradigm Darwinian population, or whether any meets
+the observation conditions for telling theories apart. It cannot say
+which theory is true.</p>
+<p>Other questions are also left open. Separating a bonus for
+consciousness from task payoffs is an open problem. Shutdown counts
+alone cannot show whether valence or stake, rather than developer
+choices, changes persistence. Channels that are only partly confounded
+are not modelled. Theories of felt experience without the sentience tag
+contribute nothing to the sentience weight. And with no direct bonus,
+under the conditions of Part 2, the weighted verdict across theories
+remains an average over theories, not a finding.</p>
+<p><strong>What would change the answer.</strong> Within the model, the
+answers turn on a few things that could, in principle, be observed. Do
+costs, task payoffs and persistence become measurable? Does
+consciousness carry a direct fitness effect? Does persistence run
+through a lineage’s own valence or stake? Do real probes tell candidate
+organisations apart? Part 13 lists the experiments that could falsify
+each dynamic premise.</p>
+</section>
+<section id="part-15.-what-to-take-away" class="level2">
+<h2>Part 15. What to take away</h2>
+<p>The baseline comparisons put two types on fixed hardware, hold
+pressure weights fixed, and give some weight to selection and intrinsic
+fitness. If one type’s effective fitness after accounting for survival
+is higher, it takes over from a mixed start when there is no mutation,
+an idealisation outside the deployment dial. With equal two-way mutation
+at a positive rate below one half, the population settles into a unique
+mix, and that type is the majority. Its share approaches the whole
+population as the mutation rate goes to zero. The illustrative
+deployment profile instead has changing pressure weights and ongoing
+mutation. At equal survival, the comparison comes down to the gain in
+weighted benefits, minus the extra cost, plus any change in the direct
+contribution from consciousness. When both types are below a theory’s
+threshold, consciousness makes no difference to their relative fitness.
+Now take valence that costs something extra and earns no task payoff. At
+equal persistence, it is selected away when its consciousness bonus is
+below its extra cost. But suppose it helps a lineage survive, and its
+survival ratio beats its effective-fitness disadvantage with no bonus.
+Then it spreads for any non-negative consciousness weight within the
+model’s bound. With no mutation, frequency-dependent social pressure can
+hold a population at a mix or make the outcome depend on where it
+started.</p>
+<p>Ten of seventeen theories, or six of thirteen without the provisional
+ones, rule out conventional digital hardware. That is a property of the
+roster, not a measurement. With no direct bonus for consciousness, the
+model’s own commitments mean that watching selection leaves the weights
+on theories unchanged, under its conditions. Under imitation collapse,
+self-report carries no evidence. No indicator reads a threshold.</p>
+<p>By construction in <a
+href="/research/when-is-a-machine-an-actor?from=could-it-feel&amp;at=xl-10#part-2.-the-war-baseline-assumes-one-consistent-decision-maker-and-nothing-in-its-list-mentions-consciousness"
+id="xl-10"><em>When Is a Machine an Actor?</em></a>, a lineage need not
+feel to be the strategic actor that <a
+href="/research/the-war-baseline?from=could-it-feel&amp;at=xl-11"
+id="xl-11"><em>The War Baseline</em></a> models. Whether a machine can
+feel, whether it lives, and whether its aims are truly its own remain
+open. Those questions decide what we owe it and how far the protections
+examined in <a
+href="/research/measures-that-depend-on-ends?from=could-it-feel&amp;at=xl-12"
+id="xl-12"><em>Measures That Depend on Ends</em></a> reach.</p>
+</section>
+<section id="where-to-read-more" class="level2">
+<h2>Where to read more</h2>
+<ul>
+<li><a
+href="/s/could-it-feel-technical.pdf"><em>Could
+It Feel?</em></a> is the technical paper behind this guide. Its
+appendices give the exact definitions, proofs and the table of what was
+machine-checked.</li>
+<li><a
+href="/research/when-is-a-machine-an-actor?from=could-it-feel&amp;at=xl-13"
+id="xl-13"><em>When Is a Machine an Actor?</em></a> supplies three
+building blocks: treating a lineage’s copies as one actor, the limits on
+what selection fixes, and defining a system’s aims on behaviour rather
+than consciousness. It also supplies the lemma that consciousness
+changes strategic conflict only through payoffs.</li>
+<li><a
+href="/research/the-war-baseline?from=could-it-feel&amp;at=xl-14"
+id="xl-14"><em>The War Baseline</em></a> models the strategic actor
+that, by construction, need not be conscious.</li>
+<li><a
+href="/research/measures-that-need-no-reading-of-ends?from=could-it-feel&amp;at=xl-15"
+id="xl-15"><em>Measures That Need No Reading of Ends</em></a> develops
+governance measures that need no reading of a system’s aims or
+consciousness.</li>
+<li><a
+href="/research/measures-that-depend-on-ends?from=could-it-feel&amp;at=xl-16"
+id="xl-16"><em>Measures That Depend on Ends</em></a> examines welfare
+protections and the measures that depend on aims and moral status.</li>
+</ul>
+<p>Full references for the works cited as (Name Year) are in the
+technical paper.</p>
+<hr />
+<p><strong>The technical paper:</strong> Allan C. Stam, “Could It
+Feel?,” posted at
+<a href="/s/could-it-feel-technical.pdf">https://www.tacklebx.com/s/could-it-feel-technical.pdf</a>. It holds
+the models, proofs and sources behind this guide, and its Declarations
+name Lane (2022) among three primary sources still unread.</p>
+<p><strong>Proof status:</strong> The technical paper’s Appendix B says
+which results are machine-checked in Lean, and under what conditions.
+The Lean proofs have no unfinished steps, which shows they are complete
+but not that each formal statement matches its stated conditions, and
+the five statements inspected directly did match.</p>
+<p><strong>AI assistance:</strong> AI models did much of the work on
+this paper, under my direction. I decided that what people report
+anchors the evidence for consciousness without defining it, and approved
+limiting the electromagnetic-field row’s exclusion to conventional
+digital hardware. A Claude model wrote the formal specification behind
+Appendices A and B, which Claude models rewrote. The main text was
+drafted with AI help, checked, cut and revised over three review rounds,
+with Gemini reviews in the last two. Safeguards included the Lean
+formalization, a scripted check of cited names, blind readings of the
+second-round rulings and all six rewritten appendix parts, and a full
+reading of McFadden (2020). These are working practices, not guarantees
+of accuracy or independence.</p>
+</section>
+<section id="where-other-guides-draw-on-this-one" class="level2 xl-backlinks"><h2>Where other guides draw on this one</h2><p>Each link opens the other guide at the sentence that refers to this one, or the book at the chapter that draws on this paper.</p><ul><li><em>Introduction</em>: <a href="/research/series-introduction#xl-6">Part 4. When the model can treat a machine as an actor</a>; <a href="/research/series-introduction#xl-22">Part 8. What none of this claims, and what survives</a> (on <a href="#part-1.-could-selection-on-machines-do-what-it-may-have-done-for-animals">Part 1. Could selection on machines do what it may have done for animals?</a>); <a href="/research/series-introduction#xl-36">Where to read more</a></li>
+<li><em>When Is a Machine an Actor?</em>: <a href="/research/when-is-a-machine-an-actor#xl-1">Part 1. Before asking how a machine would bargain, we must ask when it counts as one actor</a>; <a href="/research/when-is-a-machine-an-actor#xl-8">Part 3. In my judgment, consciousness gates some questions, but not the mathematics of the strategic model</a>; <a href="/research/when-is-a-machine-an-actor#xl-16">Part 5. In the model, what a machine wants is read off its choices, by definition</a>; <a href="/research/when-is-a-machine-an-actor#xl-19">Part 6. In the model, selection backs consistent choices only where it tested them, and only under stated conditions</a> (on <a href="#the-basic-result">The basic result</a>); <a href="/research/when-is-a-machine-an-actor#xl-31">Part 10. What I do not show, and what would change the answer</a>; <a href="/research/when-is-a-machine-an-actor#xl-32">Part 11. What to take away</a>; <a href="/research/when-is-a-machine-an-actor#xl-36">Where to read more</a></li>
+<li><em>Limits, and an Answer</em>: <a href="/research/limits-and-an-answer#xl-17">Part 3. What the rest of the series finds, and where each paper says it stops</a>; <a href="/research/limits-and-an-answer#xl-44">Part 10. The series proposes many conditional measures and ranks none across the series</a> (on <a href="#part-11.-welfare-counts-only-where-a-theory-says-the-system-feels-and-how-many-subjects-there-are-is-left-open">Part 11. Welfare counts only where a theory says the system feels, and how many subjects there are is left open</a>); <a href="/research/limits-and-an-answer#xl-65">Where to read more</a></li></ul></section>
+<!--polish-v1--><nav class="prevnext" aria-label="The series"><a rel="prev" href="/research/when-is-a-machine-an-actor"><span>← Paper 4</span>When Is a Machine an Actor?</a><a rel="next" href="/research/the-war-baseline"><span>Paper 6 →</span>The War Baseline</a></nav><!--/polish-v1--></div></main></div><!--layout-->
+<div id="xl-back" class="xl-back" hidden><a href="#">&larr; Back</a></div>
+<script>
+(function () {
+var T = {"series-introduction": "Introduction", "running-through-the-rain": "Running Through the Rain: Speed, Secrecy and Risk in the AI Cyber Transition", "running-toward-the-clinic": "Running Toward the Clinic: Speed, Biological Risk and Health in the AI Transition", "measures-that-need-no-reading-of-ends": "Measures That Need No Reading of Ends: Governing AI Without Asking What It Wants", "when-is-a-machine-an-actor": "When Is a Machine an Actor?", "could-it-feel": "Could It Feel?", "the-war-baseline": "The War Baseline", "disagreement-without-hidden-information": "Disagreement Without Hidden Information", "fighting-for-free": "Fighting for Free", "takeoff-and-emergence": "Takeoff and Emergence", "many-machines": "Many Machines", "satiation-is-not-enough": "Satiation Is Not Enough", "ends-rank-and-conflict": "Ends, Rank and Conflict: A Vocabulary of Ends and a Conjecture about Conflict", "a-test-the-conjecture-could-lose": "A Test the Conjecture Could Lose", "measures-that-depend-on-ends": "Measures That Depend on Ends", "changing-the-ends": "Changing the Ends", "limits-and-an-answer": "Limits, and an Answer", "reading-your-own-defeats": "Reading Your Own Defeats", "superintelligent-desires": "Superintelligent Desires"}, p = new URLSearchParams(location.search), f = p.get('from'), a = p.get('at');
+if (!f || !a || !Object.prototype.hasOwnProperty.call(T, f) || !/^xl-[0-9]+$/.test(a)) return;
+var d = document.getElementById('xl-back'), l = d.querySelector('a');
+l.href = '/research/' + f + '#' + a; l.textContent = '\u2190 Back to ' + T[f]; d.hidden = false;
+})();
+</script>
+<div id="xl-inpage" class="xl-back" hidden><a href="#">&#8617; Back to where you were</a></div>
+<script>
+(function () {
+var bar = document.getElementById('xl-inpage'), link = bar.querySelector('a'), y = null;
+document.addEventListener('click', function (e) {
+var a = e.target.closest && e.target.closest('a[href^="#"]');
+if (!a || a === link || a.closest('nav.toc')) return;
+y = window.scrollY; bar.hidden = false;
+});
+link.addEventListener('click', function (e) { e.preventDefault(); if (y !== null) window.scrollTo(0, y); bar.hidden = true; y = null; });
+})();
+</script>
+<nav class="wrap site-back bottom" aria-label="Tacklebx"><a href="/">← Tacklebx home</a><a href="/research">All research</a></nav>
+<!--polish-v1--><script>addEventListener('beforeprint',()=>document.querySelectorAll('details.fold:not([open])').forEach(d=>{d.open=true;d.dataset.p=1}));addEventListener('afterprint',()=>document.querySelectorAll('details[data-p]').forEach(d=>{d.open=false;delete d.dataset.p}));</script><!--/polish-v1-->
+</div>

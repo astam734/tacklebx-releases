@@ -1,0 +1,56 @@
+<style>
+.fe-block:has(#tbx-guide){grid-column:1/-1!important;grid-row:1/-1!important}
+.page-section:has(#tbx-guide) .content-wrapper{padding-left:0!important;padding-right:0!important;padding-bottom:0!important}
+.page-section:has(#tbx-guide){min-height:0!important}
+#tbx-guide{overflow-wrap:normal}
+#tbx-guide,#tbx-guide :where(*){box-sizing:content-box}
+#tbx-guide :where(summary){display:list-item}
+#tbx-guide :where(h1,h2,h3,h4,p,li,ul,ol,td,th,a,em,strong,span,summary,figcaption,blockquote,sup){font-family:inherit;font-size:inherit;line-height:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit}
+#tbx-guide :where(a){text-decoration:underline}
+#tbx-guide :where(strong,h1,h2,h3,h4){font-weight:700}
+#tbx-guide :where(em){font-style:italic}
+#tbx-guide :where(sup){font-size:smaller;line-height:inherit}
+#tbx-guide{color-scheme: light; --ink:#1c2430; --muted:#5b6572; --rule:#d9dee5; --accent:#1f4e79;}
+#tbx-guide{margin:0; background:#f6f4ef; color:var(--ink); font:400 16.8px/1.65 Georgia, 'Source Serif 4', serif;}
+#tbx-guide .wrap{max-width:672px; margin:0 auto; padding:40px 22.4px 64px;}
+#tbx-guide h1{font:700 30.4px/1.2 -apple-system, 'Segoe UI', sans-serif; margin:3.2px 0 9.6px;}
+#tbx-guide h2{font:700 17.6px/1.3 -apple-system, 'Segoe UI', sans-serif; margin:32px 0 6.4px;}
+#tbx-guide a{color:var(--accent);}
+#tbx-guide .k,#tbx-guide .by,#tbx-guide .l,#tbx-guide nav{font:500 14.4px/1.5 -apple-system, 'Segoe UI', sans-serif; color:var(--muted);}
+#tbx-guide nav a{margin-right:19.2px;}
+#tbx-guide .l{border-top:1px solid var(--rule); margin-top:32px; padding-top:16px;}
+#tbx-guide .l a{margin-right:19.2px;}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "Reading Your Own Defeats", "headline": "Reading Your Own Defeats", "abstract": "In baseline computations on Paper 8’s war-bargaining model, a human staff that misreads the battle record against a machine that reads it correctly can be defeated outright, which never happens there when both read correctly. The machine stays Savage’s idealized updater; the staff counts its own defeats for less than its victories, every battle for less, or both, at sizes borrowed from one laboratory study. With alternating offers and equal costs, both misreadings together at the borrowed sizes lengthen the war and bring outright defeat 3 to 85 percent of the time, more often against a stronger machine. Under alternating offers, when own defeats count for less than about half of a victory, heavier than the borrowed sizes, the baseline computations find no date by which fighting must stop, a change of label across the horizons run rather than a proved threshold. Who makes the offers, how firmly the humans hold their opening odds and whether the machine knows their error move the risk as much as the misreading does. In the cases run, a correct machine aide on the staff removes the risk when it has enough share in the decision and the human member can neither block a deal alone nor shade its report unanswered; as an adviser only, it removes none. Results about beliefs are machine-checked; every game outcome is computed on one baseline and its variations and is not a forecast, the misreading sizes were not measured in war, and the aide is given the humans’ aims by assumption.", "url": "https://www.tacklebx.com/research/abstracts/reading-your-own-defeats", "inLanguage": "en", "isAccessibleForFree": true, "version": "3", "author": {"@type": "Person", "name": "Allan C. Stam", "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Virginia"}, "sameAs": ["https://scholar.google.com/citations?user=5KU1cqIAAAAJ", "https://en.wikipedia.org/wiki/Allan_C._Stam", "https://www.wikidata.org/wiki/Q57431638"]}, "isPartOf": {"@type": "CreativeWorkSeries", "name": "Superintelligence and Conflict with Humanity", "url": "https://www.tacklebx.com/research"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://www.tacklebx.com/s/reading-your-own-defeats-technical.pdf"}}</script>
+<div id="tbx-guide">
+<div class="wrap">
+<nav aria-label="Tacklebx"><a href="/research">← The research page</a><a href="/research">All the papers</a></nav>
+<p class="k">Technical paper · Paper 17 of the series Superintelligence and Conflict with Humanity · Version 3, 6 December 2026</p>
+<h1>Reading Your Own Defeats</h1>
+<p class="by">Allan C. Stam · University of Virginia</p>
+<h2>Abstract</h2>
+<p>In baseline computations on Paper 8’s war-bargaining model, a human
+staff that misreads the battle record against a machine that reads it
+correctly can be defeated outright, which never happens there when both
+read correctly. The machine stays Savage’s idealized updater; the staff
+counts its own defeats for less than its victories, every battle for
+less, or both, at sizes borrowed from one laboratory study. With
+alternating offers and equal costs, both misreadings together at the
+borrowed sizes lengthen the war and bring outright defeat 3 to 85
+percent of the time, more often against a stronger machine. Under
+alternating offers, when own defeats count for less than about half of a
+victory, heavier than the borrowed sizes, the baseline computations find
+no date by which fighting must stop, a change of label across the
+horizons run rather than a proved threshold. Who makes the offers, how
+firmly the humans hold their opening odds and whether the machine knows
+their error move the risk as much as the misreading does. In the cases
+run, a correct machine aide on the staff removes the risk when it has
+enough share in the decision and the human member can neither block a
+deal alone nor shade its report unanswered; as an adviser only, it
+removes none. Results about beliefs are machine-checked; every game
+outcome is computed on one baseline and its variations and is not a
+forecast, the misreading sizes were not measured in war, and the aide is
+given the humans’ aims by assumption.</p>
+<p class="l"><a href="/s/reading-your-own-defeats-technical.pdf">Read the technical paper (PDF)</a><a href="/research/reading-your-own-defeats">Read the plain-language guide</a><a href="/research/versions">Versions</a></p>
+</div>
+</div>
