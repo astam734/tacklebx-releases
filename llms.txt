@@ -29,6 +29,10 @@ Each paper has a plain-language guide (HTML) and a technical paper (PDF). The ad
 - [Paper 16. Limits, and an Answer](https://updates.tacklebx.com/read/limits-and-an-answer.html): This closing essay asks two things: where the series’ argument is weakest, and what to tell the student who asked whether AI will wipe out humanity and whether she should change her plans. The evidence is thinnest in three places. Technical paper: https://updates.tacklebx.com/read/limits-and-an-answer-technical.pdf
 - [Paper 17. Reading Your Own Defeats](https://updates.tacklebx.com/read/reading-your-own-defeats.html): In Fighting for Free, an earlier paper in this series, a machine and humanity fight a war in which both sides learn from the same record of battles, and both learn from it without error. That paper proves that, under this assumption, the fighting must stop by a fixed date. Technical paper: https://updates.tacklebx.com/read/reading-your-own-defeats-technical.pdf
 
+## Start from a question
+
+- [Eighteen questions in plain words, each with the opening of the guide that takes it up](https://updates.tacklebx.com/read/questions.html)
+
 ## Also
 
 - [What changed in each version](https://updates.tacklebx.com/read/series-versions.html)
