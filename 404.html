@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moved to www.tacklebx.com</title>
+<script>
+(function () {
+  var m = location.pathname.match(/^\/read\/(?:archive\/)?([\w-]+\.(?:pdf|zip))$/);
+  if (m) location.replace('https://www.tacklebx.com/s/' + m[1]);
+  else if (/^\/read(\/|$)/.test(location.pathname)) location.replace('https://www.tacklebx.com/research');
+})();
+</script>
+<p>The papers are now at <a href="https://www.tacklebx.com/research">www.tacklebx.com/research</a>.</p>
