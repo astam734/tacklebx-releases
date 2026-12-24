@@ -1,4 +1,4 @@
-# What the study of war can tell us about the AI transition
+# Superintelligence and Conflict with Humanity
 
 > A book and an eighteen-paper series by Allan C. Stam, University of Virginia, applying models of war and conflict to the transition to advanced AI. Each paper has a technical version and a plain-language guide.
 
