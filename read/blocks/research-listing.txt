@@ -82,6 +82,7 @@
 <p class="label">Research · Allan C. Stam · University of Virginia</p>
 <h1>What the study of war can tell us about the AI transition</h1>
 <p class="lede">A book and an eighteen-paper series apply models of war and conflict to the transition to advanced AI, asking how it could go badly, how it could go better, and which mechanisms could make the better paths likelier. Each work comes in a technical edition and a plain-language guide that retells it for readers without a background in political science or computer security.</p>
+<p class="lede">Or start from <a href="/research/questions">eighteen questions in plain words</a>, each with the opening of the guide that takes it up.</p>
 <nav class="jump" aria-label="On this page"><a href="#r-areas">Focus areas</a><a href="#r-featured">Featured</a><a href="#r-read">How to read</a><a href="#r-about">About</a><a href="#r-earlier">Previous work</a><a href="#r-drafts">Unpublished drafts</a><a href="#r-series">All papers</a><a href="#r-book">Start here</a><a href="#r-first">Speed and risk</a><a href="#r-war">War and bargaining</a><a href="#r-ends">Minds and ends</a><a href="#r-govern">Governing</a><a href="/research/versions">Versions page</a></nav>
 </header>
 <section class="areas" id="r-areas" aria-labelledby="r-areas-h">
@@ -234,6 +235,7 @@
 <li><a href="/research/series-introduction">Read online<span class="vh">, Introduction</span></a></li>
 <li><a href="/s/series-introduction.pdf">Guide PDF<span class="vh">, Introduction</span></a><span class="size">22 pp · 1.3 MB</span></li>
 <li><a href="/s/series-introduction-technical.pdf">Technical PDF<span class="vh">, Introduction</span></a><span class="size">17 pp · 0.2 MB</span></li>
+<li><a href="/research/abstracts/series-introduction">Abstract<span class="vh">, Introduction</span></a></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of the Introduction</span></summary>
 <ul>
@@ -256,6 +258,7 @@
 <li><a href="/research/limits-and-an-answer">Read online<span class="vh">, Paper 16</span></a></li>
 <li><a href="/s/limits-and-an-answer.pdf">Guide PDF<span class="vh">, Paper 16</span></a><span class="size">50 pp · 2.0 MB</span></li>
 <li><a href="/s/limits-and-an-answer-technical.pdf">Technical PDF<span class="vh">, Paper 16</span></a><span class="size">62 pp · 0.9 MB</span></li>
+<li><a href="/research/abstracts/limits-and-an-answer">Abstract<span class="vh">, Paper 16</span></a></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 16</span></summary>
 <ul>
@@ -284,6 +287,7 @@
 <li><a href="/research/running-through-the-rain">Read online<span class="vh">, Paper 1</span></a></li>
 <li><a href="/s/running-through-the-rain.pdf">Guide PDF<span class="vh">, Paper 1</span></a><span class="size">120 pp · 2.3 MB</span></li>
 <li><a href="/s/running-through-the-rain-technical.pdf">Technical PDF<span class="vh">, Paper 1</span></a><span class="size">159 pp · 4.8 MB</span></li>
+<li><a href="/research/abstracts/running-through-the-rain">Abstract<span class="vh">, Paper 1</span></a></li>
 <li><a href="/s/running-through-the-rain-replication.zip">Replication files<span class="vh">, Paper 1</span></a><span class="size">ZIP · 0.9 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 1</span></summary>
@@ -306,6 +310,7 @@
 <li><a href="/research/running-toward-the-clinic">Read online<span class="vh">, Paper 2</span></a></li>
 <li><a href="/s/running-toward-the-clinic.pdf">Guide PDF<span class="vh">, Paper 2</span></a><span class="size">70 pp · 2.6 MB</span></li>
 <li><a href="/s/running-toward-the-clinic-technical.pdf">Technical PDF<span class="vh">, Paper 2</span></a><span class="size">145 pp · 3.6 MB</span></li>
+<li><a href="/research/abstracts/running-toward-the-clinic">Abstract<span class="vh">, Paper 2</span></a></li>
 <li><a href="/s/running-toward-the-clinic-replication.zip">Replication files<span class="vh">, Paper 2</span></a><span class="size">ZIP · 0.1 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 2</span></summary>
@@ -329,6 +334,7 @@
 <li><a href="/research/takeoff-and-emergence">Read online<span class="vh">, Paper 9</span></a></li>
 <li><a href="/s/takeoff-and-emergence.pdf">Guide PDF<span class="vh">, Paper 9</span></a><span class="size">31 pp · 1.6 MB</span></li>
 <li><a href="/s/takeoff-and-emergence-technical.pdf">Technical PDF<span class="vh">, Paper 9</span></a><span class="size">52 pp · 0.7 MB</span></li>
+<li><a href="/research/abstracts/takeoff-and-emergence">Abstract<span class="vh">, Paper 9</span></a></li>
 </ul>
 </div>
 </article>
@@ -348,6 +354,7 @@
 <li><a href="/research/the-war-baseline">Read online<span class="vh">, Paper 6</span></a></li>
 <li><a href="/s/the-war-baseline.pdf">Guide PDF<span class="vh">, Paper 6</span></a><span class="size">41 pp · 1.8 MB</span></li>
 <li><a href="/s/the-war-baseline-technical.pdf">Technical PDF<span class="vh">, Paper 6</span></a><span class="size">73 pp · 1.6 MB</span></li>
+<li><a href="/research/abstracts/the-war-baseline">Abstract<span class="vh">, Paper 6</span></a></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 6</span></summary>
 <ul>
@@ -369,6 +376,7 @@
 <li><a href="/research/disagreement-without-hidden-information">Read online<span class="vh">, Paper 7</span></a></li>
 <li><a href="/s/disagreement-without-hidden-information.pdf">Guide PDF<span class="vh">, Paper 7</span></a><span class="size">43 pp · 1.9 MB</span></li>
 <li><a href="/s/disagreement-without-hidden-information-technical.pdf">Technical PDF<span class="vh">, Paper 7</span></a><span class="size">57 pp · 0.8 MB</span></li>
+<li><a href="/research/abstracts/disagreement-without-hidden-information">Abstract<span class="vh">, Paper 7</span></a></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 7</span></summary>
 <ul>
@@ -392,6 +400,7 @@
 <li><a href="/research/fighting-for-free">Read online<span class="vh">, Paper 8</span></a></li>
 <li><a href="/s/fighting-for-free.pdf">Guide PDF<span class="vh">, Paper 8</span></a><span class="size">39 pp · 1.8 MB</span></li>
 <li><a href="/s/fighting-for-free-technical.pdf">Technical PDF<span class="vh">, Paper 8</span></a><span class="size">91 pp · 3.4 MB</span></li>
+<li><a href="/research/abstracts/fighting-for-free">Abstract<span class="vh">, Paper 8</span></a></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 8</span></summary>
 <ul>
@@ -413,6 +422,7 @@
 <li><a href="/research/many-machines">Read online<span class="vh">, Paper 10</span></a></li>
 <li><a href="/s/many-machines.pdf">Guide PDF<span class="vh">, Paper 10</span></a><span class="size">45 pp · 2.3 MB</span></li>
 <li><a href="/s/many-machines-technical.pdf">Technical PDF<span class="vh">, Paper 10</span></a><span class="size">84 pp · 1.2 MB</span></li>
+<li><a href="/research/abstracts/many-machines">Abstract<span class="vh">, Paper 10</span></a></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 10</span></summary>
 <ul>
@@ -435,6 +445,7 @@
 <li><a href="/research/satiation-is-not-enough">Read online<span class="vh">, Paper 11</span></a></li>
 <li><a href="/s/satiation-is-not-enough.pdf">Guide PDF<span class="vh">, Paper 11</span></a><span class="size">37 pp · 1.6 MB</span></li>
 <li><a href="/s/satiation-is-not-enough-technical.pdf">Technical PDF<span class="vh">, Paper 11</span></a><span class="size">73 pp · 1.0 MB</span></li>
+<li><a href="/research/abstracts/satiation-is-not-enough">Abstract<span class="vh">, Paper 11</span></a></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 11</span></summary>
 <ul>
@@ -457,6 +468,7 @@
 <li><a href="/research/reading-your-own-defeats">Read online<span class="vh">, Paper 17</span></a></li>
 <li><a href="/s/reading-your-own-defeats.pdf">Guide PDF<span class="vh">, Paper 17</span></a><span class="size">24 pp · 2.5 MB</span></li>
 <li><a href="/s/reading-your-own-defeats-technical.pdf">Technical PDF<span class="vh">, Paper 17</span></a><span class="size">117 pp · 5.3 MB</span></li>
+<li><a href="/research/abstracts/reading-your-own-defeats">Abstract<span class="vh">, Paper 17</span></a></li>
 <li><a href="/s/reading-your-own-defeats-replication.zip">Replication files<span class="vh">, Paper 17</span></a><span class="size">ZIP · 3.5 MB</span></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 17</span></summary>
@@ -484,6 +496,7 @@
 <li><a href="/research/when-is-a-machine-an-actor">Read online<span class="vh">, Paper 4</span></a></li>
 <li><a href="/s/when-is-a-machine-an-actor.pdf">Guide PDF<span class="vh">, Paper 4</span></a><span class="size">29 pp · 1.4 MB</span></li>
 <li><a href="/s/when-is-a-machine-an-actor-technical.pdf">Technical PDF<span class="vh">, Paper 4</span></a><span class="size">52 pp · 0.7 MB</span></li>
+<li><a href="/research/abstracts/when-is-a-machine-an-actor">Abstract<span class="vh">, Paper 4</span></a></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 4</span></summary>
 <ul>
@@ -507,6 +520,7 @@
 <li><a href="/research/could-it-feel">Read online<span class="vh">, Paper 5</span></a></li>
 <li><a href="/s/could-it-feel.pdf">Guide PDF<span class="vh">, Paper 5</span></a><span class="size">43 pp · 1.8 MB</span></li>
 <li><a href="/s/could-it-feel-technical.pdf">Technical PDF<span class="vh">, Paper 5</span></a><span class="size">87 pp · 1.4 MB</span></li>
+<li><a href="/research/abstracts/could-it-feel">Abstract<span class="vh">, Paper 5</span></a></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 5</span></summary>
 <ul>
@@ -530,6 +544,7 @@
 <li><a href="/research/ends-rank-and-conflict">Read online<span class="vh">, Paper 12</span></a></li>
 <li><a href="/s/ends-rank-and-conflict.pdf">Guide PDF<span class="vh">, Paper 12</span></a><span class="size">43 pp · 2.3 MB</span></li>
 <li><a href="/s/ends-rank-and-conflict-technical.pdf">Technical PDF<span class="vh">, Paper 12</span></a><span class="size">60 pp · 0.9 MB</span></li>
+<li><a href="/research/abstracts/ends-rank-and-conflict">Abstract<span class="vh">, Paper 12</span></a></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 12</span></summary>
 <ul>
@@ -552,6 +567,7 @@
 <li><a href="/research/a-test-the-conjecture-could-lose">Read online<span class="vh">, Paper 13</span></a></li>
 <li><a href="/s/a-test-the-conjecture-could-lose.pdf">Guide PDF<span class="vh">, Paper 13</span></a><span class="size">47 pp · 2.7 MB</span></li>
 <li><a href="/s/a-test-the-conjecture-could-lose-technical.pdf">Technical PDF<span class="vh">, Paper 13</span></a><span class="size">146 pp · 2.6 MB</span></li>
+<li><a href="/research/abstracts/a-test-the-conjecture-could-lose">Abstract<span class="vh">, Paper 13</span></a></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 13</span></summary>
 <ul>
@@ -575,6 +591,7 @@
 <li><a href="/research/changing-the-ends">Read online<span class="vh">, Paper 15</span></a></li>
 <li><a href="/s/changing-the-ends.pdf">Guide PDF<span class="vh">, Paper 15</span></a><span class="size">46 pp · 2.9 MB</span></li>
 <li><a href="/s/changing-the-ends-technical.pdf">Technical PDF<span class="vh">, Paper 15</span></a><span class="size">43 pp · 1.2 MB</span></li>
+<li><a href="/research/abstracts/changing-the-ends">Abstract<span class="vh">, Paper 15</span></a></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 15</span></summary>
 <ul>
@@ -602,6 +619,7 @@
 <li><a href="/research/measures-that-need-no-reading-of-ends">Read online<span class="vh">, Paper 3</span></a></li>
 <li><a href="/s/measures-that-need-no-reading-of-ends.pdf">Guide PDF<span class="vh">, Paper 3</span></a><span class="size">22 pp · 0.7 MB</span></li>
 <li><a href="/s/measures-that-need-no-reading-of-ends-technical.pdf">Technical PDF<span class="vh">, Paper 3</span></a><span class="size">39 pp · 1.3 MB</span></li>
+<li><a href="/research/abstracts/measures-that-need-no-reading-of-ends">Abstract<span class="vh">, Paper 3</span></a></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 3</span></summary>
 <ul>
@@ -624,6 +642,7 @@
 <li><a href="/research/measures-that-depend-on-ends">Read online<span class="vh">, Paper 14</span></a></li>
 <li><a href="/s/measures-that-depend-on-ends.pdf">Guide PDF<span class="vh">, Paper 14</span></a><span class="size">59 pp · 2.6 MB</span></li>
 <li><a href="/s/measures-that-depend-on-ends-technical.pdf">Technical PDF<span class="vh">, Paper 14</span></a><span class="size">92 pp · 1.7 MB</span></li>
+<li><a href="/research/abstracts/measures-that-depend-on-ends">Abstract<span class="vh">, Paper 14</span></a></li>
 </ul>
 <details class="arch"><summary>Earlier versions<span class="vh"> of Paper 14</span></summary>
 <ul>
